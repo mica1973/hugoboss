@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-alle-kategorien_beige/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-alle-kategorien-beige",
+    "capturedAt": "2026-12-09T13:32:33.926Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.02,
+    "variableRows": 56,
+    "maskArg": "10052:56"
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-alle-kategorien-beige/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T13:33:20.022Z"
+}

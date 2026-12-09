@@ -1,0 +1,47 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+ "at": "2026-12-09T14:39:57.458Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 7,
+  "offPage": 49,
+  "textNodes": 101,
+  "controls": 124,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 7,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit hemd aus meliertem baumwoll-jersey",
+   "cutMin": 95,
+   "cutMax": 230
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 42,
+   "textNodes": 107,
+   "controls": 113,
+   "total": 0
+  }
+ }
+}

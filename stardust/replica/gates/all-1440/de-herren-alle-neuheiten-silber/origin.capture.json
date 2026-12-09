@@ -1,0 +1,27 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-silber/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 28,
+    "intervals": 14,
+    "chains": 14,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      4999.9000000003725,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

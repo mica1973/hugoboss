@@ -1,0 +1,17 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "category-teaser-slider",
+  "title": "Category teaser slider",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,900 @@
+{
+  "url": "http://localhost:8791/us-home-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "hb-header main-header__wrapper--down",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "matrix(1, 0, 0, 1, 0, -96)",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "hb-header main-header__wrapper--down",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "matrix(1, 0, 0, 1, 0, -96)",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3600,
+      "cls": "hb-header main-header__wrapper--down",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "matrix(1, 0, 0, 1, 0, -96)",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4800,
+      "cls": "hb-header main-header__wrapper--down",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "matrix(1, 0, 0, 1, 0, -96)",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4654,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "matrix(1, 0, 0, 1, 0, -7.20932)",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3154,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "hb-header",
+      "position": "sticky",
+      "height": "64px",
+      "transform": "none",
+      "transition": "background-color 0.25s, transform 0.25s, box-shadow 0.25s",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".hb-stories__arrow--next",
+      "frames": [
+        {
+          "t": 11020.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 11223.10000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 11425.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 11627.40000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".hb-video-toggle",
+      "frames": [
+        {
+          "t": 12635.20000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "dots": []
+        },
+        {
+          "t": 12837.90000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "dots": []
+        },
+        {
+          "t": 13041.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "dots": []
+        },
+        {
+          "t": 13244.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".hb-stories__item",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.hb-story",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.hb-story",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".hb-gridteaser__cell",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.hb-gridteaser__link",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "span.hb-link__icon",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.hb-gridteaser__link",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "span.hb-link__icon",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.hb-gridteaser__link",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "span.hb-link__icon",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.hb-gridteaser__link",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "span.hb-link__icon",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".hb-nav__link",
+      "changed": [
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0.024)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [
+      {
+        "src": "https://images.hugoboss.com/is/content/hugobosscsprod/_media_/60b/60bbab12-8d74-4c47-9bb9-80c182dcc9c9.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": false,
+        "currentTime": 2.7627,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 4.2679,
+        "playing": true
+      },
+      {
+        "src": "https://images.hugoboss.com/is/content/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-hero.hb-hero--video.l_fadeInUpHint",
+        "txt": "0:000:00 / 0:05AUDIOdefaultEmail LinkWrong email a",
+        "y": 800
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-gridteaser.l_fadeInUpHint.l_animated-500",
+        "txt": "Gifts For himSignature pieces, chosen to make an i",
+        "y": 1200
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.l_fadeInUpHint.l_animated-500 > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "txt": "Gifts For himSignature pieces, chosen to make an i",
+        "y": 1200
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.l_fadeInUpHint.l_animated-500 > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "txt": "Gifts For herLittle luxuries, designed to delight.",
+        "y": 1200
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint",
+        "txt": "Winter AccessoriesFor himFor her\n        \n        ",
+        "y": 2000
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "txt": "Winter AccessoriesFor himFor her",
+        "y": 2000
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "txt": "Knitwear to TreasureFor himFor her",
+        "y": 2000
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "txt": "STEP INTO THE HOLIDAYSFor himFor her",
+        "y": 2800
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "txt": "BAGS SHE'LL LOVEShop now",
+        "y": 2800
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500",
+        "txt": "HIGHLIGHTS\n      \n        \n        BOSS 12 DAYS OF",
+        "y": 3600
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "txt": "BOSS 12 DAYS OF GIFTING",
+        "y": 3600
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "txt": "BOSS x STEIFF",
+        "y": 3600
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "txt": "WINTER WARDROBE",
+        "y": 3600
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "txt": "0:000:00 / 0:08AUDIOdefaultEmail LinkWrong email a",
+        "y": 3600
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-textsec.l_fadeInUpHint.l_animated-500",
+        "txt": "the hugo boss brands\n        A century ago, HUGO B",
+        "y": 4400
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > footer.hb-footer.hb-footer--home > section.hb-footer-teaser.l_fadeInUpHint.l_animated-1000",
+        "txt": "Join HUGO BOSS XP Register to unlock exclusive off",
+        "y": 4400
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > footer.hb-footer.hb-footer--home > section.hb-footer-teaser.l_fadeInUpHint.l_animated-1000 > picture.hb-footer-teaser__media.l_fadeInUpHint.l_animated-1000",
+        "txt": "",
+        "y": 4400
+      },
+      {
+        "name": "l_fadeInUp",
+        "el": "html > body.en_US.is-home > footer.hb-footer.hb-footer--home > section.hb-footer-teaser.l_fadeInUpHint.l_animated-1000 > div.hb-footer-teaser__box.l_fadeInUpHint.l_animated-1000",
+        "txt": "Join HUGO BOSS XP Register to unlock exclusive off",
+        "y": 4800
+      }
+    ],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "html > body.en_US.is-home > header.hb-header.main-header__wrapper--down",
+        "y": 400,
+        "dur": "0.25s, 0.25s, 0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.en_US.is-home > header.hb-header",
+        "y": 4654,
+        "dur": "0.25s, 0.25s, 0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.en_US.is-home > header.hb-header.main-header__wrapper--down",
+        "y": 122,
+        "dur": "0.25s, 0.25s, 0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "main.hb-home > div.hb-slot > section.hb-stories.hb-stories--invert > div.hb-stories__wrapper > ul.hb-stories__track",
+        "y": 122,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.en_US.is-home > header.hb-header",
+        "y": 474,
+        "dur": "0.25s, 0.25s, 0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.en_US.is-home > header.hb-header.main-header__wrapper--down",
+        "y": 1798,
+        "dur": "0.25s, 0.25s, 0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.en_US.is-home > header.hb-header",
+        "y": 1316,
+        "dur": "0.25s, 0.25s, 0.25s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.en_US.is-home > div.hb-backdrop.is-active",
+        "y": 1316,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "backdrop-filter",
+        "el": "html > body.en_US.is-home > div.hb-backdrop.is-active",
+        "y": 1316,
+        "dur": "0.25s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "main-header__wrapper--down"
+        ],
+        "el": "html > body.en_US.is-home > header.hb-header.main-header__wrapper--down",
+        "y": 400
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-hero.hb-hero--video.l_fadeInUpHint",
+        "y": 800
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-gridteaser.l_fadeInUpHint.l_animated-500",
+        "y": 1200
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.l_fadeInUpHint.l_animated-500 > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "y": 1200
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.l_fadeInUpHint.l_animated-500 > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "y": 1200
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint",
+        "y": 2000
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "y": 2000
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "y": 2000
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "y": 2800
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-gridteaser.hb-gridteaser--shrink.l_fadeInUpHint > div.hb-gridteaser__items > div.hb-gridteaser__cell.l_fadeInUpHint.l_animated-500",
+        "y": 2800
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500",
+        "y": 3600
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "y": 3600
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "y": 3600
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "y": 3600
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "div.hb-slot > section.hb-stories.l_fadeInUpHint.l_animated-500 > div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint.l_animated-500",
+        "y": 3600
+      },
+      {
+        "added": [
+          "l_animated-500",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > main.hb-home > div.hb-slot > section.hb-textsec.l_fadeInUpHint.l_animated-500",
+        "y": 4400
+      },
+      {
+        "added": [
+          "l_animated-1000",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > footer.hb-footer.hb-footer--home > section.hb-footer-teaser.l_fadeInUpHint.l_animated-1000",
+        "y": 4400
+      },
+      {
+        "added": [
+          "l_animated-1000",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > footer.hb-footer.hb-footer--home > section.hb-footer-teaser.l_fadeInUpHint.l_animated-1000 > picture.hb-footer-teaser__media.l_fadeInUpHint.l_animated-1000",
+        "y": 4400
+      },
+      {
+        "added": [
+          "l_animated-1000",
+          "l_fadeInUp"
+        ],
+        "el": "html > body.en_US.is-home > footer.hb-footer.hb-footer--home > section.hb-footer-teaser.l_fadeInUpHint.l_animated-1000 > div.hb-footer-teaser__box.l_fadeInUpHint.l_animated-1000",
+        "y": 4800
+      },
+      {
+        "added": [
+          "main-header__wrapper--down"
+        ],
+        "el": "html > body.en_US.is-home > header.hb-header.main-header__wrapper--down",
+        "y": 122
+      },
+      {
+        "added": [
+          "is-paused"
+        ],
+        "el": "main.hb-home > div.hb-slot > section.hb-hero.hb-hero--video.l_fadeInUpHint > div.hb-hero__media > button.hb-hero__toggle.hb-video-toggle.is-paused",
+        "y": 1126
+      },
+      {
+        "added": [
+          "main-header__wrapper--down"
+        ],
+        "el": "html > body.en_US.is-home > header.hb-header.main-header__wrapper--down",
+        "y": 1798
+      },
+      {
+        "added": [
+          "is-open"
+        ],
+        "el": "div.hb-header__bar > div.hb-header__menu > nav.hb-nav > ul.hb-nav__list > li.hb-nav__item.is-open",
+        "y": 1316
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "html > body.en_US.is-home > div.hb-backdrop.is-active",
+        "y": 1316
+      }
+    ]
+  }
+}

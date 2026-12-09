@@ -1,0 +1,74 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "top-categories",
+  "title": "Top categories",
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".rail-head",
+      "description": "Section head authored as default content before the block, reabsorbed"
+    },
+    {
+      "part": "wrapper",
+      "selector": ".rail-wrapper"
+    },
+    {
+      "part": "buttons",
+      "selector": ".rail-buttons",
+      "description": "Prev / next arrows, one tile per step, disabled at the ends"
+    },
+    {
+      "part": "track",
+      "selector": ".rail-track",
+      "description": "Flex track, transform .3s"
+    },
+    {
+      "part": "item",
+      "selector": ".rail-item",
+      "repeats": true,
+      "description": "Portrait tile 350/585, up to 350px wide"
+    },
+    {
+      "part": "media",
+      "selector": ".rail-media"
+    },
+    {
+      "part": "toggle",
+      "selector": ".rail-toggle",
+      "description": "Video tile only: play / pause glyph"
+    },
+    {
+      "part": "copy",
+      "selector": ".rail-copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "head",
+      "type": "text",
+      "part": "head",
+      "description": "Default-content h2 before the block"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "part": "item",
+      "required": true,
+      "description": "Inverted rail: black band, centred 30px white head, black labels. One row per tile",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media",
+          "description": "A video tile leads with its MP4 link, then the poster image"
+        },
+        {
+          "name": "label",
+          "type": "link",
+          "part": "copy",
+          "description": "The label link makes the tile a link"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-kentkragen/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-kentkragen/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5356,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 745080,
+  "pct": 9.66,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-kentkragen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.8,
+  "textBoxes": 206,
+  "textPixels": 506232,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 28.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 20.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5356,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.62,
+    "differingPixels": 741743,
+    "compared": {
+      "width": 1440,
+      "height": 5357,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4935,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.1,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 28.6,
+        "unaligned": 28.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 17.6,
+        "unaligned": 17.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 20.2,
+        "unaligned": 20.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 18.5,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5357,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-kentkragen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+      "source": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_kentkragen/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "4ecd6658f6b2aa66",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "60042535ee77d778",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "5785390048375758",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 19,
+          "offPage": 9,
+          "textNodes": 157,
+          "controls": 210,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 12,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "regular-fit hemd aus baumwoll-popeline mit gesticktem logo",
+            "cutMin": 27,
+            "cutMax": 300
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "jogginganzüge",
+            "cutMin": 8,
+            "cutMax": 8
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "jogginganzüge",
+            "cutMin": 8,
+            "cutMax": 8
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "unterwäsche",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "unterwäsche",
+            "cutMin": 83,
+            "cutMax": 83
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-tile-media",
+            "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+            "text": "",
+            "cutMin": 220,
+            "cutMax": 220
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-rail-viewport",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+            "cutMin": 220,
+            "cutMax": 220
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+            "text": "| online special",
+            "cutMin": 61,
+            "cutMax": 61
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 41,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 21,
+          "offPage": 15,
+          "textNodes": 223,
+          "controls": 208,
+          "total": 41
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T13:05:42.264Z"
+  }
+}

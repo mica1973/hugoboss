@@ -1,0 +1,363 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-weiss/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-weiss/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7418,
+    "mode": "overlap"
+  },
+  "heightDelta": 95,
+  "differingPixels": 841738,
+  "pct": 31.52,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-weiss/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 29.33,
+  "textBoxes": 138,
+  "textPixels": 270405,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 44.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 20.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 29.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 46.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 60.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 27.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 41.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 48.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 28.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 33.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 17.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 40.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 13.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7418,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.87,
+    "differingPixels": 212832,
+    "compared": {
+      "width": 360,
+      "height": 7514,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 118,
+        "shift": -64,
+        "cumulative": -64
+      },
+      {
+        "y": 734,
+        "shift": -32,
+        "cumulative": -96
+      },
+      {
+        "y": 5575,
+        "shift": 1,
+        "cumulative": -95
+      }
+    ],
+    "maxOffset": 96,
+    "totalShift": 97,
+    "insertedRows": 1,
+    "deletedRows": 96,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17.9,
+        "unaligned": 44.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.7,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.4,
+        "unaligned": 29.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 6.8,
+        "unaligned": 46.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12.4,
+        "unaligned": 60.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 30.1,
+        "unaligned": 27.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 18.9,
+        "unaligned": 41.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.3,
+        "unaligned": 48.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.2,
+        "unaligned": 28.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 5.7,
+        "unaligned": 33.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.1,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.8,
+        "unaligned": 40.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.3,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": null
+      },
+      {
+        "y0": 7500,
+        "y1": 7513,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-weiss/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 75,
+    "totalShift": 97,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 97px total — −64px at y=118, −32px at y=734, +1px at y=5575 (bound 75px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss",
+      "source": "https://www.hugoboss.com/de/herren-alle-neuheiten_weiss/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "88cb14d1e902bd34",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "961f7510b0b3be71",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "f8ddc1aed6144f25",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "81617d58ffda1f14",
+      "shared code": "2bcd3c947f666156",
+      "block category-teaser-slider": "0adb2249ce5a6adf",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 3,
+          "missingButtons": 4,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 17,
+          "offPage": 23,
+          "textNodes": 117,
+          "controls": 191,
+          "total": 3
+        },
+        "groups": [
+          {
+            "kind": "CONTROL CLIPPED",
+            "advisory": false,
+            "n": 2,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-links > p > a",
+            "text": "einloggen",
+            "cutMin": 3,
+            "cutMax": 3
+          },
+          {
+            "kind": "TEXT CLIPPED",
+            "advisory": false,
+            "n": 1,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-text > p > strong",
+            "text": "member early access: bis zu 30 % vorteil",
+            "cutMin": 4,
+            "cutMax": 4
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 16,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "strukturierter rollkragenpullover aus schurwolle mit kaschmi",
+            "cutMin": 2,
+            "cutMax": 300
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cts-track",
+            "path": "div.category-teaser-slider.block > div.cts-track > div.cts-item > a.cts-media",
+            "text": "",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 18,
+          "offPage": 16,
+          "textNodes": 124,
+          "controls": 183,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T15:20:36.175Z"
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss",
+ "at": "2026-12-09T14:27:56.720Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 37,
+  "offPage": 49,
+  "textNodes": 225,
+  "controls": 416,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 36,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit hemd aus stretch-baumwolle",
+   "cutMin": 2,
+   "cutMax": 300
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-breadcrumbs",
+   "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+   "text": "wardrobe essentials",
+   "cutMin": 8,
+   "cutMax": 8
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 38,
+   "offPage": 42,
+   "textNodes": 240,
+   "controls": 405,
+   "total": 0
+  }
+ }
+}

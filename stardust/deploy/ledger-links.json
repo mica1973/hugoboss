@@ -1,0 +1,119 @@
+{
+  "/de/herren-alle-neuheiten-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:09:35.974Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:09:35.975Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:09:46.067Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:09:46.523Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:09:54.592Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:09:56.618Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:04.360Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:07.566Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:15.926Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:18.874Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:27.839Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:30.422Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:10:37.982Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

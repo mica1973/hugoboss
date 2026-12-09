@@ -1,0 +1,139 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "plp-header",
+  "title": "Listing header",
+  "anatomy": [
+    {
+      "part": "breadcrumbs",
+      "selector": ".plp-breadcrumbs",
+      "description": "Trail of links, current page last (plain text)"
+    },
+    {
+      "part": "title",
+      "selector": ".plp-title",
+      "description": "The page h1; an <em> inside is the filter line (block, smaller). No <em> = the one-line title"
+    },
+    {
+      "part": "tabs",
+      "selector": ".plp-tabs",
+      "description": "Horizontal category tabs; the current one carries the 4px underline"
+    },
+    {
+      "part": "tab",
+      "selector": ".plp-tabs-list li",
+      "repeats": true
+    },
+    {
+      "part": "filterbar",
+      "selector": ".plp-filterbar",
+      "description": "Filter toggle + label; sticks under the header once scrolled past (is-sticky / is-scrolling-down)"
+    },
+    {
+      "part": "refinements",
+      "selector": ".plp-refinements",
+      "description": "Active refinement chips + reset link (1280px+)"
+    },
+    {
+      "part": "chip",
+      "selector": ".plp-refinement-tags li",
+      "repeats": true
+    },
+    {
+      "part": "drawer",
+      "selector": ".plp-drawer",
+      "description": "Filter drawer, closed at rest; groups as a nested list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "breadcrumbs",
+      "type": "list",
+      "part": "breadcrumbs",
+      "description": "<ul> before the h1: links, the current page as plain text",
+      "of": [
+        {
+          "name": "crumb",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "<h1>; <em> = filter line"
+    },
+    {
+      "name": "tabs",
+      "type": "list",
+      "part": "tabs",
+      "description": "<ul> after the h1 (current tab in <strong>), optional skip-link paragraph before it",
+      "of": [
+        {
+          "name": "tab",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "filter",
+      "type": "list",
+      "part": "filterbar",
+      "description": "<p> toggle label, optional <ul> of chip links, optional <p> reset link",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        },
+        {
+          "name": "chips",
+          "type": "list",
+          "of": [
+            {
+              "name": "chip",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "name": "reset",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "list",
+      "part": "drawer",
+      "description": "<ul> of groups (label + nested <ul> of options), trailing <p> actions",
+      "of": [
+        {
+          "name": "group",
+          "type": "text"
+        },
+        {
+          "name": "options",
+          "type": "list",
+          "of": [
+            {
+              "name": "option",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "labels",
+      "type": "list",
+      "description": "<ul> of UI strings (breadcrumb skip | - | previous | next), aria-labels only",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

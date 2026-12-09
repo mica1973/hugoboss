@@ -1,0 +1,63 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+[live-session] waiting to pace live navigations to www.hugoboss.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://www.hugoboss.com/us/home vs http://localhost:8791/us-home-proposed.html
+unit 1 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 18,560 273×456 vs served 18,560 273×456 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "men's polos" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture.dch-image-item__pictur" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop men's jackets by hugo boss" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 309,560 273×456 vs served 309,560 273×456 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "men's shirts" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:picture.dch-image-item__pictur" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "shop men's shirts by hugo boss" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 3 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 18,3927 273×456 vs served 18,3927 273×456 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "boss 12 days of gifting" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture.dch-image-item__pictur" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ |
+| image "gift inspiration by hugo boss" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 309,3927 273×456 vs served 309,3927 273×456 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "boss x steiff" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:picture.dch-image-item__pictur" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "boss x steiff collection for men and" | 0,0 273×456 | 0,0 273×456 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 1 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin 0,1622 360×348 vs served 0,1622 360×348 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop gift for men" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| text "gifts for him" | 18,146 324×16 | 18,146 324×16 | 0 | 0 | 0 | 0 | ✓ |
+| text "signature pieces, chosen to make an " | 18,190 272×44 | 18,190 272×44 | 0 | 0 | 0 | 0 | ✓ |
+| link "shop now" | 18,276 64×40 | 18,276 64×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "discover more" | 106,276 93×40 | 106,276 93×40 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin 0,1988 360×348 vs served 0,1988 360×348 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop gifts for women" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| text "gifts for her" | 18,170 324×16 | 18,170 324×16 | 0 | 0 | 0 | 0 | ✓ |
+| text "little luxuries, designed to delight" | 82,214 260×20 | 82,214 260×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "shop now" | 161,276 64×40 | 161,276 64×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "discover more" | 249,276 93×40 | 249,276 93×40 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin 0,2368 360×348 vs served 0,2368 360×348 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| image "boss holiday" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter accessories" | 18,210 324×16 | 18,210 324×16 | 0 | 0 | 0 | 0 | ✓ |
+| link "for him" | 18,276 49×40 | 18,276 49×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "for her" | 91,276 46×40 | 91,276 46×40 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin 0,2734 360×348 vs served 0,2734 360×348 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| image "boss holiday" | 0,0 360×348 | 0,0 360×348 | 0 | 0 | 0 | 0 | ✓ |
+| text "knitwear to treasure" | 18,210 324×16 | 18,210 324×16 | 0 | 0 | 0 | 0 | ✓ |
+| link "for him" | 18,276 49×40 | 18,276 49×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "for her" | 91,276 46×40 | 91,276 46×40 | 0 | 0 | 0 | 0 | ✓ |
+Units: 8 compared; elements within 34, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/us-home-360/units-iter3.json

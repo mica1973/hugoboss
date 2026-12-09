@@ -1,0 +1,300 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/us-home/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/us-home/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6279,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 111249,
+  "pct": 4.98,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/us-home/diff.png",
+  "masks": [
+    {
+      "yA": 812,
+      "h": 76,
+      "yB": 812
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 48
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6279,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.98,
+    "differingPixels": 111249,
+    "compared": {
+      "width": 360,
+      "height": 6279,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 48,
+        "unaligned": 48
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.5,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6279,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 4.98,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.07%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/us-home-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/us-home-proposed.html",
+      "source": "https://www.hugoboss.com/us/home",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "ae1681296a57ecb7",
+      "options": "9feae5c2a9792738",
+      "reference": "8b7135bbb5a147df",
+      "archetype": "8e89867a2b0cd68b",
+      "captures": "32542bc90f66277a",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "021b2aae7ead9be7",
+      "page content": "27fd62718480b899"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 29,
+          "textNodes": 82,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.hb-stories--invert",
+            "path": "div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item > a.hb-story",
+            "text": "men's shirts",
+            "cutMin": 222,
+            "cutMax": 222
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.hb-stories--invert",
+            "path": "li.hb-stories__item > a.hb-story > span.hb-story__content > span.hb-story__copy",
+            "text": "men's shirts",
+            "cutMin": 87,
+            "cutMax": 87
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.l_fadeInUpHint",
+            "path": "div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint > a.hb-story.hb-story--invert",
+            "text": "boss x steiff",
+            "cutMin": 222,
+            "cutMax": 222
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.l_fadeInUpHint",
+            "path": "li.hb-stories__item.l_fadeInUpHint > a.hb-story.hb-story--invert > span.hb-story__content > span.hb-story__copy",
+            "text": "boss x steiff",
+            "cutMin": 90,
+            "cutMax": 90
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 34,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-09T04:16:26.689Z"
+  }
+}

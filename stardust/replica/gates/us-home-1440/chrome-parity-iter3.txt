@@ -1,0 +1,20 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.hugoboss.com/us/home (live side from cache stardust/replica/gates/us-home-1440/chrome-live.json, probed 2026-12-09T03:58:36.500Z — delete the file to re-probe)
+  build: http://localhost:8791/us-home-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 5/5 icons
+  region live:  header.main-header__wrapper.js-main-header — outermost <header>, box 0,32 1440×64; selector #wrapper > header
+  region build: header.hb-header — outermost <header>, box 0,32 1440×64; selector body > header
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: opacity:0 1; build: opacity:0 1) — --strict-names counts them
+
+■ footer: 5 delta(s) — 44 paired of 44/44 texts, 15/15 icons
+  region live:  footer#footer.footer__homepage[role=contentinfo] — [role=contentinfo] landmark, box 0,5240 1440×1415; selector #footer
+  region build: footer#footer.hb-footer.hb-footer--home — outermost <footer>, box 0,5239 1440×1415; selector #footer
+  PAIR         "LIVE CHAT & STYLE ADVICE Mon-Fri: 9 am –"  Δy +2px (428→430)
+  PAIR         "1 800 484 6267 Mon-Fri: 9 am – 9 pm ET S"  Δy +2px (526→528)
+  PAIR         "Email us"  Δy +2px (606→608)
+  PAIR         "Store Locator"  Δy +2px (664→666)
+  PAIR         "Free Shipping over 99 USD"  Δy +2px (486→488)
+
+✗ 5 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,36 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --hb-font: AvertaPE, avertape-fallback, sans-serif;
+  --hb-black: #000000;
+  --hb-white: #ffffff;
+  --hb-page-bg: #f9f9f9;
+  --hb-grey-text: #4a4a4a;
+  --hb-grey-copy: #666666;
+  --hb-grey-line: #b2b2b2;
+  --hb-grey-border: #d7d7d7;
+  --hb-grey-link: #595959;
+  --hb-header-bg: rgb(237 237 237 / 80%);
+  --hb-drawer-bg: #ededed;
+  --hb-footer-bg: #f6f6f6;
+  --hb-footer-legal-bg: #f0f0f0;
+  --hb-footer-dark: #1c1c1c;
+  --hb-flyout-bg: #f9f9f9;
+  --hb-flyout-side-bg: #f2f2f2;
+  --hb-backdrop: rgb(73 68 68 / 70%);
+  --hb-boss-orange: #f26a1b;
+  --hb-gutter: 16px;
+  --hb-radius: 8px;
+  --hb-max-width: 1440px;
+  --hb-banner-height: 0px;
+  --hb-bar-gap: 16px;
+  --nav-height: 72px;
+}
+
+@media (width >= 1280px) {
+  :root {
+    --hb-gutter: 32px;
+    --hb-bar-gap: 32px;
+    --nav-height: 96px;
+  }
+}

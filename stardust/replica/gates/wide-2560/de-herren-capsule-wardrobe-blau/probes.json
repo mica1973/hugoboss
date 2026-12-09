@@ -1,0 +1,104 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T15:48:19.794Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 30,
+   "offPage": 0,
+   "textNodes": 259,
+   "controls": 396,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 15,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "relaxed-fit jacke aus gemusterter schurwolle mit reißverschl",
+    "cutMin": 31,
+    "cutMax": 152
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 5,
+    "clipper": "div.plp-tabs-track",
+    "path": "div.plp-tabs-list > ul > li > a",
+    "text": "unterwäsche",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 5,
+    "clipper": "div.plp-tabs-track",
+    "path": "div.plp-tabs-list > ul > li > a",
+    "text": "unterwäsche",
+    "cutMin": 0,
+    "cutMax": 50
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.plp-tabs-track",
+    "path": "div.plp-tabs-list > ul > li > a",
+    "text": "jogginganzüge",
+    "cutMin": 8,
+    "cutMax": 8
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.plp-tabs-track",
+    "path": "div.plp-tabs-list > ul > li > a",
+    "text": "jogginganzüge",
+    "cutMin": 8,
+    "cutMax": 8
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "text": "",
+    "cutMin": 28,
+    "cutMax": 28
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "text": "zur wunschliste hinzufügen: maine regular-fit jeans aus dunk",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail-viewport",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+    "cutMin": 28,
+    "cutMax": 28
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

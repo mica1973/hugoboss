@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/us/home",
+  "reference": {
+    "dir": "stardust/replica/gates/us-home-360",
+    "capturedAt": "2026-12-09T04:00:40.029Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.07,
+    "variableRows": 76,
+    "maskArg": "812:76"
+  },
+  "note": "reused stardust/replica/gates/us-home-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T04:15:50.313Z"
+}

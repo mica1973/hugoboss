@@ -1,0 +1,57 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun",
+ "at": "2026-12-09T15:18:47.954Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 26,
+  "offPage": 23,
+  "textNodes": 151,
+  "controls": 284,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 25,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "lange wasserabweisende steppjacke mit verdecktem verschluss",
+   "cutMin": 3,
+   "cutMax": 235
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.cts-track",
+   "path": "div.category-teaser-slider.block > div.cts-track > div.cts-item > a.cts-media",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 28,
+   "offPage": 16,
+   "textNodes": 157,
+   "controls": 275,
+   "total": 0
+  }
+ }
+}

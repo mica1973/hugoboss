@@ -1,0 +1,27 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-360/de-herren-mix-match-grau/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 47,
+    "intervals": 14,
+    "chains": 33,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      4999.89999999851,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

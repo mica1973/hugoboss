@@ -1,0 +1,47 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen",
+ "at": "2026-12-09T15:24:00.150Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 37,
+  "offPage": 49,
+  "textNodes": 250,
+  "controls": 440,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 37,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "pullover aus baumwoll-mix mit logo-patch",
+   "cutMin": 4,
+   "cutMax": 234
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 38,
+   "offPage": 42,
+   "textNodes": 297,
+   "controls": 428,
+   "total": 3
+  }
+ }
+}

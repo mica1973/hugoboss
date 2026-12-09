@@ -1,0 +1,139 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-grid",
+  "title": "Product grid",
+  "anatomy": [
+    {
+      "part": "grid",
+      "selector": ".hb-grid",
+      "description": "2 columns, 4 at 1280px+"
+    },
+    {
+      "part": "tile",
+      "selector": ".hb-tile",
+      "repeats": true
+    },
+    {
+      "part": "gallery",
+      "selector": ".hb-tile-media",
+      "description": "Slides (one image each), wishlist toggle, arrows (desktop hover), indicator, quick-shop (mobile)"
+    },
+    {
+      "part": "info",
+      "selector": ".hb-tile-info",
+      "description": "Title link (ellipsis), price, hidden VAT, swatches"
+    },
+    {
+      "part": "swatches",
+      "selector": ".hb-tile-swatches"
+    },
+    {
+      "part": "promo",
+      "selector": ".hb-promo",
+      "repeats": true,
+      "description": "Content tile: image, gradient box with headline, copy, CTA; full row on mobile"
+    },
+    {
+      "part": "pagination",
+      "selector": ".product-grid-container .hb-pagination",
+      "description": "Default-content h3 after the block + progress bar"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tiles",
+      "type": "list",
+      "part": "tile",
+      "required": true,
+      "of": [
+        {
+          "name": "images",
+          "type": "list",
+          "part": "gallery",
+          "of": [
+            {
+              "name": "image",
+              "type": "image"
+            }
+          ]
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "price",
+          "type": "text"
+        },
+        {
+          "name": "vat",
+          "type": "text"
+        },
+        {
+          "name": "brand",
+          "type": "text",
+          "description": "<em>brand line</em> + flag text"
+        },
+        {
+          "name": "swatches",
+          "type": "list",
+          "part": "swatches",
+          "of": [
+            {
+              "name": "swatch",
+              "type": "link",
+              "description": "image link; current colour in <strong>"
+            }
+          ]
+        },
+        {
+          "name": "more",
+          "type": "text",
+          "description": "+ n"
+        }
+      ]
+    },
+    {
+      "name": "promos",
+      "type": "list",
+      "part": "promo",
+      "of": [
+        {
+          "name": "images",
+          "type": "list",
+          "of": [
+            {
+              "name": "image",
+              "type": "image"
+            }
+          ]
+        },
+        {
+          "name": "headline",
+          "type": "text",
+          "description": "<p><strong>"
+        },
+        {
+          "name": "copy",
+          "type": "richtext"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "labels",
+      "type": "list",
+      "description": "UI strings: wishlist | previous | next | quick shop",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

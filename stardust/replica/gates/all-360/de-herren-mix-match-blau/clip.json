@@ -1,0 +1,77 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau",
+ "at": "2026-12-09T14:50:23.606Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 48,
+  "offPage": 26,
+  "textNodes": 180,
+  "controls": 369,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 45,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "boss one slim-fit sakko aus schurwolle",
+   "cutMin": 2,
+   "cutMax": 198
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-breadcrumbs",
+   "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+   "text": "baukasten-anzüge",
+   "cutMin": 70,
+   "cutMax": 70
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "hochzeitsanzüge",
+   "cutMin": 59,
+   "cutMax": 59
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "hochzeitsanzüge",
+   "cutMin": 59,
+   "cutMax": 59
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 49,
+   "offPage": 21,
+   "textNodes": 233,
+   "controls": 358,
+   "total": 3
+  }
+ }
+}

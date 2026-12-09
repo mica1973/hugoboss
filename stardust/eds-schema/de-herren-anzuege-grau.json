@@ -1,0 +1,419 @@
+{
+ "source": "http://localhost:8795/de-herren-anzuege-grau-proposed.html",
+ "width": 1440,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hb-reco",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "BELIEBTESTE STYLES"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Online Special"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "(Wähle deine Größe)"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Maine Regular-Fit Jeans aus bequemem Stretch-Denim in Stay-Black",
+     "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "99,95 €"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Preis inkl. MwSt."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "BOSS Orange"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "| Online Special"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Schwarz"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Schwarz"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Schwarz"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Größere Größen"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "(Wähle deine Größe)"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Maine Regular-Fit Jeans aus bequemem Stretch-Denim in Blau",
+     "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "119,95 €"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Preis inkl. MwSt."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "BOSS Orange"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "| Größere Größen"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Blau"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Blau"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Blau"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "(Wähle deine Größe)"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "Pullover aus extrafeiner Merinowolle mit V-Ausschnitt",
+     "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_404.html"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "149,95 €"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Preis inkl. MwSt."
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "BOSS Black"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "+"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "Online Special"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "(Wähle deine Größe)"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "cta",
+     "order": 50,
+     "text": "Delaware Slim-Fit Jeans aus komfortablem Stretch-Denim",
+     "href": "/de/delaware-slim-fit-jeans-aus-komfortablem-stretch-denim/hbeu50564546_412.html"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "119,95 €"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "Preis inkl. MwSt."
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "BOSS Orange"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "| Online Special"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "Online Special"
+    },
+    {
+     "role": "body",
+     "order": 62,
+     "text": "(Wähle deine Größe)"
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "Schnelleinkauf"
+    },
+    {
+     "role": "cta",
+     "order": 65,
+     "text": "Maine Regular-Fit Jeans aus dunkelblauem Stretch-Denim",
+     "href": "/de/maine-regular-fit-jeans-aus-dunkelblauem-stretch-denim/hbeu50509918_403.html"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "99,95 €"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "Preis inkl. MwSt."
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "BOSS Orange"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "| Online Special"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 71,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "Dunkelblau"
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "Farbe:"
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "Dunkelblau"
+    }
+   ],
+   "imgCount": 53,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.hb-rail__item",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 15,
+      "textRuns": 15
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "hb-reco",
+   "items": [],
+   "imgCount": 0,
+   "editableTexts": 0,
+   "repeats": []
+  }
+ ]
+}

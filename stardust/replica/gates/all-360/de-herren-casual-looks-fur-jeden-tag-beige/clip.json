@@ -1,0 +1,47 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige",
+ "at": "2026-12-09T14:27:56.342Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 29,
+  "offPage": 49,
+  "textNodes": 203,
+  "controls": 350,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 29,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "hoodie aus baumwolle mit logo-aufnäher auf der brust",
+   "cutMin": 4,
+   "cutMax": 265
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 30,
+   "offPage": 42,
+   "textNodes": 242,
+   "controls": 339,
+   "total": 3
+  }
+ }
+}

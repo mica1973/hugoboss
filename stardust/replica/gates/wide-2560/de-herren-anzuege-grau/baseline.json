@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T15:51:49.356Z",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+  "width": 2560,
+  "vh": 900,
+  "height": 8205,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 55,
+    "intervals": 15,
+    "chains": 40,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8205,
+    "pct": 0.03,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8205,
+    8205
+  ],
+  "noiseFloor": 0.03,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 96,
+      "pct": 7.4
+    }
+  ],
+  "variableShare": 1.17,
+  "maskArg": "132:96",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T15:52:41.070Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

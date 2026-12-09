@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_stehkragen/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-stehkragen",
+    "capturedAt": "2026-12-09T12:29:24.809Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-stehkragen/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:29:51.678Z"
+}

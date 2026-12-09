@@ -1,0 +1,629 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T01:32:43Z",
+    "readArtifacts": [
+      "https://www.hugoboss.com/us/home",
+      "stardust/current/pages/*.json",
+      "stardust/current/_computed-styles.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.55.0",
+    "notes": [
+      "Census measured 63 unique pages (36 of the 100 planned URLs redirect or filter to the same listing) at 1440 and 360.",
+      "radius: element-count mode is '0px 2px 2px 0px' (filter chips); area mode 8px; pill 50% on colour swatches — the site is essentially square-cornered.",
+      "Palette dropped: #cccccc (image placeholder bg), #b7b7b7, #666666, #999999, #ffffff4d, #d8d8dc — below top 8.",
+      "@font-face weight 100 maps to the Light file as on the source (both 100 and 300 rules load AvertaPE-Light)."
+    ]
+  },
+  "site": {
+    "name": "HUGO BOSS",
+    "tagline": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+    "originUrl": "https://www.hugoboss.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.hugoboss.com",
+      "role": "primary",
+      "pages": 100
+    }
+  ],
+  "logo": {
+    "source": "inline-svg",
+    "sourceSelector": "svg symbol#boss_logo (header > div > div > div:nth-of-type(1) > a > svg)",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 426,
+    "intrinsicHeight": 120,
+    "renderedWidth": 118,
+    "renderedHeight": 14,
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 4706,
+      "sourceSelectors": [
+        "#wrapper > div:nth-of-type(2) > span > section",
+        "#wrapper > div:nth-of-type(2) > span > section",
+        "#wrapper > div:nth-of-type(2) > span > section"
+      ],
+      "sources": [
+        "/de/herren-casual-looks-fur-jeden-tag_grau/",
+        "/de/herren-alle-neuheiten_schwarz/",
+        "/de/herren-casual-looks-fur-jeden-tag_schwarz/"
+      ],
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#000000",
+      "occurrences": 31682,
+      "sourceSelectors": [
+        "section > div:nth-of-type(1) > div > div:nth-of-type(2) > div > p > b > a",
+        "section > div:nth-of-type(1) > div > div:nth-of-type(2) > div > p > b > a",
+        "section > div:nth-of-type(1) > div > div:nth-of-type(2) > div > p > b > a"
+      ],
+      "sources": [
+        "/de/herren-casual-looks-fur-jeden-tag_gruen/",
+        "/de/herren-casual-looks-fur-jeden-tag_grau/",
+        "/de/herren-casual-looks-fur-jeden-tag_blau/"
+      ],
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#000000",
+      "occurrences": 31682,
+      "sourceSelectors": [
+        "section > div:nth-of-type(1) > div > div:nth-of-type(2) > div > p > b > a",
+        "section > div:nth-of-type(1) > div > div:nth-of-type(2) > div > p > b > a",
+        "section > div:nth-of-type(1) > div > div:nth-of-type(2) > div > p > b > a"
+      ],
+      "sources": [
+        "/de/herren-casual-looks-fur-jeden-tag_gruen/",
+        "/de/herren-casual-looks-fur-jeden-tag_grau/",
+        "/de/herren-casual-looks-fur-jeden-tag_blau/"
+      ],
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#1c1c1c",
+      "occurrences": 130,
+      "sourceSelectors": [
+        "#footer",
+        "#footer",
+        "#footer"
+      ],
+      "sources": [
+        "/us/home",
+        "/de/herren-alle-neuheiten/",
+        "/de/herren-alle-neuheiten_beige/"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#4a4a4a",
+      "occurrences": 2908,
+      "sourceSelectors": [
+        "nav > a:nth-of-type(2)",
+        "nav > a:nth-of-type(2)",
+        "nav > a:nth-of-type(2)"
+      ],
+      "sources": [
+        "/de/herren-capsule-wardrobe_beige/",
+        "/de/herren-capsule-wardrobe_blau/",
+        "/de/herren-capsule-wardrobe_braun/"
+      ],
+      "usedAs": [
+        "border",
+        "text"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#eeeeee",
+      "occurrences": 2826,
+      "sourceSelectors": [
+        "div:nth-of-type(1) > article > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > button:nth-of-type(1) > span:nth-of-type(2)",
+        "div:nth-of-type(1) > article > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > button:nth-of-type(1) > span:nth-of-type(2)",
+        "div:nth-of-type(1) > article > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > button:nth-of-type(1) > span:nth-of-type(2)"
+      ],
+      "sources": [
+        "/de/herren-alle-neuheiten/",
+        "/de/herren-alle-neuheiten_schwarz/",
+        "/de/herren-capsule-wardrobe_blau/"
+      ],
+      "usedAs": [
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "surface-muted",
+      "value": "#f9f9f9e6",
+      "occurrences": 1463,
+      "sourceSelectors": [
+        "#search-result-items > div:nth-of-type(1) > article > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "#search-result-items > div:nth-of-type(1) > article > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "#search-result-items > div:nth-of-type(1) > article > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)"
+      ],
+      "sources": [
+        "/de/herren-alle-neuheiten/",
+        "/de/herren-alle-neuheiten_schwarz/",
+        "/de/herren-capsule-wardrobe_blau/"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "accent-1",
+      "value": "#595959",
+      "occurrences": 693,
+      "sourceSelectors": [
+        "nav > ul > li:nth-of-type(1) > div:nth-of-type(1) > a",
+        "nav > ul > li:nth-of-type(1) > div:nth-of-type(1) > a",
+        "nav > ul > li:nth-of-type(1) > div:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "/de/herren-alle-neuheiten/",
+        "/de/herren-alle-neuheiten_beige/",
+        "/de/herren-alle-neuheiten_blau/"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "AvertaPE",
+      "stack": "\"AvertaPE\", Arial, sans-serif",
+      "weights": [
+        900,
+        800,
+        400,
+        300
+      ],
+      "sizes": [
+        "32px",
+        "20px",
+        "24px",
+        "16px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    "bodyFamily": {
+      "name": "AvertaPE",
+      "stack": "\"AvertaPE\", Arial, sans-serif",
+      "weights": [
+        100,
+        300,
+        400,
+        700
+      ],
+      "sizes": [
+        "15px",
+        "14px",
+        "12px",
+        "11px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [],
+      "sourceSelectors": [
+        "p",
+        "a",
+        "li",
+        "button"
+      ]
+    },
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.688,
+        1.333,
+        1.2,
+        1.25
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/fonts/averta/AvertaPE-Light.woff2",
+        "family": "AvertaPE",
+        "weight": 100,
+        "style": "normal",
+        "localPath": "stardust/current/assets/fonts/AvertaPE-Light.woff2",
+        "sourceCssRule": "@font-face { font-family: \"AvertaPE\"; font-weight: 100; font-style: normal; font-display: swap; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/fonts/averta/AvertaPE-Light.woff2",
+        "family": "AvertaPE",
+        "weight": 300,
+        "style": "normal",
+        "localPath": "stardust/current/assets/fonts/AvertaPE-Light.woff2",
+        "sourceCssRule": "@font-face { font-family: \"AvertaPE\"; font-weight: 300; font-style: normal; font-display: swap; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/fonts/averta/AvertaPE-Regular.woff2",
+        "family": "AvertaPE",
+        "weight": 400,
+        "style": "normal",
+        "localPath": "stardust/current/assets/fonts/AvertaPE-Regular.woff2",
+        "sourceCssRule": "@font-face { font-family: \"AvertaPE\"; font-weight: 400; font-style: normal; font-display: swap; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/fonts/averta/AvertaPE-Bold.woff2",
+        "family": "AvertaPE",
+        "weight": 700,
+        "style": "normal",
+        "localPath": "stardust/current/assets/fonts/AvertaPE-Bold.woff2",
+        "sourceCssRule": "@font-face { font-family: \"AvertaPE\"; font-weight: 700; font-style: normal; font-display: swap; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/fonts/averta/AvertaPE-Extrabold.woff2",
+        "family": "AvertaPE",
+        "weight": 900,
+        "style": "normal",
+        "localPath": "stardust/current/assets/fonts/AvertaPE-Extrabold.woff2",
+        "sourceCssRule": "@font-face { font-family: \"AvertaPE\"; font-weight: 900; font-style: normal; font-display: swap; }",
+        "licensingFlag": "private"
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": 32,
+        "fontWeight": "900",
+        "count": 62,
+        "score": 566.93
+      },
+      "h2": {
+        "fontSize": 20,
+        "fontWeight": "900",
+        "count": 124,
+        "score": 501.1
+      },
+      "h3": {
+        "fontSize": 32,
+        "fontWeight": "900",
+        "count": 62,
+        "score": 566.93
+      }
+    }
+  },
+  "spacing": {
+    "baseUnit": null,
+    "scale": [],
+    "sectionPadding": null,
+    "containerMaxWidth": null,
+    "gridGap": null
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "0px",
+      "secondary": "2px",
+      "pill": "50%",
+      "occurrences": {
+        "50%": 13051,
+        "0px 2px 2px 0px": 1277,
+        "8px": 126,
+        "100px": 60,
+        "90px": 4,
+        "28px": 2
+      }
+    },
+    "shadows": [
+      {
+        "value": "rgb(255, 255, 255) 0px 0px 0px 2px, rgb(0, 0, 0) 0px 0px 0px 3px",
+        "count": 2101,
+        "sources": [
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+            "selector": "div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div > div > a:nth-of-type(1) > img"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_beige/",
+            "selector": "div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div > div > a:nth-of-type(1) > img"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_blau/",
+            "selector": "div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div > div > a:nth-of-type(1) > img"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_braun/",
+            "selector": "div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div > div > a:nth-of-type(1) > img"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_gemustert/",
+            "selector": "div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div > div > a > img"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px, rgba(0, 0, 0, 0.19) 0px 6px 20px 0px",
+        "count": 124,
+        "sources": [
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+            "selector": "#wrapper > div:nth-of-type(11)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_beige/",
+            "selector": "#wrapper > div:nth-of-type(11)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_blau/",
+            "selector": "#wrapper > div:nth-of-type(11)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_braun/",
+            "selector": "#wrapper > div:nth-of-type(11)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_gemustert/",
+            "selector": "#wrapper > div:nth-of-type(11)"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.24) 0px 1px 2px 0px",
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://www.hugoboss.com/us/home",
+            "selector": "#usntA42Toggle"
+          },
+          {
+            "url": "https://www.hugoboss.com/us/home",
+            "selector": "#usntA42Icon"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(to left, rgb(249, 249, 249), rgba(0, 0, 0, 0))",
+        "count": 104,
+        "area": 124160,
+        "sources": [
+          {
+            "url": "https://www.hugoboss.com/de/herren-anzuege_beige/",
+            "selector": "#primary > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-anzuege_blau/",
+            "selector": "#primary > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-anzuege_braun/",
+            "selector": "#primary > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+            "selector": "#primary > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-anzuege_gruen/",
+            "selector": "#primary > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 100%)",
+        "count": 76,
+        "area": 6511721,
+        "sources": [
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+            "selector": "#search-result-items > div:nth-of-type(7) > div > section > a > div > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+            "selector": "#search-result-items > div:nth-of-type(13) > div > section > a > div > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+            "selector": "#search-result-items > div:nth-of-type(23) > div > section > a > div > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_blau/",
+            "selector": "#search-result-items > div:nth-of-type(7) > div > section > a > div > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_blau/",
+            "selector": "#search-result-items > div:nth-of-type(13) > div > section > a > div > div:nth-of-type(2) > div"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(rgba(238, 238, 238, 0) 0px, rgb(238, 238, 238) 100%)",
+        "count": 10,
+        "area": 1206560,
+        "sources": [
+          {
+            "url": "https://www.hugoboss.com/de/herren-anzuege_blau/",
+            "selector": "#search-result-items > div:nth-of-type(23) > div > section > div:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-mix-match_beige/",
+            "selector": "#search-result-items > div:nth-of-type(23) > div > section > div:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-mix-match_blau/",
+            "selector": "#search-result-items > div:nth-of-type(23) > div > section > div:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-mix-match_braun/",
+            "selector": "#search-result-items > div:nth-of-type(23) > div > section > div:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://www.hugoboss.com/de/herren-mix-match_schwarz/",
+            "selector": "#search-result-items > div:nth-of-type(23) > div > section > div:nth-of-type(1) > div:nth-of-type(2) > div"
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "product-grid-4up",
+        "evidence": "listing pages: 4-column portrait product tiles (#search-result-items)"
+      },
+      {
+        "name": "hero-with-image",
+        "evidence": "us-home full-bleed photo hero"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "five-column footer on every page"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "header flyout categories on every page"
+      },
+      {
+        "name": "promo-bar",
+        "evidence": "black top promo bar"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#000000",
+        "color": "#ffffff",
+        "borderRadius": "0px",
+        "padding": null,
+        "fontWeight": 400
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#f6f6f6",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "shadow": null,
+      "border": null
+    },
+    "inputs": {
+      "borderRadius": "0px",
+      "padding": null,
+      "border": "1px solid #000000",
+      "focusRing": null
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 100,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Search",
+        "Wishlist"
+      ],
+      "exampleSlug": "us-home",
+      "exampleSelector": "header.main-header__wrapper",
+      "examplePages": [
+        "us-home",
+        "de-herren-alle-neuheiten-schwarz"
+      ]
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 100,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "exampleSlug": "us-home",
+      "exampleSelector": "#footer",
+      "examplePages": [
+        "us-home",
+        "de-herren-alle-neuheiten-schwarz"
+      ]
+    },
+    {
+      "name": "discover-more",
+      "kind": "cross-promo",
+      "occurrences": 99,
+      "headingSequence": [
+        "Entdecke Mehr"
+      ],
+      "ctaLabels": [],
+      "exampleSlug": "de-herren-alle-neuheiten-schwarz",
+      "exampleSelector": "#main",
+      "examplePages": [
+        "de-herren-alle-neuheiten-schwarz"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "kind": "breadcrumb",
+      "occurrences": 99,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "exampleSlug": "de-herren-anzuege-blau",
+      "exampleSelector": "nav.breadcrumb",
+      "examplePages": [
+        "de-herren-anzuege-blau"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": null,
+    "heroSubcopy": null,
+    "heroImage": null,
+    "heroMedium": null,
+    "primaryCTALabel": "Shop now",
+    "firstParagraph": "Wishlist",
+    "ctaSamples": [
+      "Shop now",
+      "MEHR PRODUKTE",
+      "Entdecke Mehr"
+    ],
+    "navItems": [
+      "Men",
+      "Women",
+      "Kids",
+      "Gifts",
+      "Discover"
+    ],
+    "footerHeadings": []
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "brand"
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau",
+ "at": "2026-12-09T12:12:09.505Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 11,
+  "offPage": 1,
+  "textNodes": 149,
+  "controls": 195,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 8,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "zweiteiliger slim-fit anzug aus performance-stretch-twill",
+   "cutMin": 16,
+   "cutMax": 300
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile-media",
+   "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+   "text": "",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail-viewport",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+   "text": "| online special",
+   "cutMin": 61,
+   "cutMax": 61
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 41,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 13,
+   "offPage": 7,
+   "textNodes": 201,
+   "controls": 192,
+   "total": 41
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau",
+ "at": "2026-12-09T15:22:24.438Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 1,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 2,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 15,
+  "offPage": 49,
+  "textNodes": 137,
+  "controls": 207,
+  "total": 3
+ },
+ "groups": [
+  {
+   "kind": "CONTROL CLIPPED",
+   "advisory": false,
+   "n": 2,
+   "clipper": "div.hb-topbanner-box",
+   "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-links > p > a",
+   "text": "einloggen",
+   "cutMin": 3,
+   "cutMax": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "div.hb-topbanner-box",
+   "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-text > p > strong",
+   "text": "member early access: bis zu 30 % vorteil",
+   "cutMin": 4,
+   "cutMax": 4
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 14,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "pullover aus merinowolle mit logo-stickerei",
+   "cutMin": 3,
+   "cutMax": 243
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-breadcrumbs",
+   "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+   "text": "wardrobe essentials",
+   "cutMin": 8,
+   "cutMax": 8
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 16,
+   "offPage": 42,
+   "textNodes": 146,
+   "controls": 197,
+   "total": 3
+  }
+ }
+}

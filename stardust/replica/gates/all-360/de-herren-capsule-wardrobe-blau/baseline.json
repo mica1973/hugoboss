@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:25:36.099Z",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_blau/",
+  "width": 360,
+  "vh": 900,
+  "height": 12586,
+  "settle": true,
+  "chunks": 14,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 104,
+    "intervals": 14,
+    "chains": 90,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 12586,
+    "pct": 0.14,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    12586,
+    12586
+  ],
+  "noiseFloor": 0.08,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3052,
+      "h": 376,
+      "pct": 6.1
+    },
+    {
+      "y": 6412,
+      "h": 56,
+      "pct": 1.9
+    }
+  ],
+  "variableShare": 3.43,
+  "maskArg": "3052:376,6412:56",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:26:33.984Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

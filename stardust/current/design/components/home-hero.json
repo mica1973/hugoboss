@@ -1,0 +1,19 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "home-hero",
+  "title": "Home hero",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "text",
+      "type": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

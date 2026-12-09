@@ -1,0 +1,38 @@
+{
+  "/de/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T04:52:05.457Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T04:52:05.457Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/us/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T04:52:12.690Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/us/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T04:52:12.766Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

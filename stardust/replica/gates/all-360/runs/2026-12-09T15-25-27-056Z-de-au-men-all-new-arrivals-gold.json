@@ -1,0 +1,264 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-09T15:25:27.055Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.hugoboss.com",
+    "eds": "https://main--72329309--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "de-au-men-all-new-arrivals-gold",
+      "de-herren-capsule-wardrobe-kragenlos"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 0,
+    "pixelOnlyPass": 2,
+    "overridePass": 1,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 1,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "path": "/de/au-men-all-new-arrivals-gold",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 35.48,
+      "textPct": 28.79,
+      "heightDelta": 95,
+      "originH": 13498,
+      "edsH": 13403,
+      "alignedPct": 2.74,
+      "alignedUsed": true,
+      "totalShift": 95,
+      "steps": [
+        {
+          "y": 118,
+          "shift": -64,
+          "cumulative": -64
+        },
+        {
+          "y": 677,
+          "shift": -31,
+          "cumulative": -95
+        }
+      ],
+      "offsetBound": 135,
+      "offsetTolerance": 674,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 4,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page",
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "session-variable",
+        "waives": [
+          "content"
+        ],
+        "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-au-men-all-new-arrivals-gold",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:43.9%",
+        "500-1000:20.6%",
+        "1000-1500:36.9%",
+        "1500-2000:58.6%",
+        "2000-2500:58.5%",
+        "2500-3000:40.1%",
+        "3000-3500:47.7%",
+        "3500-4000:49.3%",
+        "4000-4500:30.6%",
+        "4500-5000:31.5%",
+        "5000-5500:35.4%",
+        "5500-6000:54.1%",
+        "6000-6500:31.1%",
+        "6500-7000:34.7%",
+        "7000-7500:36.4%",
+        "7500-8000:36.4%",
+        "8000-8500:34.4%",
+        "8500-9000:30%",
+        "9000-9500:35.6%",
+        "9500-10000:35.3%",
+        "10000-10500:38%",
+        "10500-11000:28.9%",
+        "11000-11500:35%",
+        "12000-12500:37.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "path": "/de/herren-capsule-wardrobe-kragenlos",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.44,
+      "textPct": 14.45,
+      "heightDelta": 1,
+      "originH": 3156,
+      "edsH": 3155,
+      "alignedPct": 2.14,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 325,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 32,
+      "offsetTolerance": 157,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 3,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "AvertaPE",
+          "side": "eds"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "font-not-loaded:AvertaPE"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page",
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 252,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.28%)",
+      "reference": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-kragenlos",
+      "noiseFloor": 0.28,
+      "variableRows": 252,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

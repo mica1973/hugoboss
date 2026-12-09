@@ -1,0 +1,1289 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T01:34:13.609Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "us-home",
+  "url": "https://www.hugoboss.com/us/home",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T01:34:13.609Z",
+  "finalUrl": "https://www.hugoboss.com/us/home",
+  "title": "HUGO BOSS Official Online Shop | Menswear & Womenswear",
+  "description": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+  "og": {
+    "title": "HUGO BOSS Official Online Shop | Menswear & Womenswear",
+    "description": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+    "image": "https://images.hugoboss.com/is/image/boss/logo_social_sharing?$social_sharing$",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "TOP CATEGORIES"
+    },
+    {
+      "tag": "h2",
+      "text": "HIGHLIGHTS"
+    }
+  ],
+  "body": [
+    "Sale Sale Sale Sale Men Men All Men's Sale Polo Shirts T-Shirts Shirts Sweaters & Cardigans Sweatshirts & Jogging Pants Jackets & Coats Suits Sport Coats Pants Jeans Loungewear Tracksuits Underwear & Nightwear Shoes Accessories Women Women All Women's Sale Dresses Blazers Tops Blouses Pants Skirts Jackets & Coats Sweaters & Cardigans T-Shirts Jeans Shoes Accessories",
+    "Men Men Men Men Brands Brands New In New In All New Arrivals Clothing Shoes Accessories Clothing Clothing All Clothing Big & Tall Suits Sport Coats Jackets & Coats Shirts Polo Shirts T-Shirts Sweaters & Cardigans Jeans Pants & Trousers Suit Separates Tracksuits Sweatshirts & Jogging Pants Shorts Underwear Swimwear Essentials Shoes Shoes All Shoes Sneakers Casual Shoes Dress Shoes Boots Sandals Accessories Accessories All Accessories Watches Bags Belts Cologne Cufflinks & Jewelry Glasses & Sunglasses Ties & Pocket Squares Wallets & Key Rings Scarves Hats & Gloves Socks Sports Sports All Sportswear Tennis Collection Golf Collection Gym & Running Swimwear",
+    "Women Women Women Women Brands Brands New In New In All New Arrivals Clothing Shoes Accessories Clothing Clothing All Clothing Dresses Blouses Jackets & Coats Suits Tailored Jackets Tops Sweaters & Cardigans Sweatshirts T-Shirts Jeans Pants Skirts Tracksuits Essentials Shoes Shoes All Shoes Sneakers Pumps Sandals Flats Accessories Accessories All Accessories Bags Belts Watches Jewelry Glasses & Sunglasses Perfume Hats & Gloves Scarves",
+    "Kids Kids Kids Kids Boys Boys Shop all for Boys Babies (Age 0-1) Toddlers (Age 1-3) Juniors (Age 4-14) Tops Bottoms Onesies & Matching Sets Shoes Girls Girls Shop all for Girls Babies (Age 0-1) Juniors (Age 4-14) Tops Bottoms Dresses, Sets, & Onesies Shoes Accessories Accessories All Accessories Baby Accessories Hats & Scarves",
+    "Gifts Gifts Gifts Gifts Men Men All Gifts Watches Cufflinks & Jewelry Cologne Bags Home & Lifestyle Gift Card Gifts Inspiration Women Women All Gifts Jewelry Watches Perfume Bags & Wallets Gift Card Gifts Inspiration",
+    "Discover Discover Discover Discover Men's Highlights Men's Highlights Just for You Art of Tailoring Winter Outfits Special Occasions Be Your Own BOSS BOSS BY BECKHAM Porsche x BOSS HUGO x RB HUGO x entire studios BOSS x Aston Martin Performance BOSS SELECTED BY SHOHEI OHTANI Big & Tall Best Sellers Essentials Red Means Go Online Exclusives Wear To Work Tennis Collection Inspiration Women's Highlights Women's Highlights Winter Outfits Special Occasions Be Your Own BOSS Red Means Go HUGO x entire studios Business Outfits Best Sellers Essentials Online Exclusives Inspiration HUGO BOSS XP HUGO BOSS XP Men's Brandlines Men's Brandlines Women's Brandlines Women's Brandlines",
+    "Search",
+    "Login or register",
+    "Wishlist",
+    "Shopping Cart & Checkout 0",
+    "Signature pieces, chosen to make an impression.",
+    "Little luxuries, designed to delight.",
+    "Shop now",
+    "A century ago, HUGO BOSS began in Germany as a small factory and grew into a global fashion icon. Today, it offers two brands: BOSS and HUGO. BOSS is known for tailoring excellence, offering suits, smart casual wear, such as men's jeans and women's blouses, and refined accessories, blending timeless elegance with modern touches.",
+    "HUGO, launched in the 1990s, embraces self-expression with fashion-forward pieces, vibrant colors, and innovative cuts, appealing to a trend-conscious audience. Together, BOSS and HUGO balance tradition and innovation, ensuring quality craftsmanship. Discover timeless, confident style from BOSS and HUGO.",
+    "Join HUGO BOSS XP Register to unlock exclusive offers and benefits, for members only.",
+    "© 2026 HUGO BOSS All rights reserved."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Enable accessibility",
+      "href": null
+    },
+    {
+      "label": "HUGO BOSS",
+      "href": "https://www.hugoboss.com/us/home"
+    },
+    {
+      "label": "Sale Sale",
+      "href": "https://www.hugoboss.com/us/sale/"
+    },
+    {
+      "label": "Men Men",
+      "href": "https://www.hugoboss.com/us/men/"
+    },
+    {
+      "label": "Women Women",
+      "href": "https://www.hugoboss.com/us/women/"
+    },
+    {
+      "label": "Kids Kids",
+      "href": "https://www.hugoboss.com/us/boss-kids/"
+    },
+    {
+      "label": "Gifts Gifts",
+      "href": "https://www.hugoboss.com/us/gifts-men/"
+    },
+    {
+      "label": "Discover Discover",
+      "href": "https://www.hugoboss.com/us/all-brands/discover/"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Login or register",
+      "href": "https://www.hugoboss.com/us/account?requestSource=backlink"
+    },
+    {
+      "label": "Wishlist",
+      "href": "/us/wishlist"
+    },
+    {
+      "label": "Shopping Cart & Checkout 0",
+      "href": "/us/cart"
+    },
+    {
+      "label": "Shop Men",
+      "href": "https://www.hugoboss.com/us/sale-men-all-styles/"
+    },
+    {
+      "label": "Shop Women",
+      "href": "https://www.hugoboss.com/us/sale-women-all-styles/"
+    },
+    {
+      "label": "MEN'S POLOS",
+      "href": "https://www.hugoboss.com/us/sale-men-polos/"
+    },
+    {
+      "label": "MEN'S SHIRTS",
+      "href": "https://www.hugoboss.com/us/sale-men-shirts/"
+    },
+    {
+      "label": "MEN'S KNITWEAR",
+      "href": "https://www.hugoboss.com/us/sale-men-sweaters-cardigans/"
+    },
+    {
+      "label": "MEN'S JACKETS & COATS",
+      "href": "https://www.hugoboss.com/us/sale-men-jackets-coats/"
+    },
+    {
+      "label": "WOMEN'S KNITWEAR",
+      "href": "https://www.hugoboss.com/us/sale-women-sweaters-cardigans/"
+    },
+    {
+      "label": "WOMEN'S JACKETS",
+      "href": "https://www.hugoboss.com/us/sale-women-tailored-jackets/"
+    },
+    {
+      "label": "WOMEN'S COATS",
+      "href": "https://www.hugoboss.com/us/sale-women-jackets-coats/"
+    },
+    {
+      "label": "WOMEN'S TROUSERS",
+      "href": "https://www.hugoboss.com/us/sale-women-pants/"
+    },
+    {
+      "label": "For him",
+      "href": "https://www.hugoboss.com/us/gifts-men/"
+    },
+    {
+      "label": "For her",
+      "href": "https://www.hugoboss.com/us/gifts-women/"
+    },
+    {
+      "label": "Be inspired",
+      "href": "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/"
+    },
+    {
+      "label": "Shop now",
+      "href": "https://www.hugoboss.com/us/all-brands/men/gifts/all-gifts/"
+    },
+    {
+      "label": "Discover more",
+      "href": "https://www.hugoboss.com/us/gifts-men/"
+    },
+    {
+      "label": "Shop now",
+      "href": "https://www.hugoboss.com/us/all-brands/women/gifts/all-gifts/"
+    },
+    {
+      "label": "Discover more",
+      "href": "https://www.hugoboss.com/us/gifts-women/"
+    },
+    {
+      "label": "For him",
+      "href": "https://www.hugoboss.com/us/men-accessories/"
+    },
+    {
+      "label": "For her",
+      "href": "https://www.hugoboss.com/us/women-accessories/"
+    },
+    {
+      "label": "For him",
+      "href": "https://www.hugoboss.com/us/men-knitwear/"
+    },
+    {
+      "label": "For her",
+      "href": "https://www.hugoboss.com/us/women-knitwear/"
+    },
+    {
+      "label": "For him",
+      "href": "https://www.hugoboss.com/us/men-sneakers/"
+    },
+    {
+      "label": "For her",
+      "href": "https://www.hugoboss.com/us/women-sneakers/"
+    },
+    {
+      "label": "BAGS SHE'LL LOVE Shop now",
+      "href": "https://www.hugoboss.com/us/women-bags/"
+    },
+    {
+      "label": "BOSS 12 DAYS OF GIFTING",
+      "href": "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/#12gifts"
+    },
+    {
+      "label": "BOSS x STEIFF",
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-steiff/"
+    },
+    {
+      "label": "WINTER WARDROBE",
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/"
+    },
+    {
+      "label": "0:000:00 / 0:08AUDIOdefaultEmail LinkWrong email addressPrimary Email Address*Add Another Email AddressWrong email addressFrom*MessageCancelSend Email320x240640x4801280x960Custom SizeGet Embed CodeTo get embed code, copy and paste: Embed Size640x480CancelSelect AllShare LinkTo share this link, copy and paste:CancelSelect All SEASONAL WARDROBE ESSENTIALS",
+      "href": "#"
+    },
+    {
+      "label": "WINTER ESSENTIALS FOR LITTLE BOSSES",
+      "href": "https://www.hugoboss.com/us/boss-kids/"
+    },
+    {
+      "label": "BOSS BY BECKHAM",
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/"
+    },
+    {
+      "label": "BOSS PERFORMANCE",
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-performance/"
+    },
+    {
+      "label": "PORSCHE x BOSS",
+      "href": "https://www.hugoboss.com/us/boss-porsche/"
+    },
+    {
+      "label": "BOSS MEN'S BRAND LINES",
+      "href": "https://www.hugoboss.com/us/all-brands/boss-brandlines/"
+    },
+    {
+      "label": "BOSS WOMEN'S BRAND LINES",
+      "href": "https://www.hugoboss.com/us/boss-brandlines-women/"
+    },
+    {
+      "label": "men's jeans",
+      "href": "https://www.hugoboss.com/us/men-jeans/"
+    },
+    {
+      "label": "women's blouses",
+      "href": "https://www.hugoboss.com/us/women-blouses/"
+    },
+    {
+      "label": "Log in / Sign up",
+      "href": "https://www.hugoboss.com/us/account"
+    },
+    {
+      "label": "Register now to experience a world of exclusive perks in our HUGO BOSS XP loyalty programme. Shop online and/or in store – the more you spend, the more benefits and rewards you receive.",
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/"
+    },
+    {
+      "label": "Discover more",
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/"
+    },
+    {
+      "label": "Reconnect with our updated app. Find bold designs and sophisticated styles with ease, whether you're browsing on the couch or on your daily commute to work. Rediscover BOSS today.",
+      "href": "https://www.hugoboss.com/us/app/"
+    },
+    {
+      "label": "Discover more",
+      "href": "https://www.hugoboss.com/us/app/"
+    },
+    {
+      "label": "LIVE CHAT & STYLE ADVICEMon-Fri: 9 am – 9 pm ETSat-Sun: 9 am – 7 pm ET",
+      "href": "#"
+    },
+    {
+      "label": "Email us",
+      "href": "https://www.hugoboss.com/us/contactus?=&="
+    },
+    {
+      "label": "Store Locator",
+      "href": "https://www.hugoboss.com/us/stores"
+    },
+    {
+      "label": "Help & Contact",
+      "href": "https://www.hugoboss.com/us/contactus"
+    },
+    {
+      "label": "At your Service",
+      "href": "https://www.hugoboss.com/us/omnichannel-service/"
+    },
+    {
+      "label": "Free Shipping over 99 USD",
+      "href": "https://www.hugoboss.com/us/customer-service/shipping/standard-shipping/standard-delivery.html"
+    },
+    {
+      "label": "Free Returns",
+      "href": "https://www.hugoboss.com/us/customer-service/free-returns/free-returns/returns.html"
+    },
+    {
+      "label": "Return Label",
+      "href": "https://returns.parcellab.com/preview/?user=1612707&langCode=en&countryCode=us"
+    },
+    {
+      "label": "Ship to Store",
+      "href": "https://www.hugoboss.com/us/ship-to-store/"
+    },
+    {
+      "label": "Order Status",
+      "href": "https://www.hugoboss.com/us/orderstatus"
+    },
+    {
+      "label": "Gift Card",
+      "href": "https://www.hugoboss.com/us/gift-card/"
+    },
+    {
+      "label": "Secure Payment",
+      "href": "https://www.hugoboss.com/us/customer-service/payment/general-information/general-information-payment.html"
+    },
+    {
+      "label": "HUGO BOSS XP",
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://www.hugoboss.com/us/contactus"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.hugoboss.com/global/en"
+    },
+    {
+      "label": "Investor Relations",
+      "href": "https://group.hugoboss.com/en/investors"
+    },
+    {
+      "label": "Sustainability",
+      "href": "https://group.hugoboss.com/en/responsibility"
+    },
+    {
+      "label": "Press",
+      "href": "https://group.hugoboss.com/en/newsroom"
+    },
+    {
+      "label": "HUGO BOSS Black Friday",
+      "href": "https://www.hugoboss.com/us/black-friday-event/"
+    },
+    {
+      "label": "Corporate Website",
+      "href": "https://group.hugoboss.com/en"
+    },
+    {
+      "label": "AppStore",
+      "href": "https://apps.apple.com/dk/app/hugo-boss/id336828564"
+    },
+    {
+      "label": "image/svg+xml",
+      "href": "https://play.google.com/store/apps/details?id=com.hugoboss.hugoboss"
+    },
+    {
+      "label": "United States",
+      "href": "#"
+    },
+    {
+      "label": "FAQs",
+      "href": "https://www.hugoboss.com/us/omnichannel-service/"
+    },
+    {
+      "label": "Imprint",
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/imprint/about-us.html"
+    },
+    {
+      "label": "Privacy Statement",
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/privacy-statement/privacy-statement.html"
+    },
+    {
+      "label": "Accessibility Statement",
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+    },
+    {
+      "label": "Terms & Conditions",
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+    },
+    {
+      "label": "Terms & Conditions HUGO BOSS XP",
+      "href": "https://www.hugoboss.com/us/terms-and-conditions-experience/terms-conditions-experience.html"
+    },
+    {
+      "label": "CA Supply Chain Disclosure",
+      "href": "https://www.hugoboss.com/us/customer-service/ca-supply-chain-disclosure.html/ca-supply-chain-disclosure/ca-supply-chain-disclosure.html"
+    },
+    {
+      "label": "Your Privacy Choices",
+      "href": "#"
+    }
+  ],
+  "links": [
+    "https://www.hugoboss.com/us/home",
+    "https://www.hugoboss.com/us/home#main",
+    "https://www.hugoboss.com/us/sale/",
+    "https://www.hugoboss.com/us/sale-men/",
+    "https://www.hugoboss.com/us/sale-men-all-styles/",
+    "https://www.hugoboss.com/us/sale-men-polos/",
+    "https://www.hugoboss.com/us/sale-men-t-shirts/",
+    "https://www.hugoboss.com/us/sale-men-shirts/",
+    "https://www.hugoboss.com/us/sale-men-sweaters-cardigans/",
+    "https://www.hugoboss.com/us/sale-men-sweatshirts-and-jogging-pants/",
+    "https://www.hugoboss.com/us/sale-men-jackets-coats/",
+    "https://www.hugoboss.com/us/sale-men-suits/",
+    "https://www.hugoboss.com/us/sale-men-tailored-jackets/",
+    "https://www.hugoboss.com/us/sale-men-pants/",
+    "https://www.hugoboss.com/us/sale-men-jeans/",
+    "https://www.hugoboss.com/us/sale-men-loungewear/",
+    "https://www.hugoboss.com/us/sale-men-tracksuits/",
+    "https://www.hugoboss.com/us/sale-men-underwear/",
+    "https://www.hugoboss.com/us/sale-men-shoes/",
+    "https://www.hugoboss.com/us/sale-men-accessories/",
+    "https://www.hugoboss.com/us/sale-women/",
+    "https://www.hugoboss.com/us/sale-women-all-styles/",
+    "https://www.hugoboss.com/us/sale-women-dresses/",
+    "https://www.hugoboss.com/us/sale-women-tailored-jackets/",
+    "https://www.hugoboss.com/us/sale-women-tops/",
+    "https://www.hugoboss.com/us/sale-women-blouses/",
+    "https://www.hugoboss.com/us/sale-women-pants/",
+    "https://www.hugoboss.com/us/sale-women-skirts/",
+    "https://www.hugoboss.com/us/sale-women-jackets-coats/",
+    "https://www.hugoboss.com/us/sale-women-sweaters-cardigans/",
+    "https://www.hugoboss.com/us/sale-women-t-shirts/",
+    "https://www.hugoboss.com/us/sale-women-jeans/",
+    "https://www.hugoboss.com/us/sale-women-shoes/",
+    "https://www.hugoboss.com/us/sale-women-accessories/",
+    "https://www.hugoboss.com/us/men/",
+    "https://www.hugoboss.com/us/all-brands/men/our-brands/",
+    "https://www.hugoboss.com/us/men-all-new-arrivals/",
+    "https://www.hugoboss.com/us/men-new-arrivals-clothing/",
+    "https://www.hugoboss.com/us/men-new-arrivals-shoes/",
+    "https://www.hugoboss.com/us/men-new-arrivals-accessoires/",
+    "https://www.hugoboss.com/us/men-all-categories/",
+    "https://www.hugoboss.com/us/men-clothing/",
+    "https://www.hugoboss.com/us/men-big-and-tall/",
+    "https://www.hugoboss.com/us/men-suits/",
+    "https://www.hugoboss.com/us/men-tailored-jackets/",
+    "https://www.hugoboss.com/us/men-jackets-coats/",
+    "https://www.hugoboss.com/us/men-shirts/",
+    "https://www.hugoboss.com/us/men-polo-shirts/",
+    "https://www.hugoboss.com/us/men-t-shirts/",
+    "https://www.hugoboss.com/us/men-knitwear/",
+    "https://www.hugoboss.com/us/men-jeans/",
+    "https://www.hugoboss.com/us/men-pants/",
+    "https://www.hugoboss.com/us/men-suit-separates/",
+    "https://www.hugoboss.com/us/men-tracksuits/",
+    "https://www.hugoboss.com/us/all-brands/men/clothing/sweatshirts-jogging-pants/",
+    "https://www.hugoboss.com/us/men-shorts/",
+    "https://www.hugoboss.com/us/men-underwear-and-nightwear/",
+    "https://www.hugoboss.com/us/men-beachwear/",
+    "https://www.hugoboss.com/us/all-brands/men/features/essentials/",
+    "https://www.hugoboss.com/us/men-all-shoes/",
+    "https://www.hugoboss.com/us/men-shoes/",
+    "https://www.hugoboss.com/us/men-sneakers/",
+    "https://www.hugoboss.com/us/men-casual-shoes/",
+    "https://www.hugoboss.com/us/men-business-shoes/",
+    "https://www.hugoboss.com/us/men-boots/",
+    "https://www.hugoboss.com/us/men-sandals/",
+    "https://www.hugoboss.com/us/men-casual-socks/",
+    "https://www.hugoboss.com/us/men-accessories/",
+    "https://www.hugoboss.com/us/men-watches/",
+    "https://www.hugoboss.com/us/men-bags-luggage/",
+    "https://www.hugoboss.com/us/men-belts/",
+    "https://www.hugoboss.com/us/cologne-men/",
+    "https://www.hugoboss.com/us/men-cufflinks-pins/",
+    "https://www.hugoboss.com/us/men-glasses/",
+    "https://www.hugoboss.com/us/men-ties-bow-ties-pocket-squares/",
+    "https://www.hugoboss.com/us/men-wallets-key-rings/",
+    "https://www.hugoboss.com/us/men-scarves/",
+    "https://www.hugoboss.com/us/men-hats-gloves/",
+    "https://www.hugoboss.com/us/men-socks/",
+    "https://www.hugoboss.com/us/all-brands/men/sports/sportswear/",
+    "https://www.hugoboss.com/us/all-brands/men/sports/tennis-collection/",
+    "https://www.hugoboss.com/us/boss-men-golf-apparel/",
+    "https://www.hugoboss.com/us/all-brands/men/sports/gym-running/",
+    "https://www.hugoboss.com/us/women/",
+    "https://www.hugoboss.com/us/women-all-new-arrivals/",
+    "https://www.hugoboss.com/us/women-new-arrivals-clothing/",
+    "https://www.hugoboss.com/us/women-new-arrivals-shoes/",
+    "https://www.hugoboss.com/us/women-new-arrivals-accessoires/",
+    "https://www.hugoboss.com/us/women-all-clothing/",
+    "https://www.hugoboss.com/us/women-clothing/",
+    "https://www.hugoboss.com/us/women-dresses/",
+    "https://www.hugoboss.com/us/women-blouses/",
+    "https://www.hugoboss.com/us/women-jackets-coats/",
+    "https://www.hugoboss.com/us/women-suits/",
+    "https://www.hugoboss.com/us/women-tailored-jackets/",
+    "https://www.hugoboss.com/us/women-tops/",
+    "https://www.hugoboss.com/us/women-knitwear/",
+    "https://www.hugoboss.com/us/women-sweatshirts/",
+    "https://www.hugoboss.com/us/women-t-shirts/",
+    "https://www.hugoboss.com/us/women-jeans/",
+    "https://www.hugoboss.com/us/women-pants/",
+    "https://www.hugoboss.com/us/women-skirts/",
+    "https://www.hugoboss.com/us/women-tracksuits/",
+    "https://www.hugoboss.com/us/women-essentials/",
+    "https://www.hugoboss.com/us/womenshoes/",
+    "https://www.hugoboss.com/us/women-shoes/",
+    "https://www.hugoboss.com/us/women-sneakers/",
+    "https://www.hugoboss.com/us/women-pumps/",
+    "https://www.hugoboss.com/us/women-sandals/",
+    "https://www.hugoboss.com/us/women-flats/",
+    "https://www.hugoboss.com/us/women-all-accessories/",
+    "https://www.hugoboss.com/us/women-accessories/",
+    "https://www.hugoboss.com/us/women-bags/",
+    "https://www.hugoboss.com/us/women-belts/",
+    "https://www.hugoboss.com/us/women-watches/",
+    "https://www.hugoboss.com/us/women-jewellery/",
+    "https://www.hugoboss.com/us/women-glasses/",
+    "https://www.hugoboss.com/us/perfume-women/",
+    "https://www.hugoboss.com/us/women-hats-gloves/",
+    "https://www.hugoboss.com/us/women-scarves/",
+    "https://www.hugoboss.com/us/boss-kids/",
+    "https://www.hugoboss.com/us/boss-kidswear-boys/",
+    "https://www.hugoboss.com/us/all-brands/kids/boys/shop-all-for-boys/",
+    "https://www.hugoboss.com/us/boss-kids-boys-baby/",
+    "https://www.hugoboss.com/us/boss-kids-boys-toddlers/",
+    "https://www.hugoboss.com/us/boss-kids-boys-size-102-174/",
+    "https://www.hugoboss.com/us/all-brands/kids/boys/tops/",
+    "https://www.hugoboss.com/us/all-brands/kids/boys/bottoms/",
+    "https://www.hugoboss.com/us/all-brands/kids/boys/onesies-matching-sets/",
+    "https://www.hugoboss.com/us/all-brands/kids/boys/shoes/",
+    "https://www.hugoboss.com/us/boss-kidswear-girls/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/shop-all-for-girls/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/babies-age-0-1/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/juniors-age-4-14/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/tops/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/bottoms/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/dresses-sets-onesies/",
+    "https://www.hugoboss.com/us/all-brands/kids/girls/shoes/",
+    "https://www.hugoboss.com/us/boss-kids-accessories/",
+    "https://www.hugoboss.com/us/all-brands/kids/accessories/all-accessories/",
+    "https://www.hugoboss.com/us/all-brands/kids/accessories/baby-accessories/",
+    "https://www.hugoboss.com/us/all-brands/kids/accessories/hats-scarves/",
+    "https://www.hugoboss.com/us/gifts-men/",
+    "https://www.hugoboss.com/us/all-brands/men/gifts/all-gifts/",
+    "https://www.hugoboss.com/us/all-brands/men/accessories/home-lifestyle/",
+    "https://www.hugoboss.com/us/gift-card/",
+    "https://www.hugoboss.com/us/gifts-women/",
+    "https://www.hugoboss.com/us/all-brands/women/gifts/all-gifts/",
+    "https://www.hugoboss.com/us/gifts-women-watches-jewellery/",
+    "https://www.hugoboss.com/us/gifts-women-bags-wallets/",
+    "https://www.hugoboss.com/us/all-brands/discover/",
+    "https://www.hugoboss.com/us/men-features/",
+    "https://www.hugoboss.com/us/just-for-you/",
+    "https://www.hugoboss.com/us/all-brands/men/features/art-of-tailoring/",
+    "https://www.hugoboss.com/us/men-winter-outfits/",
+    "https://www.hugoboss.com/us/men-special-occasions/",
+    "https://www.hugoboss.com/us/all-brands/men/features/be-your-own-boss/",
+    "https://www.hugoboss.com/us/all-brands/men/features/boss-by-beckham/",
+    "https://www.hugoboss.com/us/boss-porsche-collection/",
+    "https://www.hugoboss.com/us/all-brands/men/features/hugo-x-rb/",
+    "https://www.hugoboss.com/us/all-brands/men/features/hugo-x-entire-studios/",
+    "https://www.hugoboss.com/us/boss-x-aston-martin/?prefn1=brand&prefv1=BOSS",
+    "https://www.hugoboss.com/us/men-performance/",
+    "https://www.hugoboss.com/us/all-brands/men/features/boss-selected-by-shohei-ohtani/",
+    "https://www.hugoboss.com/us/all-brands/men/features/best-sellers/",
+    "https://www.hugoboss.com/us/all-brands/men/features/red-means-go/",
+    "https://www.hugoboss.com/us/online-exclusives/",
+    "https://www.hugoboss.com/us/all-brands/men/features/wear-to-work/",
+    "https://www.hugoboss.com/us/inspiration/",
+    "https://www.hugoboss.com/us/women-specials/",
+    "https://www.hugoboss.com/us/women-winter-outfits/",
+    "https://www.hugoboss.com/us/women-special-occasions/",
+    "https://www.hugoboss.com/us/all-brands/women/features/be-your-own-boss/",
+    "https://www.hugoboss.com/us/all-brands/women/features/red-means-go/",
+    "https://www.hugoboss.com/us/all-brands/women/features/hugo-x-entire-studios/",
+    "https://www.hugoboss.com/us/women-business-outfits/",
+    "https://www.hugoboss.com/us/women-best-sellers/",
+    "https://www.hugoboss.com/us/women-online-exclusives/",
+    "https://www.hugoboss.com/us/hugoboss-xp/",
+    "https://www.hugoboss.com/us/all-brands/boss-brandlines/",
+    "https://www.hugoboss.com/us/boss-brandlines-women/",
+    "https://www.hugoboss.com/us/account?requestSource=backlink",
+    "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Login-Logout",
+    "https://www.hugoboss.com/us/wishlist",
+    "https://www.hugoboss.com/us/stores",
+    "https://www.hugoboss.com/us/contactus",
+    "https://www.hugoboss.com/us/selectcountry",
+    "https://www.hugoboss.com/us/cart",
+    "https://www.hugoboss.com/us/preferences",
+    "https://www.hugoboss.com/us/home#",
+    "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/",
+    "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/#12gifts",
+    "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-steiff/",
+    "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/",
+    "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/",
+    "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-performance/",
+    "https://www.hugoboss.com/us/boss-porsche/",
+    "https://www.hugoboss.com/us/account",
+    "https://www.hugoboss.com/us/app/",
+    "https://www.hugoboss.com/us/contactus?=&=",
+    "https://www.hugoboss.com/us/omnichannel-service/",
+    "https://www.hugoboss.com/us/customer-service/shipping/standard-shipping/standard-delivery.html",
+    "https://www.hugoboss.com/us/customer-service/free-returns/free-returns/returns.html",
+    "https://returns.parcellab.com/preview/?user=1612707&langCode=en&countryCode=us",
+    "https://www.hugoboss.com/us/ship-to-store/",
+    "https://www.hugoboss.com/us/orderstatus",
+    "https://www.hugoboss.com/us/customer-service/payment/general-information/general-information-payment.html",
+    "https://careers.hugoboss.com/global/en",
+    "https://group.hugoboss.com/en/investors",
+    "https://group.hugoboss.com/en/responsibility",
+    "https://group.hugoboss.com/en/newsroom",
+    "https://www.hugoboss.com/us/black-friday-event/",
+    "https://group.hugoboss.com/en",
+    "https://apps.apple.com/dk/app/hugo-boss/id336828564",
+    "https://play.google.com/store/apps/details?id=com.hugoboss.hugoboss",
+    "https://www.hugoboss.com/us/about-hugo-boss/imprint/about-us.html",
+    "https://www.hugoboss.com/us/about-hugo-boss/privacy-statement/privacy-statement.html",
+    "https://www.hugoboss.com/us/about-hugo-boss/accessibility-statement/accessibility-statement.html",
+    "https://www.hugoboss.com/us/about-hugo-boss/terms-and-conditions/terms-conditions.html",
+    "https://www.hugoboss.com/us/terms-and-conditions-experience/terms-conditions-experience.html",
+    "https://www.hugoboss.com/us/customer-service/ca-supply-chain-disclosure.html/ca-supply-chain-disclosure/ca-supply-chain-disclosure.html"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/HBME_110_WI26_BOSS_16x9_Public_Sale_2026_00001?%24large%24&fmt=webp&cropN=0.1242188,0.1037132,0.8757812,0.4865557&align=0,-1&fit=crop,1&ts=1796311683527&qlt=80&wid=1440&hei=487",
+        "alt": "Holiday",
+        "w": 1440,
+        "h": 487
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/HBME_110_WI26_BOSS_16x9_Public_Sale_2026_00001?%24large%24&fmt=webp&cropN=0.1242188,0.1037132,0.8757812,0.4865557&align=0,-1&fit=crop,1&ts=1796311683527&qlt=80&wid=1440&hei=487",
+        "alt": "Holiday",
+        "w": 1440,
+        "h": 487
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL2_M_BBCoin_50555829_254-347-209_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775539&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's jackets by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL2_M_BBCoin_50555829_254-347-209_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775539&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's jackets by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL3_M_Shirts_50567316-50567201-50560583_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775673&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's shirts by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL3_M_Shirts_50567316-50567201-50560583_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775673&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's shirts by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL1_M_Knitwear_50564601-118_50564604-212_50564601-404_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775795&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's knitwear by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL1_M_Knitwear_50564601-118_50564604-212_50564601-404_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775795&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's knitwear by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL3_M_Coats_50582584_041_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775912&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's coats by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL3_M_Coats_50582584_041_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775912&qlt=60&wid=350&hei=585",
+        "alt": "Shop men's coats by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL1_W_Knitwear_50548298_116-908_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776029&qlt=60&wid=350&hei=585",
+        "alt": "Shop women's knitwear by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL1_W_Knitwear_50548298_116-908_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776029&qlt=60&wid=350&hei=585",
+        "alt": "Shop women's knitwear by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL6_W_Outerwear_50567439_276_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776152&qlt=60&wid=350&hei=585",
+        "alt": "Shop women's jackets by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL6_W_Outerwear_50567439_276_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776152&qlt=60&wid=350&hei=585",
+        "alt": "Shop women's jackets by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880-1?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776559&qlt=60&wid=1440&hei=660",
+        "alt": "holiday styles for men and women by BOSS",
+        "w": 1440,
+        "h": 660
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880-1?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776559&qlt=60&wid=1440&hei=660",
+        "alt": "holiday styles for men and women by BOSS",
+        "w": 1440,
+        "h": 660
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_001_1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776659&op_brightness=-10&qlt=90&wid=720&hei=696",
+        "alt": "Shop gift for men",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_001_1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776659&op_brightness=-10&qlt=90&wid=720&hei=696",
+        "alt": "Shop gift for men",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_003__1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776734&op_brightness=-10&qlt=90&wid=720&hei=696",
+        "alt": "Shop gifts for women",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_003__1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776734&op_brightness=-10&qlt=90&wid=720&hei=696",
+        "alt": "Shop gifts for women",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776815&qlt=70&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776815&qlt=70&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776953&qlt=60&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776953&qlt=60&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_003_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777034&qlt=70&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_003_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777034&qlt=70&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_002_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777117&qlt=70&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_002_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777117&qlt=70&wid=720&hei=696",
+        "alt": "BOSS Holiday",
+        "w": 720,
+        "h": 696
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_015_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9991817&align=0,-1&fit=crop,1&ts=1796321777288&qlt=60&wid=350&hei=585",
+        "alt": "Gift Inspiration by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_015_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9991817&align=0,-1&fit=crop,1&ts=1796321777288&qlt=60&wid=350&hei=585",
+        "alt": "Gift Inspiration by HUGO BOSS",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_004_PT_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777422&qlt=60&wid=350&hei=585",
+        "alt": "BOSS x STEIFF collection for men and women",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_004_PT_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777422&qlt=60&wid=350&hei=585",
+        "alt": "BOSS x STEIFF collection for men and women",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777543&qlt=80&wid=350&hei=585",
+        "alt": "Winter",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777543&qlt=80&wid=350&hei=585",
+        "alt": "Winter",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777826&qlt=60&wid=350&hei=585",
+        "alt": "BOSS Men",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777826&qlt=60&wid=350&hei=585",
+        "alt": "BOSS Men",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261021_HBME_120_WI26_BOSS_Kidswear_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777969&qlt=100&wid=350&hei=585",
+        "alt": "Kids styles by Hugo Boss",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261021_HBME_120_WI26_BOSS_Kidswear_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777969&qlt=100&wid=350&hei=585",
+        "alt": "Kids styles by Hugo Boss",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9983633&align=0,-1&fit=crop,1&ts=1796321778095&qlt=60&wid=350&hei=585",
+        "alt": "Discover Beckham x BOSS campaign",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9983633&align=0,-1&fit=crop,1&ts=1796321778095&qlt=60&wid=350&hei=585",
+        "alt": "Discover Beckham x BOSS campaign",
+        "w": 350,
+        "h": 585
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261123_SAMZ_CAPESOUNIO26_JP1L6724_3840x570?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448306&qlt=60&wid=1440&hei=285",
+        "alt": "Join HB Experience",
+        "w": 1440,
+        "h": 285
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/261123_SAMZ_CAPESOUNIO26_JP1L6724_3840x570?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448306&qlt=60&wid=1440&hei=285",
+        "alt": "BOSS_GLOBAL",
+        "w": 1440,
+        "h": 285
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/260722_Loyalty_Program_1000x542?%24large%24&fmt=webp&cropN=0,0,0.991,0.9815498&align=0,-1&fit=crop,1&ts=1793654560962&qlt=60&wid=640&hei=343",
+        "alt": "Sale",
+        "w": 640,
+        "h": 343
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/260722_Loyalty_Program_1000x542?%24large%24&fmt=webp&cropN=0,0,0.991,0.9815498&align=0,-1&fit=crop,1&ts=1793654560962&qlt=60&wid=640&hei=343",
+        "alt": "Sale",
+        "w": 640,
+        "h": 343
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/260806_HBME_120_WI26_BOSS_Couple_footer?%24large%24&fmt=webp&cropN=0,0,0.990625,0.9798561&align=0,-1&fit=crop,1&ts=1793654561032&qlt=60&wid=640&hei=343",
+        "alt": "Boss Stories",
+        "w": 640,
+        "h": 343
+      },
+      {
+        "src": "https://images.hugoboss.com/is/image/hugobosscsprod/260806_HBME_120_WI26_BOSS_Couple_footer?%24large%24&fmt=webp&cropN=0,0,0.990625,0.9798561&align=0,-1&fit=crop,1&ts=1793654561032&qlt=60&wid=640&hei=343",
+        "alt": "Boss Stories",
+        "w": 640,
+        "h": 343
+      },
+      {
+        "src": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/dw9dcd3f21/svg/flags/US.svg",
+        "alt": "flag-US",
+        "w": 150,
+        "h": 150
+      }
+    ],
+    "allImgCount": 59,
+    "cssBackgrounds": [],
+    "modals": [
+      "Email LinkWrong email addressPrimary Email Address*Add Another Email AddressWrong email addressFrom*MessageCancelSend Email",
+      "320x240640x4801280x960Custom SizeGet Embed CodeTo get embed code, copy and paste: Embed Size640x480CancelSelect All",
+      "Share LinkTo share this link, copy and paste:CancelSelect All",
+      "Email LinkWrong email addressPrimary Email Address*Add Another Email AddressWrong email addressFrom*MessageCancelSend Email",
+      "320x240640x4801280x960Custom SizeGet Embed CodeTo get embed code, copy and paste: Embed Size640x480CancelSelect All",
+      "Share LinkTo share this link, copy and paste:CancelSelect All"
+    ],
+    "videos": [
+      {
+        "src": "blob:https://www.hugoboss.com/cbded52c-cb05-4e02-8a9b-c30154ee1e84",
+        "poster": null,
+        "autoplay": true,
+        "loop": true,
+        "muted": true
+      },
+      {
+        "src": "blob:https://www.hugoboss.com/becd1db0-1412-4356-afaf-db7d0e10236f",
+        "poster": null,
+        "autoplay": false,
+        "loop": true,
+        "muted": true
+      }
+    ],
+    "iframes": []
+  },
+  "customProps": {
+    "--swiper-theme-color": "#007aff",
+    "--swiper-navigation-size": "44px",
+    "--membersOnlyLoggedIn": "block",
+    "--addToCartLoggedIn": "none",
+    "--documentInnerHeight": "900px",
+    "--headerContentHeight": "0px",
+    "--headerTotalHeight": "96px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 2,
+    "mainTextLen": 34310,
+    "realImageCount": 47,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 6655
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.static/Sites-US-Site/-/default/dw3d7f2a73/svg/aem_svgs.svg",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 10669,
+        "hits": 1,
+        "example": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/dw3d7f2a73/svg/aem_svgs.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "cdn.dynamicyield.com",
+        "path": "/scripts/2.105.0/dy-coll-nojq-min.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.dynamicyield.com/scripts/2.105.0/dy-coll-nojq-min.js",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.hugoboss.com",
+        "path": "/6iu4znsV/GfgpwPU/TpitJf8/KB/YEbu8w8wLV2DhbiG/bBJnKQVZfQ/KDB7/eGt2V3o",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.hugoboss.com/6iu4znsV/GfgpwPU/TpitJf8/KB/YEbu8w8wLV2DhbiG/bBJnKQVZfQ/KDB7/eGt2V3o",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/settings/Z3lXdRoyNyZyXq/latest/languages.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 67,
+        "hits": 1,
+        "example": "https://api.usercentrics.eu/settings/Z3lXdRoyNyZyXq/latest/languages.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/settings/Z3lXdRoyNyZyXq/latest/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 10618,
+        "hits": 1,
+        "example": "https://api.usercentrics.eu/settings/Z3lXdRoyNyZyXq/latest/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-US-Site/en_US/Cart-GetSerializedCart",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 5,
+        "hits": 4,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Cart-GetSerializedCart",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-US-Site/en_US/Wishlist-GetSerializedWishlist",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 5,
+        "hits": 2,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Wishlist-GetSerializedWishlist",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/translations/translations-en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 5400,
+        "hits": 1,
+        "example": "https://api.usercentrics.eu/translations/translations-en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "svc-prod-us.liveshopping.bambuser.com",
+        "path": "/widgets/shows/zlvOo0TU9FOJbokPbRlI/bootstrap",
+        "query": [
+          "locale"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://svc-prod-us.liveshopping.bambuser.com/widgets/shows/zlvOo0TU9FOJbokPbRlI/bootstrap",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "consent-api.service.consent.usercentrics.eu",
+        "path": "/consent/uw/{n}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 201,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/Video",
+        "query": [
+          "handler",
+          "id",
+          "locale",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 168,
+        "hits": 2,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/Video",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880",
+        "query": [
+          "handler",
+          "id",
+          "labelkey",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 347,
+        "hits": 1,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1",
+        "query": [
+          "handler",
+          "id",
+          "labelkey",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 343,
+        "hits": 1,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/content/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "status": 200,
+        "bytes": 175,
+        "hits": 1,
+        "example": "https://images.hugoboss.com/is/content/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880.m3u8",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/60b/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "status": 200,
+        "bytes": 161,
+        "hits": 1,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/60b/60bbab12-8d74-4c47-9bb9-80c182dcc9c9.mp4.m3u8",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/60b/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "status": 200,
+        "bytes": 1648760,
+        "hits": 1,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/60b/60bbab12-8d74-4c47-9bb9-80c182dcc9c9.mp4Frag1Num0.ts",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "svc-prod-us.liveshopping.bambuser.com",
+        "path": "/collect/metric",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://svc-prod-us.liveshopping.bambuser.com/collect/metric",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/content/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "status": 200,
+        "bytes": 175,
+        "hits": 1,
+        "example": "https://images.hugoboss.com/is/content/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1.m3u8",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/6db/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "status": 200,
+        "bytes": 171,
+        "hits": 1,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4.m3u8",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/6db/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "status": 200,
+        "bytes": 2172152,
+        "hits": 1,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4Frag1Num0.ts",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/6db/{uuid}.mp4Frag1Num1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "status": 200,
+        "bytes": 75576,
+        "hits": 1,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4Frag1Num1.ts",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "app.usercentrics.eu",
+        "count": 13
+      },
+      {
+        "host": "cdn.dynamicyield.com",
+        "count": 2
+      },
+      {
+        "host": "lcx-embed.bambuser.com",
+        "count": 2
+      },
+      {
+        "host": "cdn.cquotient.com",
+        "count": 1
+      },
+      {
+        "host": "st.dynamicyield.com",
+        "count": 1
+      },
+      {
+        "host": "a42cdn.usablenet.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 9,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 9,
+      "thirdPartyEndpoints": 12,
+      "thirdPartyScriptHosts": 6,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/us-home.png",
+  "renderedHtml": "pages/us-home.html"
+}

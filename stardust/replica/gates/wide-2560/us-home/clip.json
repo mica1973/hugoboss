@@ -1,0 +1,1163 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/us/home",
+ "at": "2026-12-09T15:49:04.894Z",
+ "width": 2560,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 6596,
+ "pageW": 2560,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 11,
+  "offPage": 12,
+  "textNodes": 117,
+  "controls": 99,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 96,
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "men's jackets & coats",
+   "clipper": "div.top-categories.block",
+   "rect": {
+    "l": 1750,
+    "t": 631,
+    "r": 2096,
+    "b": 1210,
+    "w": 347,
+    "h": 579
+   },
+   "clip": {
+    "l": 560,
+    "t": 487,
+    "r": 2000,
+    "b": 1240,
+    "w": 1440,
+    "h": 753
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "women's knitwear",
+   "clipper": "div.top-categories.block",
+   "rect": {
+    "l": 2114,
+    "t": 631,
+    "r": 2461,
+    "b": 1210,
+    "w": 347,
+    "h": 579
+   },
+   "clip": {
+    "l": 560,
+    "t": 487,
+    "r": 2000,
+    "b": 1240,
+    "w": 1440,
+    "h": 753
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "women's knitwear",
+   "clipper": "div.top-categories.block",
+   "rect": {
+    "l": 2146,
+    "t": 1160,
+    "r": 2310,
+    "b": 1180,
+    "w": 164,
+    "h": 20
+   },
+   "clip": {
+    "l": 560,
+    "t": 487,
+    "r": 2000,
+    "b": 1240,
+    "w": 1440,
+    "h": 753
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "women's jackets",
+   "clipper": "div.top-categories.block",
+   "rect": {
+    "l": 2479,
+    "t": 631,
+    "r": 2825,
+    "b": 1210,
+    "w": 347,
+    "h": 579
+   },
+   "clip": {
+    "l": 560,
+    "t": 487,
+    "r": 2000,
+    "b": 1240,
+    "w": 1440,
+    "h": 753
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 99,
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "women's jackets",
+   "clipper": "div.top-categories.block",
+   "rect": {
+    "l": 2511,
+    "t": 1160,
+    "r": 2659,
+    "b": 1180,
+    "w": 149,
+    "h": 20
+   },
+   "clip": {
+    "l": 560,
+    "t": 487,
+    "r": 2000,
+    "b": 1240,
+    "w": 1440,
+    "h": 753
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 96,
+   "path": "ul.rail-track > li.rail-item.l_fadeInUpHint > div.rail-story.is-video > a.rail-content.rail-hit",
+   "text": "seasonal wardrobe essentials",
+   "clipper": "div.highlights.block",
+   "rect": {
+    "l": 1750,
+    "t": 4201,
+    "r": 2096,
+    "b": 4780,
+    "w": 347,
+    "h": 579
+   },
+   "clip": {
+    "l": 560,
+    "t": 4057,
+    "r": 2000,
+    "b": 4810,
+    "w": 1440,
+    "h": 753
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 57,
+   "path": "div.rail-story.is-video > a.rail-content.rail-hit > div.rail-copy > p",
+   "text": "seasonal wardrobe essentials",
+   "clipper": "div.highlights.block",
+   "rect": {
+    "l": 1782,
+    "t": 4730,
+    "r": 2057,
+    "b": 4750,
+    "w": 275,
+    "h": 20
+   },
+   "clip": {
+    "l": 560,
+    "t": 4057,
+    "r": 2000,
+    "b": 4810,
+    "w": 1440,
+    "h": 753
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_before-animated > a.rail-story",
+   "text": "winter essentials for little bosses",
+   "clipper": "div.highlights.block",
+   "rect": {
+    "l": 2114,
+    "t": 4201,
+    "r": 2461,
+    "b": 4780,
+    "w": 347,
+    "h": 579
+   },
+   "clip": {
+    "l": 560,
+    "t": 4057,
+    "r": 2000,
+    "b": 4810,
+    "w": 1440,
+    "h": 753
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "winter essentials for little bosses",
+   "clipper": "div.highlights.block",
+   "rect": {
+    "l": 2146,
+    "t": 4714,
+    "r": 2395,
+    "b": 4734,
+    "w": 249,
+    "h": 20
+   },
+   "clip": {
+    "l": 560,
+    "t": 4057,
+    "r": 2000,
+    "b": 4810,
+    "w": 1440,
+    "h": 753
+   },
+   "lines": 2
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_before-animated > a.rail-story",
+   "text": "boss by beckham",
+   "clipper": "div.highlights.block",
+   "rect": {
+    "l": 2479,
+    "t": 4201,
+    "r": 2825,
+    "b": 4780,
+    "w": 347,
+    "h": 579
+   },
+   "clip": {
+    "l": 560,
+    "t": 4057,
+    "r": 2000,
+    "b": 4810,
+    "w": 1440,
+    "h": 753
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 98,
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "boss by beckham",
+   "clipper": "div.highlights.block",
+   "rect": {
+    "l": 2511,
+    "t": 4730,
+    "r": 2658,
+    "b": 4750,
+    "w": 147,
+    "h": 20
+   },
+   "clip": {
+    "l": 560,
+    "t": 4057,
+    "r": 2000,
+    "b": 4810,
+    "w": 1440,
+    "h": 753
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 308,
+   "y": 55,
+   "w": 28,
+   "h": 18
+  },
+  {
+   "x": 396,
+   "y": 55,
+   "w": 28,
+   "h": 18
+  },
+  {
+   "x": 482,
+   "y": 55,
+   "w": 50,
+   "h": 18
+  },
+  {
+   "x": 590,
+   "y": 55,
+   "w": 28,
+   "h": 18
+  },
+  {
+   "x": 677,
+   "y": 55,
+   "w": 31,
+   "h": 18
+  },
+  {
+   "x": 764,
+   "y": 55,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 1476,
+   "y": 134,
+   "w": 318,
+   "h": 35
+  },
+  {
+   "x": 1644,
+   "y": 191,
+   "w": 151,
+   "h": 25
+  },
+  {
+   "x": 1639,
+   "y": 220,
+   "w": 155,
+   "h": 20
+  },
+  {
+   "x": 1556,
+   "y": 316,
+   "w": 92,
+   "h": 20
+  },
+  {
+   "x": 1672,
+   "y": 316,
+   "w": 123,
+   "h": 20
+  },
+  {
+   "x": 1138,
+   "y": 549,
+   "w": 251,
+   "h": 37
+  },
+  {
+   "x": 688,
+   "y": 1160,
+   "w": 106,
+   "h": 20
+  },
+  {
+   "x": 1053,
+   "y": 1160,
+   "w": 106,
+   "h": 20
+  },
+  {
+   "x": 1417,
+   "y": 1160,
+   "w": 135,
+   "h": 20
+  },
+  {
+   "x": 1782,
+   "y": 1160,
+   "w": 191,
+   "h": 20
+  },
+  {
+   "x": 2146,
+   "y": 1160,
+   "w": 164,
+   "h": 20
+  },
+  {
+   "x": 2511,
+   "y": 1160,
+   "w": 149,
+   "h": 20
+  },
+  {
+   "x": 1134,
+   "y": 1688,
+   "w": 292,
+   "h": 29
+  },
+  {
+   "x": 1160,
+   "y": 1793,
+   "w": 56,
+   "h": 20
+  },
+  {
+   "x": 1240,
+   "y": 1793,
+   "w": 53,
+   "h": 20
+  },
+  {
+   "x": 1317,
+   "y": 1793,
+   "w": 83,
+   "h": 20
+  },
+  {
+   "x": 659,
+   "y": 2326,
+   "w": 172,
+   "h": 29
+  },
+  {
+   "x": 659,
+   "y": 2384,
+   "w": 361,
+   "h": 20
+  },
+  {
+   "x": 659,
+   "y": 2458,
+   "w": 73,
+   "h": 20
+  },
+  {
+   "x": 756,
+   "y": 2458,
+   "w": 106,
+   "h": 20
+  },
+  {
+   "x": 1728,
+   "y": 2326,
+   "w": 173,
+   "h": 29
+  },
+  {
+   "x": 1645,
+   "y": 2384,
+   "w": 256,
+   "h": 20
+  },
+  {
+   "x": 1698,
+   "y": 2458,
+   "w": 73,
+   "h": 20
+  },
+  {
+   "x": 1795,
+   "y": 2458,
+   "w": 106,
+   "h": 20
+  },
+  {
+   "x": 659,
+   "y": 3130,
+   "w": 261,
+   "h": 29
+  },
+  {
+   "x": 659,
+   "y": 3222,
+   "w": 56,
+   "h": 20
+  },
+  {
+   "x": 739,
+   "y": 3222,
+   "w": 53,
+   "h": 20
+  },
+  {
+   "x": 1611,
+   "y": 3130,
+   "w": 290,
+   "h": 29
+  },
+  {
+   "x": 1768,
+   "y": 3222,
+   "w": 56,
+   "h": 20
+  },
+  {
+   "x": 1848,
+   "y": 3222,
+   "w": 53,
+   "h": 20
+  },
+  {
+   "x": 659,
+   "y": 3838,
+   "w": 294,
+   "h": 29
+  },
+  {
+   "x": 659,
+   "y": 3930,
+   "w": 56,
+   "h": 20
+  },
+  {
+   "x": 739,
+   "y": 3930,
+   "w": 53,
+   "h": 20
+  },
+  {
+   "x": 1689,
+   "y": 3838,
+   "w": 212,
+   "h": 29
+  },
+  {
+   "x": 1828,
+   "y": 3930,
+   "w": 73,
+   "h": 20
+  },
+  {
+   "x": 656,
+   "y": 4104,
+   "w": 321,
+   "h": 67
+  },
+  {
+   "x": 688,
+   "y": 4730,
+   "w": 199,
+   "h": 20
+  },
+  {
+   "x": 1053,
+   "y": 4730,
+   "w": 109,
+   "h": 20
+  },
+  {
+   "x": 1417,
+   "y": 4730,
+   "w": 156,
+   "h": 20
+  },
+  {
+   "x": 1782,
+   "y": 4730,
+   "w": 275,
+   "h": 20
+  },
+  {
+   "x": 2146,
+   "y": 4714,
+   "w": 249,
+   "h": 20
+  },
+  {
+   "x": 2146,
+   "y": 4730,
+   "w": 60,
+   "h": 20
+  },
+  {
+   "x": 2511,
+   "y": 4730,
+   "w": 147,
+   "h": 20
+  },
+  {
+   "x": 769,
+   "y": 4902,
+   "w": 340,
+   "h": 34
+  },
+  {
+   "x": 769,
+   "y": 4987,
+   "w": 879,
+   "h": 19
+  },
+  {
+   "x": 1648,
+   "y": 4987,
+   "w": 119,
+   "h": 19
+  },
+  {
+   "x": 1767,
+   "y": 4987,
+   "w": 3,
+   "h": 19
+  },
+  {
+   "x": 769,
+   "y": 5011,
+   "w": 540,
+   "h": 19
+  },
+  {
+   "x": 1309,
+   "y": 5011,
+   "w": 81,
+   "h": 19
+  },
+  {
+   "x": 1390,
+   "y": 5011,
+   "w": 35,
+   "h": 19
+  },
+  {
+   "x": 1425,
+   "y": 5011,
+   "w": 117,
+   "h": 19
+  },
+  {
+   "x": 1542,
+   "y": 5011,
+   "w": 231,
+   "h": 19
+  },
+  {
+   "x": 769,
+   "y": 5035,
+   "w": 269,
+   "h": 19
+  },
+  {
+   "x": 769,
+   "y": 5059,
+   "w": 1019,
+   "h": 19
+  },
+  {
+   "x": 769,
+   "y": 5083,
+   "w": 316,
+   "h": 19
+  },
+  {
+   "x": 1085,
+   "y": 5083,
+   "w": 170,
+   "h": 19
+  },
+  {
+   "x": 1255,
+   "y": 5083,
+   "w": 68,
+   "h": 19
+  },
+  {
+   "x": 1323,
+   "y": 5083,
+   "w": 152,
+   "h": 19
+  },
+  {
+   "x": 1475,
+   "y": 5083,
+   "w": 307,
+   "h": 19
+  },
+  {
+   "x": 769,
+   "y": 5107,
+   "w": 78,
+   "h": 19
+  },
+  {
+   "x": 75,
+   "y": 5316,
+   "w": 142,
+   "h": 19
+  },
+  {
+   "x": 75,
+   "y": 5340,
+   "w": 441,
+   "h": 19
+  },
+  {
+   "x": 108,
+   "y": 5388,
+   "w": 133,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5578,
+   "w": 102,
+   "h": 29
+  },
+  {
+   "x": 56,
+   "y": 5609,
+   "w": 156,
+   "h": 29
+  },
+  {
+   "x": 56,
+   "y": 5801,
+   "w": 194,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5825,
+   "w": 200,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5849,
+   "w": 197,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5873,
+   "w": 177,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5897,
+   "w": 187,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5921,
+   "w": 147,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5945,
+   "w": 181,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5969,
+   "w": 54,
+   "h": 20
+  },
+  {
+   "x": 77,
+   "y": 6263,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 296,
+   "y": 5578,
+   "w": 193,
+   "h": 29
+  },
+  {
+   "x": 296,
+   "y": 5609,
+   "w": 47,
+   "h": 29
+  },
+  {
+   "x": 296,
+   "y": 5801,
+   "w": 139,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5825,
+   "w": 170,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5849,
+   "w": 187,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5873,
+   "w": 179,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5897,
+   "w": 162,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5921,
+   "w": 160,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5945,
+   "w": 130,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5969,
+   "w": 173,
+   "h": 20
+  },
+  {
+   "x": 317,
+   "y": 6263,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 632,
+   "y": 5578,
+   "w": 115,
+   "h": 29
+  },
+  {
+   "x": 632,
+   "y": 5657,
+   "w": 145,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5677,
+   "w": 58,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5697,
+   "w": 182,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5717,
+   "w": 181,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5755,
+   "w": 109,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5775,
+   "w": 182,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5795,
+   "w": 181,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5835,
+   "w": 61,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5893,
+   "w": 100,
+   "h": 20
+  },
+  {
+   "x": 653,
+   "y": 6263,
+   "w": 118,
+   "h": 18
+  },
+  {
+   "x": 899,
+   "y": 5578,
+   "w": 113,
+   "h": 29
+  },
+  {
+   "x": 899,
+   "y": 5657,
+   "w": 110,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5715,
+   "w": 160,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5735,
+   "w": 32,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5773,
+   "w": 92,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5831,
+   "w": 94,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5889,
+   "w": 94,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5947,
+   "w": 93,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 6005,
+   "w": 68,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 6063,
+   "w": 120,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 6121,
+   "w": 119,
+   "h": 20
+  },
+  {
+   "x": 920,
+   "y": 6263,
+   "w": 28,
+   "h": 18
+  },
+  {
+   "x": 1165,
+   "y": 5578,
+   "w": 180,
+   "h": 29
+  },
+  {
+   "x": 1165,
+   "y": 5657,
+   "w": 57,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5715,
+   "w": 130,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5773,
+   "w": 99,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5831,
+   "w": 38,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5889,
+   "w": 190,
+   "h": 20
+  },
+  {
+   "x": 1186,
+   "y": 6263,
+   "w": 150,
+   "h": 18
+  },
+  {
+   "x": 56,
+   "y": 6381,
+   "w": 93,
+   "h": 20
+  },
+  {
+   "x": 2200,
+   "y": 6381,
+   "w": 152,
+   "h": 20
+  },
+  {
+   "x": 2362,
+   "y": 6381,
+   "w": 117,
+   "h": 20
+  },
+  {
+   "x": 705,
+   "y": 6476,
+   "w": 29,
+   "h": 15
+  },
+  {
+   "x": 779,
+   "y": 6476,
+   "w": 40,
+   "h": 15
+  },
+  {
+   "x": 859,
+   "y": 6476,
+   "w": 101,
+   "h": 15
+  },
+  {
+   "x": 1000,
+   "y": 6476,
+   "w": 128,
+   "h": 15
+  },
+  {
+   "x": 1168,
+   "y": 6476,
+   "w": 106,
+   "h": 15
+  },
+  {
+   "x": 1314,
+   "y": 6476,
+   "w": 199,
+   "h": 15
+  },
+  {
+   "x": 1553,
+   "y": 6476,
+   "w": 153,
+   "h": 15
+  },
+  {
+   "x": 1746,
+   "y": 6476,
+   "w": 115,
+   "h": 15
+  },
+  {
+   "x": 1170,
+   "y": 6548,
+   "w": 219,
+   "h": 15
+  }
+ ],
+ "groups": [
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.top-categories.block",
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "women's knitwear",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.top-categories.block",
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "women's knitwear",
+   "cutMin": 0,
+   "cutMax": 99
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.highlights.block",
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_before-animated > a.rail-story",
+   "text": "winter essentials for little bosses",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.highlights.block",
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "winter essentials for little bosses",
+   "cutMin": 0,
+   "cutMax": 98
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.top-categories.block",
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "men's jackets & coats",
+   "cutMin": 96,
+   "cutMax": 96
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.highlights.block",
+   "path": "ul.rail-track > li.rail-item.l_fadeInUpHint > div.rail-story.is-video > a.rail-content.rail-hit",
+   "text": "seasonal wardrobe essentials",
+   "cutMin": 96,
+   "cutMax": 96
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.highlights.block",
+   "path": "div.rail-story.is-video > a.rail-content.rail-hit > div.rail-copy > p",
+   "text": "seasonal wardrobe essentials",
+   "cutMin": 57,
+   "cutMax": 57
+  }
+ ],
+ "tier": "chrome"
+}

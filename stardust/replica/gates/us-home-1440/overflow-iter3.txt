@@ -1,0 +1,9 @@
+measure: http://localhost:8791/us-home-proposed.html @1440: horizontal overflow +12px (scrollWidth 1452 > viewport 1440)
+measure  http://localhost:8791/us-home-proposed.html
+  widths 1440 · 1 selector(s) · 1 props · first match
+
+@ 1440px
+  root  scrollWidth  1452  viewport 1440  scrollHeight   6654  ◄◄ OVERFLOW +12px
+  html
+       x     0  y      0  w  1440  h  6654  vis  "Skip main navigation Sale Men Women Kid…"
+      display: block

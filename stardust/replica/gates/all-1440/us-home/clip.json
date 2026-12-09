@@ -1,0 +1,67 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/us/home",
+ "at": "2026-12-09T08:06:15.588Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 3,
+  "offPage": 20,
+  "textNodes": 117,
+  "controls": 99,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.top-categories.block",
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "men's jackets & coats",
+   "cutMin": 110,
+   "cutMax": 110
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.highlights.block",
+   "path": "ul.rail-track > li.rail-item.l_fadeInUpHint > div.rail-story.is-video > a.rail-content.rail-hit",
+   "text": "seasonal wardrobe essentials",
+   "cutMin": 110,
+   "cutMax": 110
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.highlights.block",
+   "path": "div.rail-story.is-video > a.rail-content.rail-hit > div.rail-copy > p",
+   "text": "seasonal wardrobe essentials",
+   "cutMin": 67,
+   "cutMax": 67
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 21,
+   "textNodes": 119,
+   "controls": 92,
+   "total": 0
+  }
+ }
+}

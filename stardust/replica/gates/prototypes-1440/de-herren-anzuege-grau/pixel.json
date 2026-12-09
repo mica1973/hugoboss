@@ -1,0 +1,295 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/de-herren-anzuege-grau/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/de-herren-anzuege-grau/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5980,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 146733,
+  "pct": 1.7,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/de-herren-anzuege-grau/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.4
+    },
+    {
+      "y0": 5500,
+      "y1": 5980,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.61,
+    "differingPixels": 138920,
+    "compared": {
+      "width": 1440,
+      "height": 5981,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2277,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3212,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.5,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 5500,
+        "y1": 5980,
+        "pct": 0.4,
+        "unaligned": 0.4
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/de-herren-anzuege-grau/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/de-herren-anzuege-grau-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/de-herren-anzuege-grau-proposed.html",
+      "source": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "085583add8d3066a",
+      "reference": "f60cc486da8cf21d",
+      "archetype": "401ac2334b545665",
+      "captures": "bbbf13fb5a5c0879",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "30e42289ef6e5e1d",
+      "page content": "7ac46116a27ec91a"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 12,
+          "offPage": 1,
+          "textNodes": 153,
+          "controls": 193,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 7,
+            "clipper": "a.hb-tile__title-link",
+            "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+            "text": "zweiteiliger slim-fit anzug aus performance-stretch-twill",
+            "cutMin": 16,
+            "cutMax": 150
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-tile__media",
+            "path": "article.hb-tile > div.hb-tile__gallery-wrap > div.hb-tile__media > a.hb-tile__gallery",
+            "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-rail__viewport",
+            "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+            "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "a.hb-tile__title-link",
+            "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+            "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+            "cutMin": 300,
+            "cutMax": 300
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-rail__viewport",
+            "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__price > div.hb-tile__amount",
+            "text": "99,95 €",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "span.hb-tile__flag",
+            "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__brand > span.hb-tile__flag",
+            "text": "| online special",
+            "cutMin": 61,
+            "cutMax": 61
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-09T04:15:26.713Z"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-beige/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-beige/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4732,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 147859,
+  "pct": 2.19,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-beige/diff.png",
+  "masks": [
+    {
+      "yA": 192,
+      "h": 36,
+      "yB": 192
+    }
+  ],
+  "maskedRows": 36,
+  "textPct": 8.53,
+  "textBoxes": 184,
+  "textPixels": 440111,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.6
+    },
+    {
+      "y0": 4500,
+      "y1": 4732,
+      "pct": 1.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.62,
+    "differingPixels": 109302,
+    "compared": {
+      "width": 1440,
+      "height": 4697,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1709,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.3,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.5,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.6,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 4500,
+        "y1": 4733,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-beige/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige",
+      "source": "https://www.hugoboss.com/de/herren-capsule-wardrobe_beige/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "487ce21033430927",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "e567744a9163599f",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "dd60bc5eb8c25564",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 13,
+          "offPage": 9,
+          "textNodes": 146,
+          "controls": 174,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 6,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "t-shirt aus baumwoll-mix mit bubble-jacquard-struktur",
+            "cutMin": 34,
+            "cutMax": 300
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "jogginganzüge",
+            "cutMin": 8,
+            "cutMax": 8
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "jogginganzüge",
+            "cutMin": 8,
+            "cutMax": 8
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "unterwäsche",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "unterwäsche",
+            "cutMin": 83,
+            "cutMax": 83
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-tile-media",
+            "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+            "text": "",
+            "cutMin": 220,
+            "cutMax": 220
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-rail-viewport",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+            "cutMin": 220,
+            "cutMax": 220
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+            "text": "| online special",
+            "cutMin": 61,
+            "cutMax": 61
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 27,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 15,
+          "offPage": 15,
+          "textNodes": 188,
+          "controls": 172,
+          "total": 27
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T13:01:10.731Z"
+  }
+}

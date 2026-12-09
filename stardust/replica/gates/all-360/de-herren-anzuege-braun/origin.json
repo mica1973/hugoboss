@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_braun/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-anzuege-braun",
+    "capturedAt": "2026-12-09T14:18:15.925Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.35,
+    "variableRows": 116,
+    "maskArg": "112:116"
+  },
+  "note": "reused stardust/replica/gates/all-360/de-herren-anzuege-braun/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T15:20:04.011Z"
+}

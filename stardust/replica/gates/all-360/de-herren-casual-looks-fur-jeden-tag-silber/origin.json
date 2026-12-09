@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_silber/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-silber",
+    "capturedAt": "2026-12-09T14:52:49.227Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-silber/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:53:17.881Z"
+}

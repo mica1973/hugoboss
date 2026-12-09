@@ -1,0 +1,254 @@
+{
+ "Member Sale": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/de/member-early-access/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261102_HBME_120_BOSS_WI26_MEMBER_SALE_1200x11160?%24large%24&fmt=webp&cropN=0.1633333,0.0112069,0.5691667,0.9896552&align=0,-1&fit=crop,1&ts=1796659481065&qlt=60&wid=468&hei=782",
+    "alt": "Member Sale by Hugo Boss",
+    "label": "Mehr entdecken",
+    "labelTag": "span",
+    "color": "rgb(255, 255, 255)",
+    "weight": "700",
+    "rect": [
+     1044,
+     219,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Herren": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/de/boss-herren/",
+    "title": "Jetzt shoppen",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_HERO_011_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795008126206&qlt=80&wid=468&hei=782",
+    "alt": "BOSS",
+    "label": "BOSS",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     460,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/hugo-herren/",
+    "title": "Jetzt shoppen",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261106_HBME_120_WI26_HUGO_PM_Stories_Holiday_HERO_001_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795008126374&qlt=90&wid=468&hei=782",
+    "alt": "HUGO",
+    "label": "HUGO",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/beckham-x-boss-campaign/",
+    "title": "Jetzt shoppen",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795008126559&qlt=80&wid=468&hei=782",
+    "alt": "BOSS by Beckham",
+    "label": "BOSS BY BECKHAM",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     219,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Damen": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/de/boss-damen/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_HERO_010_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795011328545&qlt=90&wid=468&hei=782",
+    "alt": "BOSS",
+    "label": "BOSS",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/hugo-damen/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261106_HBME_120_WI26_HUGO_PM_Stories_Holiday_WW_004__733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795011328700&qlt=90&wid=468&hei=782",
+    "alt": "HUGO",
+    "label": "HUGO",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     219,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Kinder": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260730_HBME_120_WI26_BOSS_Kidswear_004_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795022446137&qlt=60&wid=468&hei=782",
+    "alt": "Styles für Kinder von HUGO BOSS",
+    "label": "ALLES SHOPPEN",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/",
+    "title": "Jetzt shoppen",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260730_HBME_120_WI26_BOSS_Kidswear_001_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795022446271&qlt=60&wid=468&hei=782",
+    "alt": "Junior-Styles für Jungen von HUGO BOSS",
+    "label": "JUNIOR-STYLES SHOPPEN",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     219,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Geschenke": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/de/herren-strickwaren/",
+    "title": "Jetzt shoppen",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795015360947&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "STRICK",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     738,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_Gift_Giving_PF_001A_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795015361073&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "GESCHENKSETS",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     1030,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/herren-uhren/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_Gift_Giving_PF_023_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795015361273&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "UHREN",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     1322,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/herren-accessoires/?prefn1=hbRpg&prefv1=M%C3%BCtzen%7CCaps%7CHandschuhe%7CSchals",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795015361447&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "WINTER-ACCESSOIRES",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     1614,
+     219,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Entdecken": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/de/herren-mix-match/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260717_HBME_110_SU26_BOSS_PM_Stories_Performance_Lightweight_004_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795083164414&qlt=60&wid=468&hei=782",
+    "alt": "Mix-&-Match-Anzüge von HUGO BOSS",
+    "label": "MIX & MATCH",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     219,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/",
+    "title": "Mehr entdecken",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260717_HBME_110_2026_BOSS_Craftsmanship_MTM_007_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795083164528&qlt=60&wid=468&hei=782",
+    "alt": "Made-to-Measure-Anzüge von HUGO BOSS",
+    "label": "MADE TO MEASURE",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     219,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "_provenance": {
+  "from": "live hover states harvested 2026-12-09 (stardust/.work/proto/harvest2.mjs)",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_grau/"
+ }
+}

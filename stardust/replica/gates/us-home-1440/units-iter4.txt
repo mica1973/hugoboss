@@ -1,0 +1,63 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+origin: cached us-home-1440-units (2026-12-09T04:08:02.314Z)
+unit-geometry @ 1440px, tol 4px — https://www.hugoboss.com/us/home vs http://localhost:8791/us-home-proposed.html
+unit 1 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 96,631 350×585 vs served 96,631 350×585 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "men's polos" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture.dch-image-item__pictur" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop men's jackets by hugo boss" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 464,631 350×585 vs served 464,631 350×585 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "men's shirts" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture.dch-image-item__pictur" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop men's shirts by hugo boss" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 832,631 350×585 vs served 832,631 350×585 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "men's knitwear" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture.dch-image-item__pictur" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop men's knitwear by hugo boss" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of story-tile (required) .dch-stories-teaser-row__item-container=.hb-stories__item: origin 1200,631 350×585 vs served 1200,631 350×585 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "men's jackets & coats" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture.dch-image-item__pictur" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop men's coats by hugo boss" | 0,0 350×585 | 0,0 350×585 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin -12,1894 732×708 vs served -12,1894 732×708 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop gift for men" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| text "gifts for him" | 111,436 510×31 | 111,436 510×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "signature pieces, chosen to make an " | 111,495 361×20 | 111,495 361×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "shop now" | 111,557 73×40 | 111,557 73×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "discover more" | 208,557 106×40 | 208,557 106×40 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin 720,1894 732×708 vs served 720,1894 732×708 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| image "shop gifts for women" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| text "gifts for her" | 111,436 510×31 | 111,436 510×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "little luxuries, designed to delight" | 361,495 260×20 | 361,495 260×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "shop now" | 418,557 73×40 | 418,557 73×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "discover more" | 515,557 106×40 | 515,557 106×40 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin -12,2659 732×708 vs served -12,2658 732×708 → Δx 0 Δy -1 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| image "boss holiday" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter accessories" | 111,476 510×31 | 111,476 510×31 | 0 | 0 | 0 | 0 | ✓ |
+| link "for him" | 111,557 56×40 | 111,557 56×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "for her" | 191,557 53×40 | 191,557 53×40 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of grid-teaser-cell (required) .dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell: origin 720,2659 732×708 vs served 720,2658 732×708 → Δx 0 Δy -1 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture.dch-image-item__pictur" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| image "boss holiday" | 12,12 708×684 | 12,12 708×684 | 0 | 0 | 0 | 0 | ✓ |
+| text "knitwear to treasure" | 111,476 510×31 | 111,476 510×31 | 0 | 0 | 0 | 0 | ✓ |
+| link "for him" | 488,557 56×40 | 488,557 56×40 | 0 | 0 | 0 | 0 | ✓ |
+| link "for her" | 568,557 53×40 | 568,557 53×40 | 0 | 0 | 0 | 0 | ✓ |
+Units: 8 compared; elements within 34, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/us-home-1440/units-iter4.json

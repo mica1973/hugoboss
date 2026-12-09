@@ -1,0 +1,951 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+[live-session] waiting to pace live navigations to www.hugoboss.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 606 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/us-home-360/vdiff-iter3/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 63 images, build renders 30. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • IMAGE DID NOT LOAD: 261030_NL1_W_Knitwear_50548298_116-908_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776033&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 261030_NL6_W_Outerwear_50567439_276_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776156&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 261030_NL6_W_Coats_50574982_116_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776276&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 261030_NL3_W_Trousers_50564491_972-992_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776401&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 261021_HBME_120_WI26_BOSS_Kidswear_006_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321777973&qlt=100&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&cropN=0,0,0.9959072,0.9983633&align=0,-1&fit=crop,1&ts=1796321778100&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 261022_HBME_120_WI26_BOSS_Tech_Flannel_003_EXT_733x1222-1?%24large%24&align=0,-1&fit=crop,1&ts=1796321778251&qlt=100&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 260826_HBME_120_W26_PORSCHEXBOSS_011_797x1300?%24large%24&cropN=0.0255102,0,0.9757653,0.9984375&align=0,-1&fit=crop,1&ts=1796321778400&qlt=90&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 260901_HBME_120_FA26_BOSS_PMS_TRANS_SEASONAL_TAILORING_021_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321778544&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 260730_HBME_112_FA26_BOSS_PMS_-TRANS-SEASONAL_TAILORING_027_1440x2304?%24large%24&cropN=0.03625,0.0710937,0.88625,0.9242187&align=0,-1&fit=crop,1&ts=1796321778693&qlt=60&wid=350&hei=585 rendered 273x456 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4989,
+  "textLen": 1455,
+  "images": [
+   {
+    "src": "HBME_110_WI26_BOSS_16x9_Public_Sale_2026_00001?%24large%24&fmt=webp&cropN=0.3070312,0.0909091,0.3625,0.6734955&align=0,-1&fit=crop,1&ts=1796311683508&qlt=80&wid=360&hei=407",
+    "natural": "360x407",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "HBME_110_WI26_BOSS_16x9_Public_Sale_2026_00001?%24large%24&fmt=webp&cropN=0.3070312,0.0909091,0.3625,0.6734955&align=0,-1&fit=crop,1&ts=1796311683508&qlt=80&wid=360&hei=407",
+    "natural": "360x407",
+    "rendered": "360x407",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL2_M_BBCoin_50555829_254-347-209_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775526&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL2_M_BBCoin_50555829_254-347-209_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775526&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_M_Shirts_50567316-50567201-50560583_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775655&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_M_Shirts_50567316-50567201-50560583_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775655&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL1_M_Knitwear_50564601-118_50564604-212_50564601-404_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775781&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL1_M_Knitwear_50564601-118_50564604-212_50564601-404_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775781&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_M_Coats_50582584_041_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775899&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_M_Coats_50582584_041_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775899&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL1_W_Knitwear_50548298_116-908_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776016&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL1_W_Knitwear_50548298_116-908_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776016&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL6_W_Outerwear_50567439_276_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776156&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL6_W_Outerwear_50567439_276_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776159&qlt=60&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261030_NL6_W_Coats_50574982_116_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776276&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL6_W_Coats_50574982_116_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776279&qlt=60&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261030_NL3_W_Trousers_50564491_972-992_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776401&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_W_Trousers_50564491_972-992_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776406&qlt=60&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1440x2304-1?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776546&qlt=60&wid=360&hei=576",
+    "natural": "360x576",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1440x2304-1?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776546&qlt=60&wid=360&hei=576",
+    "natural": "360x576",
+    "rendered": "360x576",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_001_1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776646&op_brightness=-10&qlt=90&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_001_1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776646&op_brightness=-10&qlt=90&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_003__1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776720&op_brightness=-10&qlt=90&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_003__1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776720&op_brightness=-10&qlt=90&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776802&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776802&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776939&qlt=60&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776939&qlt=60&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_003_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777021&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_003_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777021&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_002_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777104&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_002_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777104&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_015_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9991817&align=0,-1&fit=crop,1&ts=1796321777274&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_015_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9991817&align=0,-1&fit=crop,1&ts=1796321777274&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_004_PT_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777408&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_004_PT_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777408&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777530&qlt=80&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777530&qlt=80&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777807&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777807&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261021_HBME_120_WI26_BOSS_Kidswear_006_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321777973&qlt=100&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261021_HBME_120_WI26_BOSS_Kidswear_006_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321777978&qlt=100&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&cropN=0,0,0.9959072,0.9983633&align=0,-1&fit=crop,1&ts=1796321778100&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&cropN=0,0,0.9959072,0.9983633&align=0,-1&fit=crop,1&ts=1796321778103&qlt=60&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261022_HBME_120_WI26_BOSS_Tech_Flannel_003_EXT_733x1222-1?%24large%24&align=0,-1&fit=crop,1&ts=1796321778251&qlt=100&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "261022_HBME_120_WI26_BOSS_Tech_Flannel_003_EXT_733x1222-1?%24large%24&align=0,-1&fit=crop,1&ts=1796321778255&qlt=100&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260826_HBME_120_W26_PORSCHEXBOSS_011_797x1300?%24large%24&cropN=0.0255102,0,0.9757653,0.9984375&align=0,-1&fit=crop,1&ts=1796321778400&qlt=90&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260826_HBME_120_W26_PORSCHEXBOSS_011_797x1300?%24large%24&cropN=0.0255102,0,0.9757653,0.9984375&align=0,-1&fit=crop,1&ts=1796321778404&qlt=90&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260901_HBME_120_FA26_BOSS_PMS_TRANS_SEASONAL_TAILORING_021_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321778544&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260901_HBME_120_FA26_BOSS_PMS_TRANS_SEASONAL_TAILORING_021_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321778547&qlt=60&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260730_HBME_112_FA26_BOSS_PMS_-TRANS-SEASONAL_TAILORING_027_1440x2304?%24large%24&cropN=0.03625,0.0710937,0.88625,0.9242187&align=0,-1&fit=crop,1&ts=1796321778693&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260730_HBME_112_FA26_BOSS_PMS_-TRANS-SEASONAL_TAILORING_027_1440x2304?%24large%24&cropN=0.03625,0.0710937,0.88625,0.9242187&align=0,-1&fit=crop,1&ts=1796321778696&qlt=60&wid=280&hei=468",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x608?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448291&qlt=60&wid=360&hei=145",
+    "natural": "360x145",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x608?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448291&qlt=60&wid=360&hei=145",
+    "natural": "360x145",
+    "rendered": "360x152",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "260722_Loyalty_Program_1000x542?%24large%24&cropN=0,0,0.991,0.9815498&align=0,-1&fit=crop,1&ts=1793654560966&qlt=60&wid=640&hei=343",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260722_Loyalty_Program_1000x542?%24large%24&cropN=0,0,0.991,0.9815498&align=0,-1&fit=crop,1&ts=1793654560969&qlt=60&wid=640&hei=397",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260806_HBME_120_WI26_BOSS_Couple_footer?%24large%24&cropN=0,0,0.990625,0.9798561&align=0,-1&fit=crop,1&ts=1793654561037&qlt=60&wid=640&hei=343",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260806_HBME_120_WI26_BOSS_Couple_footer?%24large%24&cropN=0,0,0.990625,0.9798561&align=0,-1&fit=crop,1&ts=1793654561040&qlt=60&wid=640&hei=397",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "US.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=26039610&Ver=2&mid=ba53b53b-c30b-481a-8d5d-3c2f46355437&bo=2&sid=2f3e8690f36b11f18919a95cab2687c4&vid=2f3eabe0f36b11f18fbacd7650aa6fba&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=360&sh=1000&sc=24&nwd=1&tl=HUGO%20BOSS%20Official%20Online%20Shop%20%7C%20Menswear%20%26%20Womenswear&kw=HUGO%20BOSS,%20HUGO%20BOSS%20Online%20Store,%20HUGO%20BOSS%20Watches,%20HUGO%20BOSS%20Shoes,%20HUGO%20BOSS%20USA,%20HUGO%20BOSS%20Suits,%20Luxury%20Watches,%20Women%27s%20Dresses,%20Designer%20Shoes&p=https%3A%2F%2Fwww.hugoboss.com%2Fus%2Fhome&r=&lt=3856&evt=pageLoad&sv=2&asc=G&cdb=AQAS&rn=786732",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "337004815175ebacc82009dd76d7f5df.png",
+    "natural": "1773x497",
+    "rendered": "76x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "337004815175ebacc82009dd76d7f5df.png",
+    "natural": "1773x497",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "337004815175ebacc82009dd76d7f5df.png",
+    "natural": "1773x497",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "TOP CATEGORIES",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "AvertaPE",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "HIGHLIGHTS",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "AvertaPE",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "FURTHER REDUCTIONS | Up ",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "in store & online",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "FURTHER REDUCTIONS | Up ",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Chat",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Search history",
+    "color": "rgb(28, 28, 28)"
+   },
+   {
+    "text": "SUGGESTIONS",
+    "color": "rgb(28, 28, 28)"
+   },
+   {
+    "text": "in store & online",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Shop Men",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "dch-stories-teaser-row__main-container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "dch-core__font__refresh_copy",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "dch-core__font__refresh_copy",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "dch-fullbleed-grid-teaser-item__links",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "dch-stories-teaser-row__main-container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "dch-textbox-item__copy-content",
+    "width": 253,
+    "left": 53
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4989,
+  "textLen": 1455,
+  "images": [
+   {
+    "src": "HBME_110_WI26_BOSS_16x9_Public_Sale_2026_00001?%24large%24&fmt=webp&cropN=0.3070312,0.0909091,0.3625,0.6734955&align=0,-1&fit=crop,1&ts=1796311683508&qlt=80&wid=360&hei=407",
+    "natural": "360x407",
+    "rendered": "360x407",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL2_M_BBCoin_50555829_254-347-209_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775526&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_M_Shirts_50567316-50567201-50560583_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775655&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL1_M_Knitwear_50564601-118_50564604-212_50564601-404_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775781&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL3_M_Coats_50582584_041_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775899&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261030_NL1_W_Knitwear_50548298_116-908_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776033&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261030_NL6_W_Outerwear_50567439_276_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776156&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261030_NL6_W_Coats_50574982_116_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776276&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261030_NL3_W_Trousers_50564491_972-992_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321776401&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1440x2304-1?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776546&qlt=60&wid=360&hei=576",
+    "natural": "360x576",
+    "rendered": "360x576",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_001_1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776646&op_brightness=-10&qlt=90&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_003__1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776720&op_brightness=-10&qlt=90&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776802&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776939&qlt=60&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_003_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777021&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_002_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777104&qlt=70&wid=360&hei=348",
+    "natural": "360x348",
+    "rendered": "360x348",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_015_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9991817&align=0,-1&fit=crop,1&ts=1796321777274&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_004_PT_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777408&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777530&qlt=80&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777807&qlt=60&wid=280&hei=468",
+    "natural": "280x468",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261021_HBME_120_WI26_BOSS_Kidswear_006_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321777973&qlt=100&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&cropN=0,0,0.9959072,0.9983633&align=0,-1&fit=crop,1&ts=1796321778100&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261022_HBME_120_WI26_BOSS_Tech_Flannel_003_EXT_733x1222-1?%24large%24&align=0,-1&fit=crop,1&ts=1796321778251&qlt=100&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260826_HBME_120_W26_PORSCHEXBOSS_011_797x1300?%24large%24&cropN=0.0255102,0,0.9757653,0.9984375&align=0,-1&fit=crop,1&ts=1796321778400&qlt=90&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260901_HBME_120_FA26_BOSS_PMS_TRANS_SEASONAL_TAILORING_021_733x1222?%24large%24&align=0,-1&fit=crop,1&ts=1796321778544&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "260730_HBME_112_FA26_BOSS_PMS_-TRANS-SEASONAL_TAILORING_027_1440x2304?%24large%24&cropN=0.03625,0.0710937,0.88625,0.9242187&align=0,-1&fit=crop,1&ts=1796321778693&qlt=60&wid=350&hei=585",
+    "natural": "0x0",
+    "rendered": "273x456",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x608?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448291&qlt=60&wid=360&hei=145",
+    "natural": "360x145",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x608?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448291&qlt=60&wid=360&hei=145",
+    "natural": "360x145",
+    "rendered": "360x152",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "260722_Loyalty_Program_1000x542?%24large%24&cropN=0,0,0.991,0.9815498&align=0,-1&fit=crop,1&ts=1793654560966&qlt=60&wid=640&hei=343",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "260806_HBME_120_WI26_BOSS_Couple_footer?%24large%24&cropN=0,0,0.990625,0.9798561&align=0,-1&fit=crop,1&ts=1793654561037&qlt=60&wid=640&hei=343",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "TOP CATEGORIES",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "AvertaPE",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "HIGHLIGHTS",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "AvertaPE",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SUGGESTIONS",
+    "color": "rgb(28, 28, 28)"
+   },
+   {
+    "text": "in store & online",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Shop Men",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Shop Women",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "THE HOLIDAY GIFT GUIDE",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Gifts For him",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Gifts For her",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Winter Accessories",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hb-stories",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "hb-gridteaser__copy",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "hb-gridteaser__copy",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "hb-gridteaser__links",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "hb-stories",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "hb-textsec__copy",
+    "width": 253,
+    "left": 53
+   }
+  ]
+ }
+}

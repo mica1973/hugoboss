@@ -1,0 +1,57 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot",
+ "at": "2026-12-09T14:02:01.530Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 23,
+  "textNodes": 72,
+  "controls": 96,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "sweatshirt aus baumwolle mit troyerkragen",
+   "cutMin": 79,
+   "cutMax": 151
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.cts-track",
+   "path": "div.category-teaser-slider.block > div.cts-track > div.cts-item > a.cts-media",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 2,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 16,
+   "textNodes": 79,
+   "controls": 89,
+   "total": 4
+  }
+ }
+}

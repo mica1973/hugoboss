@@ -1,0 +1,97 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun",
+ "at": "2026-12-09T14:50:54.410Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 1,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 2,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 29,
+  "offPage": 26,
+  "textNodes": 148,
+  "controls": 266,
+  "total": 3
+ },
+ "groups": [
+  {
+   "kind": "CONTROL CLIPPED",
+   "advisory": false,
+   "n": 2,
+   "clipper": "div.hb-topbanner-box",
+   "path": "div.hb-topbanner-ribbon > div.hb-topbanner-links > p > a",
+   "text": "einloggen",
+   "cutMin": 3,
+   "cutMax": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "div.hb-topbanner-box",
+   "path": "div.hb-topbanner-ribbon > div.hb-topbanner-text > p > strong",
+   "text": "member early access: bis zu 30 % vorteil",
+   "cutMin": 4,
+   "cutMax": 4
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 26,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit jacke aus schurwollflanell mit reißverschluss",
+   "cutMin": 3,
+   "cutMax": 217
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-breadcrumbs",
+   "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+   "text": "baukasten-anzüge",
+   "cutMin": 70,
+   "cutMax": 70
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "hochzeitsanzüge",
+   "cutMin": 59,
+   "cutMax": 59
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "hochzeitsanzüge",
+   "cutMin": 59,
+   "cutMax": 59
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 29,
+   "offPage": 21,
+   "textNodes": 179,
+   "controls": 251,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/us/home",
+ "at": "2026-12-09T08:06:08.040Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 29,
+  "textNodes": 82,
+  "controls": 68,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.top-categories.block",
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+   "text": "men's shirts",
+   "cutMin": 222,
+   "cutMax": 222
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.top-categories.block",
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "men's shirts",
+   "cutMin": 87,
+   "cutMax": 87
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.highlights.block",
+   "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_fadeInUpHint > a.rail-story",
+   "text": "boss x steiff",
+   "cutMin": 222,
+   "cutMax": 222
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.highlights.block",
+   "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+   "text": "boss x steiff",
+   "cutMin": 90,
+   "cutMax": 90
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 30,
+   "textNodes": 84,
+   "controls": 61,
+   "total": 0
+  }
+ }
+}

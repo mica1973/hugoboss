@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_grau/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-grau",
+    "capturedAt": "2026-12-09T12:22:59.975Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.03,
+    "variableRows": 132,
+    "maskArg": "2432:36,2532:96"
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-grau/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:23:38.312Z"
+}

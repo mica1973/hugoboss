@@ -1,0 +1,45 @@
+/* discover-more — values lifted from stardust/prototypes/de-herren-anzuege-grau.css
+   (.hb-similar). Mobile first; desktop at 1280px (source breakpoint). */
+
+.discover-more-container {
+  padding: 40px 16px 48px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.discover-more-container .default-content-wrapper h2 {
+  height: 24px;
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+.discover-more .discover-more-list ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.discover-more .discover-more-list a {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 12px;
+  line-height: 24px;
+}
+
+@media (width >= 1280px) {
+  .discover-more-container {
+    padding: 40px 96px 48px;
+  }
+
+  .discover-more .discover-more-list ul {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    height: 112px;
+  }
+
+  .discover-more .discover-more-list li {
+    width: 35%;
+  }
+}

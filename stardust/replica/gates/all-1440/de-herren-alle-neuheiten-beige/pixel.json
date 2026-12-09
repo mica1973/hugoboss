@@ -1,0 +1,174 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-beige/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-beige/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4573,
+    "mode": "overlap"
+  },
+  "heightDelta": 77,
+  "differingPixels": 921379,
+  "pct": 13.99,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-beige/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.3,
+  "textBoxes": 145,
+  "textPixels": 363457,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 25.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 21.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.5
+    },
+    {
+      "y0": 4500,
+      "y1": 4573,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.81,
+    "differingPixels": 389261,
+    "compared": {
+      "width": 1440,
+      "height": 4653,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 650,
+        "shift": -47,
+        "cumulative": -47
+      },
+      {
+        "y": 883,
+        "shift": -33,
+        "cumulative": -80
+      },
+      {
+        "y": 3150,
+        "shift": 3,
+        "cumulative": -77
+      }
+    ],
+    "maxOffset": 80,
+    "totalShift": 83,
+    "insertedRows": 3,
+    "deletedRows": 80,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.1,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 17.1,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 13
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 25.2,
+        "unaligned": 30.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.2,
+        "unaligned": 14
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 4500,
+        "y1": 4650,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-beige/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 83,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 83px total — −47px at y=650, −33px at y=883, +3px at y=3150 (bound 47px)"
+}

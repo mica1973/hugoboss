@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "popular-styles",
+  "title": "Popular styles",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "links",
+      "type": "text"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
 } from './aem.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
@@ -160,7 +161,11 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  import('./martech.js').then((m) => m.loadConsent());
+  // locale: the page's nav document (/de/nav) or its first path segment; else US English
+  const navMeta = getMetadata('nav');
+  const isDe = navMeta ? navMeta.startsWith('/de/') : window.location.pathname.startsWith('/de/');
+  document.documentElement.lang = isDe ? 'de' : 'en';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {

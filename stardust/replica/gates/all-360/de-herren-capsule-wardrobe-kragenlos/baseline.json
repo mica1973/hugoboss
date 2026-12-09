@@ -1,0 +1,82 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:30:28.858Z",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_kragenlos/",
+  "width": 360,
+  "vh": 900,
+  "height": 3156,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 16,
+    "chains": 10,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      4999.900000002235,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3156,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3156,
+    3156
+  ],
+  "noiseFloor": 0.28,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1352,
+      "h": 96,
+      "pct": 5.1
+    },
+    {
+      "y": 1492,
+      "h": 156,
+      "pct": 6.6
+    }
+  ],
+  "variableShare": 7.98,
+  "maskArg": "1352:96,1492:156",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:30:54.729Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

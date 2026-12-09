@@ -1,0 +1,18 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "sectionMetadata": "server-rendered: a section-metadata Style value arrives as a class on the section div in .plain.html (verified 2026-12-09 on main--72329309--aemcoder.aem.page); aem.js decorateSections does not read section-metadata blocks",
+  "nestedListItems": "the pipeline wraps the leading inline content of a list item that holds a nested list in <p> (delivered shape li > p > a + ul); leaf items stay bare",
+  "emphasisNormalization": "an authored <a><strong>x</strong></a> is delivered as <strong><a>x</a></strong>, so an emphasised link alone in its paragraph is buttonized by decorateButtons (fragments included)",
+  "externalImages": "an <img> with an external https src in DA content is ingested by the pipeline and delivered as ./media_<hash> <picture>",
+  "evidence": {
+    "scripts": "scripts/scripts.js decorateButtons (p a[href], requires strong/em, p.button-wrapper, a.button + primary|secondary|accent); scripts/aem.js decorateBlock (.block, data-block-name, <name>-wrapper, section <name>-container, wrapTextNodes)",
+    "probe": "/drafts/shell-us preview .plain.html, 2026-12-09"
+  },
+  "writtenBy": "replica phase 5 C0 foundation",
+  "writtenAt": "2026-12-09"
+}

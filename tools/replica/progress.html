@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://www.hugoboss.com/" target="_blank" rel="noopener">https://www.hugoboss.com/</a><br>Preview site: <a href="https://main--72329309--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--72329309--aemcoder.aem.page/</a><br>Finished: 2026-12-09 16:15 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your 100 pages are live on the new platform, verified one by one, and match the current site on desktop and phone screens. Redirects from the old addresses, the sitemap and the interactive features are all in place, and analytics and consent are carried over switched off, ready for you to turn on.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>The hand-over report lists the few decisions that are yours to take, such as connecting the product catalogue and switching on analytics.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--72329309--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+        <li><strong>Switch on analytics and tags</strong> when you are ready: see <em>Before you switch them on</em> under Analytics and tags.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 100 pages. 100 of 100 are published on the preview site; 100 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>100 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://www.hugoboss.com/us/home" target="_blank" rel="noopener">https://www.hugoboss.com/us/home</a></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_natur/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_natur/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_rot/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_rot/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_gemustert/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_gemustert/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_orange/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_orange/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-neuheiten_silber/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-neuheiten_silber/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_natur/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_natur/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_pink/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_pink/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_rot/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_rot/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_silber/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_silber/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_gelb/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_gelb/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_gold/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_gold/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/au-men-all-new-arrivals_lila/" target="_blank" rel="noopener">https://www.hugoboss.com/de/au-men-all-new-arrivals_lila/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-blau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-schwarz" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-weiss" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-braun" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-grau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-beige" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gruen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_natur/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_natur/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-natur" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_rot/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_rot/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-rot" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_pink/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_pink/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-pink" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_orange/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_orange/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-orange" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_silber/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_silber/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_gelb/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_gelb/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gelb" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_gold/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_gold/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gold" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_lila/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_lila/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-lila" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_gemustert/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_gemustert/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gemustert" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_kentkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_kentkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kentkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_cutaway-kragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_cutaway-kragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-cutaway-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_stehkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_stehkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-stehkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_button-down-kragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_button-down-kragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-button-down-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_spitzkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_spitzkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-spitzkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_kapuzenkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_kapuzenkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kapuzenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_hemdkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_hemdkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-hemdkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_klappenkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_klappenkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-klappenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-alle-kategorien_kragenlos/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-alle-kategorien_kragenlos/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kragenlos" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-schwarz" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-blau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-braun" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-gruen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_natur/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_natur/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-natur" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_rot/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_rot/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_silber/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_silber/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-silber" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_kentkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_kentkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_stehkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_stehkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-stehkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-capsule-wardrobe_kragenlos/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-capsule-wardrobe_kragenlos/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kragenlos" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-blau" target="_blank" rel="noopener">Online Specials | Blau | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz" target="_blank" rel="noopener">Online Specials | Schwarz | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-grau" target="_blank" rel="noopener">Online Specials | Grau | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen" target="_blank" rel="noopener">Online Specials | Grün | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige" target="_blank" rel="noopener">Online Specials | Beige | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-weiss" target="_blank" rel="noopener">Online Specials | Weiß | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-braun" target="_blank" rel="noopener">Online Specials | Braun | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_silber/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_silber/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-silber" target="_blank" rel="noopener">Online Specials | Silber | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_natur/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_natur/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-natur" target="_blank" rel="noopener">Online Specials | Natur | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_rot/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_rot/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-rot" target="_blank" rel="noopener">Online Specials | Rot | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gold/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gold/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gold" target="_blank" rel="noopener">Online Specials | Gold | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_orange/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_orange/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-orange" target="_blank" rel="noopener">Online Specials | Orange | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_pink/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_pink/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-pink" target="_blank" rel="noopener">Online Specials | Pink | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-button-down-kragen" target="_blank" rel="noopener">Online Specials | Button-Down-Kragen | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_kentkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_kentkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen" target="_blank" rel="noopener">Online Specials | Kentkragen | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen" target="_blank" rel="noopener">Online Specials | Cutaway-Kragen | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_spitzkragen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_spitzkragen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-spitzkragen" target="_blank" rel="noopener">Online Specials | Spitzkragen | HUGO BOSS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp;amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-gruen" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_rot/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_rot/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-rot" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-anzuege_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-anzuege_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-weiss" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_blau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_blau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_schwarz/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_schwarz/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-schwarz" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_braun/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_braun/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_beige/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_beige/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_grau/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_grau/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-grau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_gruen/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_gruen/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-gruen" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_weiss/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_weiss/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-weiss" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_natur/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_natur/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-natur" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.hugoboss.com/de/herren-mix-match_pink/" target="_blank" rel="noopener">https://www.hugoboss.com/de/herren-mix-match_pink/</a></td><td><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Home page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Product listing pages</td><td>99</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>8 blocks in 11 variants across 100 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block">discover-more<span class="block-pages">99 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 99 pages</button></td></tr>
+          <tr class="group"><td class="block">plp-header<span class="block-pages">99 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 99 pages</button></td></tr>
+          <tr class="group"><td class="block">popular-styles<span class="block-pages">99 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 99 pages</button></td></tr>
+          <tr class="group"><td class="block">product-grid<span class="block-pages">99 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 99 pages</button></td></tr>
+          <tr class="group"><td class="block">category-teaser-slider<span class="block-pages">26 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-4-0">View 26 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block">highlights<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">home-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td></tr>
+          <tr><td><span class="variant">grid</span></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td></tr>
+          <tr><td><span class="variant">grid</span><span class="variant">shrink</span></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td></tr>
+          <tr><td><span class="variant">video</span></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td></tr>
+          <tr class="group"><td class="block">top-categories<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--72329309--aemcoder.aem.page/us/home" target="_blank" rel="noopener">HUGO BOSS Official Online Shop | Menswear &amp;amp; Womenswear</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 8</span><span class="bp-range bp-range-2">Blocks 6–8 of 8</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">discover-more <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 99 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-blau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-schwarz" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-weiss" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-braun" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-grau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-beige" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gruen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-natur" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-rot" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-pink" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-orange" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gelb" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gold" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-lila" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gemustert" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kentkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-cutaway-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-stehkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-button-down-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-spitzkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kapuzenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-hemdkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-klappenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kragenlos" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-schwarz" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-blau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-braun" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-gruen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-natur" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-silber" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-stehkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kragenlos" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-blau" target="_blank" rel="noopener">Online Specials | Blau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz" target="_blank" rel="noopener">Online Specials | Schwarz | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-grau" target="_blank" rel="noopener">Online Specials | Grau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen" target="_blank" rel="noopener">Online Specials | Grün | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige" target="_blank" rel="noopener">Online Specials | Beige | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-weiss" target="_blank" rel="noopener">Online Specials | Weiß | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-braun" target="_blank" rel="noopener">Online Specials | Braun | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-silber" target="_blank" rel="noopener">Online Specials | Silber | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-natur" target="_blank" rel="noopener">Online Specials | Natur | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-rot" target="_blank" rel="noopener">Online Specials | Rot | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gold" target="_blank" rel="noopener">Online Specials | Gold | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-orange" target="_blank" rel="noopener">Online Specials | Orange | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-pink" target="_blank" rel="noopener">Online Specials | Pink | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-button-down-kragen" target="_blank" rel="noopener">Online Specials | Button-Down-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen" target="_blank" rel="noopener">Online Specials | Kentkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen" target="_blank" rel="noopener">Online Specials | Cutaway-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-spitzkragen" target="_blank" rel="noopener">Online Specials | Spitzkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp;amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-gruen" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-rot" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-weiss" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-schwarz" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-grau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-gruen" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-weiss" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-natur" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">plp-header <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 99 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-blau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-schwarz" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-weiss" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-braun" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-grau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-beige" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gruen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-natur" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-rot" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-pink" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-orange" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gelb" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gold" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-lila" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gemustert" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kentkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-cutaway-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-stehkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-button-down-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-spitzkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kapuzenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-hemdkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-klappenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kragenlos" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-schwarz" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-blau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-braun" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-gruen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-natur" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-silber" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-stehkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kragenlos" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-blau" target="_blank" rel="noopener">Online Specials | Blau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz" target="_blank" rel="noopener">Online Specials | Schwarz | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-grau" target="_blank" rel="noopener">Online Specials | Grau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen" target="_blank" rel="noopener">Online Specials | Grün | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige" target="_blank" rel="noopener">Online Specials | Beige | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-weiss" target="_blank" rel="noopener">Online Specials | Weiß | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-braun" target="_blank" rel="noopener">Online Specials | Braun | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-silber" target="_blank" rel="noopener">Online Specials | Silber | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-natur" target="_blank" rel="noopener">Online Specials | Natur | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-rot" target="_blank" rel="noopener">Online Specials | Rot | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gold" target="_blank" rel="noopener">Online Specials | Gold | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-orange" target="_blank" rel="noopener">Online Specials | Orange | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-pink" target="_blank" rel="noopener">Online Specials | Pink | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-button-down-kragen" target="_blank" rel="noopener">Online Specials | Button-Down-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen" target="_blank" rel="noopener">Online Specials | Kentkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen" target="_blank" rel="noopener">Online Specials | Cutaway-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-spitzkragen" target="_blank" rel="noopener">Online Specials | Spitzkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp;amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-gruen" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-rot" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-weiss" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-schwarz" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-grau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-gruen" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-weiss" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-natur" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">popular-styles <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 99 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-blau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-schwarz" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-weiss" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-braun" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-grau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-beige" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gruen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-natur" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-rot" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-pink" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-orange" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gelb" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gold" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-lila" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gemustert" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kentkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-cutaway-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-stehkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-button-down-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-spitzkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kapuzenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-hemdkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-klappenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kragenlos" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-schwarz" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-blau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-braun" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-gruen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-natur" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-silber" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-stehkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kragenlos" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-blau" target="_blank" rel="noopener">Online Specials | Blau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz" target="_blank" rel="noopener">Online Specials | Schwarz | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-grau" target="_blank" rel="noopener">Online Specials | Grau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen" target="_blank" rel="noopener">Online Specials | Grün | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige" target="_blank" rel="noopener">Online Specials | Beige | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-weiss" target="_blank" rel="noopener">Online Specials | Weiß | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-braun" target="_blank" rel="noopener">Online Specials | Braun | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-silber" target="_blank" rel="noopener">Online Specials | Silber | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-natur" target="_blank" rel="noopener">Online Specials | Natur | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-rot" target="_blank" rel="noopener">Online Specials | Rot | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gold" target="_blank" rel="noopener">Online Specials | Gold | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-orange" target="_blank" rel="noopener">Online Specials | Orange | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-pink" target="_blank" rel="noopener">Online Specials | Pink | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-button-down-kragen" target="_blank" rel="noopener">Online Specials | Button-Down-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen" target="_blank" rel="noopener">Online Specials | Kentkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen" target="_blank" rel="noopener">Online Specials | Cutaway-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-spitzkragen" target="_blank" rel="noopener">Online Specials | Spitzkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp;amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-gruen" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-rot" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-weiss" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-schwarz" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-grau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-gruen" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-weiss" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-natur" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">product-grid <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 99 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-blau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-schwarz" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-weiss" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-braun" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-grau" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-beige" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gruen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-natur" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-rot" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-pink" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-orange" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gelb" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gold" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-lila" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gemustert" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kentkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-cutaway-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-stehkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-button-down-kragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-spitzkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kapuzenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-hemdkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-klappenkragen" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kragenlos" target="_blank" rel="noopener">Herrenbekleidung | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-schwarz" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-blau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-braun" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-gruen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-natur" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-silber" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-stehkragen" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kragenlos" target="_blank" rel="noopener">Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-blau" target="_blank" rel="noopener">Online Specials | Blau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz" target="_blank" rel="noopener">Online Specials | Schwarz | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-grau" target="_blank" rel="noopener">Online Specials | Grau | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen" target="_blank" rel="noopener">Online Specials | Grün | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige" target="_blank" rel="noopener">Online Specials | Beige | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-weiss" target="_blank" rel="noopener">Online Specials | Weiß | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-braun" target="_blank" rel="noopener">Online Specials | Braun | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-silber" target="_blank" rel="noopener">Online Specials | Silber | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-natur" target="_blank" rel="noopener">Online Specials | Natur | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-rot" target="_blank" rel="noopener">Online Specials | Rot | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gold" target="_blank" rel="noopener">Online Specials | Gold | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-orange" target="_blank" rel="noopener">Online Specials | Orange | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-pink" target="_blank" rel="noopener">Online Specials | Pink | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-button-down-kragen" target="_blank" rel="noopener">Online Specials | Button-Down-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen" target="_blank" rel="noopener">Online Specials | Kentkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen" target="_blank" rel="noopener">Online Specials | Cutaway-Kragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-spitzkragen" target="_blank" rel="noopener">Online Specials | Spitzkragen | HUGO BOSS</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp;amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-gruen" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-rot" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-anzuege-weiss" target="_blank" rel="noopener">HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-schwarz" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-grau" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-gruen" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-weiss" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-natur" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink" target="_blank" rel="noopener">HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-0" class="blocks-popover" aria-labelledby="blocks-pages-4-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-0-title">category-teaser-slider <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 26 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+          <li><a href="https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila" target="_blank" rel="noopener">HUGO BOSS | Alle Neuheiten für Herren | Klassisch &amp; Elegant</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Analytics and tags</h2><span class="spectrum-badge">Switched off</span></summary>
+    <div class="panel-body">
+      <p>We carried over 3 tags and Usercentrics, <strong>switched off</strong>: nothing loads on the new site until you turn it on.</p>
+      <table>
+        <thead><tr><th>Found on www.hugoboss.com</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Google Tag Manager</td><td><code>GTM-KCB2KPC</code>, <code>GTM-KCB5DLP</code></td></tr>
+          <tr><td>Tealium</td><td><code>tealium_collect.min.js</code></td></tr>
+          <tr><td>Consent manager</td><td>Usercentrics, 0 cookie categories</td></tr>
+          <tr><td>Data layers</td><td><code>dataLayer</code></td></tr>
+          <tr><td>Loaded by your tags</td><td>Dynamic Yield (cdn.dynamicyield.com), Salesforce Einstein (cdn.cquotient.com)</td></tr>
+        </tbody>
+      </table>
+      <h3>Before you switch them on</h3>
+      <ol class="todo">
+        <li><strong>Switch on Usercentrics together with the tags.</strong></li>
+        <li><strong>Share the setup of Google Tag Manager, Tealium.</strong> We could not read their rules.</li>
+      </ol>
+      <p class="meta">Full details for your developers: <code>stardust/martech-handoff.md</code> in the repository.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

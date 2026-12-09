@@ -1,0 +1,24 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.hugoboss.com/us/home
+  build: https://main--72329309--aemcoder.aem.page/drafts/shell-us
+
+■ header: 1 delta(s) — 6 paired of 6/6 texts, 5/5 icons
+  region live:  header.main-header__wrapper.js-main-header — outermost <header>, box 0,32 1440×64; selector #wrapper > header
+  region build: header.header-wrapper — outermost <header>, box 0,32 1440×64; selector body > header
+  REGION STYLE backgroundColor rgba(237, 237, 237, 0.8) → rgb(249, 249, 249)
+  advisory     NAMES: 1 carried by another channel (aria-label ↔ hidden text)
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: opacity:0 1; build: aria-hidden 1) — --strict-names counts them
+
+■ footer: 6 delta(s) — 44 paired of 44/44 texts, 15/15 icons
+  region live:  footer#footer.footer__homepage[role=contentinfo] — [role=contentinfo] landmark, box 0,5240 1440×1415; selector #footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,112 1440×1415; selector body > footer
+  advisory     REGION OFFSET: page Δy -5128px (5240→112) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  PAIR         "Join HUGO BOSS XP Register to unlock exc"  Δw -4px (445→441)
+  PAIR         "LIVE CHAT & STYLE ADVICE Mon-Fri: 9 am –"  Δy +2px (428→430)
+  PAIR         "1 800 484 6267 Mon-Fri: 9 am – 9 pm ET S"  Δy +2px (526→528)
+  PAIR         "Email us"  Δy +2px (606→608)
+  PAIR         "Store Locator"  Δy +2px (664→666)
+  PAIR         "Free Shipping over 99 USD"  Δy +2px (486→488)
+  advisory     NAMES: 4 carried by another channel (svg title ↔ hidden text)
+
+✗ 7 delta(s), 4 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

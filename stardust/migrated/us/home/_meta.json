@@ -1,0 +1,1229 @@
+{
+  "slug": "us-home",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "home-hero",
+    "top-categories",
+    "highlights"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hb-slot",
+    "hb-slot"
+  ],
+  "canonShas": {
+    "header": "86cdf0424145",
+    "footer": "445c715da9df",
+    "css": "101f458627c9"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "HUGO BOSS Official Online Shop | Menswear &amp; Womenswear",
+    "description": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+    "canonical": "https://www.hugoboss.com/us/home",
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "HUGO BOSS Official Online Shop | Menswear &amp; Womenswear",
+    "description": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+    "url": "https://www.hugoboss.com/us/home"
+  },
+  "migratedAt": "2026-12-09T04:19:40Z",
+  "designSha": "e76151ee147f",
+  "migrationJsonSha": "7e5ab9452201",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d7d5d2140772",
+  "sourceProposedSha": "ce107a3efeff",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff prototype -> https://main--72329309--aemcoder.aem.page/us/home @1440: 56/56 text nodes, 35/35 CTAs, 28 img (26 + 2 small-screen art-direction crops), 10 accepted role upgrades (body->heading), 13 MISSING ICON = hidden 0x0 hb-link__icon glyphs (display:none on live); gate-all 1440 PASS 0.75%/2.26% unaligned, 360 PASS 5.87%"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 13,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.hugoboss.com/us/sale/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-all-styles/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-polos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-sweaters-cardigans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-sweatshirts-and-jogging-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-jackets-coats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-suits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-tailored-jackets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-loungewear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-tracksuits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-underwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-all-styles/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-dresses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-tailored-jackets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-tops/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-blouses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-skirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-jackets-coats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-sweaters-cardigans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/our-brands/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/hugo-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-all-new-arrivals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-all-new-arrivals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-new-arrivals-clothing/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-new-arrivals-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-new-arrivals-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-all-categories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-clothing/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-big-and-tall/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-suits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-tailored-jackets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-jackets-coats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-polo-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-knitwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-suit-separates/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-tracksuits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/clothing/sweatshirts-jogging-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-shorts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-underwear-and-nightwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-beachwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-all-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-casual-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-business-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-boots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-sandals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-casual-socks/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-watches/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-bags-luggage/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-belts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/cologne-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-cufflinks-pins/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-glasses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-ties-bow-ties-pocket-squares/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-wallets-key-rings/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-scarves/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-hats-gloves/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-socks/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/sports/sportswear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/sports/sportswear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/sports/tennis-collection/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-men-golf-apparel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/sports/gym-running/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-beachwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/hugo-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-all-new-arrivals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-all-new-arrivals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-new-arrivals-clothing/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-new-arrivals-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-new-arrivals-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-all-clothing/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-clothing/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-dresses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-blouses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-jackets-coats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-suits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-tailored-jackets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-tops/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-knitwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-sweatshirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-skirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-tracksuits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/womenshoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-pumps/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-sandals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-flats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-all-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-bags/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-belts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-watches/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-jewellery/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-glasses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/perfume-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-hats-gloves/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-scarves/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kidswear-boys/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/boys/shop-all-for-boys/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids-boys-size-102-174/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/boys/shop-all-for-boys/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids-boys-baby/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids-boys-toddlers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids-boys-size-102-174/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/boys/tops/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/boys/bottoms/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/boys/onesies-matching-sets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/boys/shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kidswear-girls/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/shop-all-for-girls/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/babies-age-0-1/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/juniors-age-4-14/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/tops/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/bottoms/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/dresses-sets-onesies/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/girls/shoes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/accessories/all-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/accessories/baby-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/kids/accessories/hats-scarves/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-knitwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-watches/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-accessories/?prefn1=hbRpg&prefv1=Beanies%7CCaps%7CGloves%7CScarves",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/gifts/all-gifts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-watches/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-cufflinks-pins/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/cologne-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-bags-luggage/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/accessories/home-lifestyle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/women/gifts/all-gifts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-jewellery/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-women-watches-jewellery/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/perfume-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-women-bags-wallets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/discover/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/discover/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-features/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-recommends/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/just-for-you/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/art-of-tailoring/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-winter-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-special-occasions/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/be-your-own-boss/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/boss-by-beckham/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-porsche-collection/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/hugo-x-rb/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/hugo-x-entire-studios/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-x-aston-martin/?prefn1=brand&prefv1=BOSS",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-performance/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/boss-selected-by-shohei-ohtani/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-big-and-tall/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/best-sellers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/red-means-go/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/online-exclusives/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/wear-to-work/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/sports/tennis-collection/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/inspiration/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-specials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-winter-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-special-occasions/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/women/features/be-your-own-boss/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/women/features/red-means-go/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/women/features/hugo-x-entire-studios/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-business-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-best-sellers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-online-exclusives/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/inspiration/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/boss-brandlines/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-brandlines-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Login-Logout",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/stores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/contactus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/selectcountry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/cart",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/cart",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/search",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-all-styles/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-all-styles/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-polos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-sweaters-cardigans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-men-jackets-coats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-sweaters-cardigans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-tailored-jackets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-jackets-coats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/sale-women-pants/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/gifts/all-gifts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-men/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/women/gifts/all-gifts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gifts-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-knitwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-knitwear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-bags/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/#12gifts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-steiff/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-kids/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-performance/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-porsche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/all-brands/boss-brandlines/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/boss-brandlines-women/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/men-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/women-blouses/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/app/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/app/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/contactus?=&=",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/stores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/contactus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/omnichannel-service/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/customer-service/shipping/standard-shipping/standard-delivery.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/customer-service/free-returns/free-returns/returns.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/ship-to-store/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/orderstatus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/customer-service/payment/general-information/general-information-payment.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/contactus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/black-friday-event/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/omnichannel-service/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/imprint/about-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/privacy-statement/privacy-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/accessibility-statement/accessibility-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/about-hugo-boss/terms-and-conditions/terms-conditions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/terms-and-conditions-experience/terms-conditions-experience.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/us/customer-service/ca-supply-chain-disclosure.html/ca-supply-chain-disclosure/ca-supply-chain-disclosure.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "us/home/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "us/home/_meta.json",
+  "driverVersion": "1"
+}

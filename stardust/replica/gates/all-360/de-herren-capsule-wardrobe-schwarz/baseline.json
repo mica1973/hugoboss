@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:33:34.834Z",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_schwarz/",
+  "width": 360,
+  "vh": 900,
+  "height": 12586,
+  "settle": true,
+  "chunks": 14,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 101,
+    "intervals": 16,
+    "chains": 85,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 12586,
+    "pct": 0.05,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    12586,
+    12586
+  ],
+  "noiseFloor": 0.14,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3052,
+      "h": 376,
+      "pct": 6.1
+    },
+    {
+      "y": 10772,
+      "h": 96,
+      "pct": 5
+    },
+    {
+      "y": 10912,
+      "h": 156,
+      "pct": 7.5
+    }
+  ],
+  "variableShare": 4.99,
+  "maskArg": "3052:376,10772:96,10912:156",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:34:23.984Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

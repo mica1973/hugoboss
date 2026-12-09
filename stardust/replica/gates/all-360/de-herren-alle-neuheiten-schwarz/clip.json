@@ -1,0 +1,57 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz",
+ "at": "2026-12-09T15:19:58.960Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 30,
+  "offPage": 23,
+  "textNodes": 188,
+  "controls": 371,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 29,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "wasserabweisende steppjacke mit verstellbarer kapuze",
+   "cutMin": 4,
+   "cutMax": 235
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.cts-track",
+   "path": "div.category-teaser-slider.block > div.cts-track > div.cts-item > a.cts-media",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 32,
+   "offPage": 16,
+   "textNodes": 197,
+   "controls": 361,
+   "total": 3
+  }
+ }
+}

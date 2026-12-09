@@ -1,0 +1,370 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-beige/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-beige/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9683,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 294327,
+  "pct": 8.44,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-beige/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.22,
+  "textBoxes": 252,
+  "textPixels": 360827,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 22.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 25.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 20.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 18.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 13.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 9.4
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2.4
+    },
+    {
+      "y0": 9500,
+      "y1": 9683,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 8.44,
+    "differingPixels": 294327,
+    "compared": {
+      "width": 360,
+      "height": 9683,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6.3,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.9,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 22.7,
+        "unaligned": 22.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 25.1,
+        "unaligned": 25.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 20.2,
+        "unaligned": 20.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 18.1,
+        "unaligned": 18.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 11.1,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 13.9,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 3.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4,
+        "unaligned": 4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 9.4,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 9500,
+        "y1": 9683,
+        "pct": 2.1,
+        "unaligned": 2.1
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 8.45,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige",
+      "source": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_beige/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "472cd4edb8433cfc",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "5333974361806c59",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "69971a3088399c91",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "d8dc2993803265c5",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 29,
+          "offPage": 49,
+          "textNodes": 203,
+          "controls": 350,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 29,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "hoodie aus baumwolle mit logo-aufnäher auf der brust",
+            "cutMin": 4,
+            "cutMax": 265
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 30,
+          "offPage": 42,
+          "textNodes": 242,
+          "controls": 339,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T14:37:03.376Z"
+  }
+}

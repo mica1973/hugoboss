@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T13:49:56.016Z",
+  "url": "https://www.hugoboss.com/de/herren-alle-kategorien_klappenkragen/",
+  "width": 360,
+  "vh": 900,
+  "height": 15012,
+  "settle": true,
+  "chunks": 17,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 113,
+    "intervals": 16,
+    "chains": 97,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 15012,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    15012,
+    15012
+  ],
+  "noiseFloor": 0.02,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 10052,
+      "h": 56,
+      "pct": 10.9
+    }
+  ],
+  "variableShare": 0.37,
+  "maskArg": "10052:56",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T13:50:44.602Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

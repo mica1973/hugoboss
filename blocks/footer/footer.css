@@ -1,20 +1,624 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* footer — lifted from stardust/prototypes/shared/chrome.css (footer part). Mobile-first;
+   columns and the bottom row switch at 1280px as on the source. */
+
+/* the footer's parts are unrelated components: source order follows the prototype */
+/* stylelint-disable no-descending-specificity */
+
+.footer .hb-footer {
+  margin-top: 16px;
+  background: var(--hb-footer-dark);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+.footer .hb-footer a {
+  color: var(--hb-black);
 }
 
-footer .footer p {
+/* ---------- teaser (HUGO BOSS XP) ---------- */
+.footer .hb-footer-teaser {
+  position: relative;
+  background: var(--hb-white);
+}
+
+.footer .hb-footer-teaser-media {
+  display: block;
+}
+
+.footer .hb-footer-teaser-pic picture {
+  display: block;
+}
+
+.footer .hb-footer-teaser-media img {
+  width: 100%;
+  height: 152px;
+  object-fit: cover;
+  background: #ccc;
+}
+
+.footer .hb-footer-teaser-pic.is-large {
+  display: none;
+}
+
+.footer .hb-footer-teaser-box {
+  padding: 25px;
+  background: var(--hb-white);
+  color: var(--hb-black);
+  text-align: center;
+}
+
+.footer .hb-footer-teaser-copy {
+  padding-bottom: 20px;
+  font-size: 14px;
+  font-weight: 100;
+  line-height: 22px;
+}
+
+.footer .hb-footer-teaser-copy p {
+  font-weight: 100;
+}
+
+.footer .hb-footer-teaser-copy strong,
+.footer .hb-footer-teaser-copy b {
+  font-weight: 700;
+}
+
+.footer .hb-footer-teaser-copy .hb-footer-teaser-lead {
+  display: inline;
+}
+
+.footer .hb-footer-teaser-links p {
   margin: 0;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+.footer .hb-footer-teaser-cta {
+  display: block;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.footer .hb-footer-teaser-cta strong,
+.footer .hb-footer-teaser-cta em {
+  font-style: normal;
+  font-weight: inherit;
+}
+
+.footer .hb-footer-teaser-cta-text {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  line-height: normal;
+}
+
+.footer .hb-footer-teaser-cta-label {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer .hb-footer-teaser-cta-icon {
+  display: none;
+}
+
+/* ---------- info columns ---------- */
+.footer .hb-footer-main {
+  background: var(--hb-footer-bg);
+  color: var(--hb-black);
+}
+
+.footer .hb-footer-info {
+  display: block;
+}
+
+.footer .hb-footer-col {
+  margin: 0 16px;
+}
+
+.footer .hb-footer-col-head {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  border-bottom: 1px solid #b7b7b7;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: left;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.footer .hb-footer-col-head p {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 0;
+}
+
+.footer .hb-footer-col-arrow {
+  display: flex;
+}
+
+.footer .hb-footer-col-head svg {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  fill: var(--hb-black);
+  transform: rotate(90deg);
+  transition: transform 0.25s ease;
+}
+
+.footer .hb-footer-col.is-open .hb-footer-col-head svg {
+  transform: rotate(-90deg);
+}
+
+.footer .hb-footer-col-body {
+  display: none;
+  padding: 16px 0 0;
+}
+
+.footer .hb-footer-col.is-open .hb-footer-col-body {
+  display: block;
+}
+
+.footer .hb-footer-col-teaser {
+  display: block;
+}
+
+.footer .hb-footer-col-media {
+  display: block;
+}
+
+.footer .hb-footer-col-media picture {
+  display: block;
+}
+
+.footer .hb-footer-col-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 640 / 397;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.footer .hb-footer-col-copy {
+  display: block;
+  margin: 24px 24px 16px 0;
+  color: var(--hb-grey-copy);
+  font-size: 16px;
+  font-weight: 100;
+  line-height: 24px;
+}
+
+/* item-copy margin-right 1.5rem: long entries wrap at column - 24px */
+.footer .hb-footer-col-list li {
+  margin: 0 24px 18px 0;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.footer .hb-footer-col-text {
+  display: inline-block;
+  margin-bottom: 2px;
+  color: var(--hb-black);
+}
+
+.footer .hb-footer-col-list a {
+  display: inline-flex;
+  align-items: flex-start;
+  min-width: 40px;
+  min-height: 40px;
+  color: var(--hb-black);
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.footer .hb-footer-col-list a span,
+.footer .hb-footer-col-text span {
+  display: inline-block;
+}
+
+.footer .hb-footer-col-list li.hb-footer-payments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  width: 200px;
+  margin: 0 0 14px;
+}
+
+.footer .hb-payment {
+  display: block;
+  width: 40px;
+  height: 31px;
+  margin: 0 4px 0 0;
+  background: url("/icons/payment-icons.svg") no-repeat;
+  background-size: 60px;
+}
+
+.footer .hb-payment-visa { background-position: -10px -795px; }
+.footer .hb-payment-visa-elect { background-position: -10px -710px; }
+.footer .hb-payment-mastercard { background-position: -10px -371px; }
+.footer .hb-payment-american-express { background-position: -10px -32px; }
+.footer .hb-payment-sofort { background-position: -10px -625px; }
+.footer .hb-payment-paypal { background-position: -10px -540px; }
+.footer .hb-payment-apple-pay { background-position: -10px -965px; }
+.footer .hb-payment-giftcard { background-position: -10px -1045.5px; }
+
+.footer .hb-footer-col-more {
+  padding: 24px 24px 24px 0;
+}
+
+.footer .hb-footer-col-more-icon {
+  display: flex;
+}
+
+.footer .hb-footer-col-more-text {
+  padding-left: 6px;
+}
+
+.footer .hb-footer-col-more a {
+  display: flex;
+  align-items: center;
+  width: 200px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.footer .hb-footer-col-more svg {
+  width: 15px;
+  height: 11px;
+  fill: var(--hb-black);
+}
+
+/* ---------- bottom: social / apps / country / legal ---------- */
+.footer .hb-footer-bottom {
+  font-size: 12px;
+  text-align: center;
+}
+
+.footer .hb-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 16px 0;
+}
+
+.footer .hb-social-head {
+  align-self: stretch;
+  color: var(--hb-black);
+  font-size: 16px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+.footer .hb-social-links {
+  display: flex;
+  margin: 16px 0 24px;
+}
+
+.footer .hb-social-links li,
+.footer .hb-social-apps li,
+.footer .hb-legal li {
+  display: contents;
+}
+
+.footer .hb-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin: 0 8px;
+  background: var(--hb-black);
+}
+
+.footer .hb-social-link svg {
+  width: 16px;
+  height: 16px;
+  fill: var(--hb-white);
+}
+
+.footer .hb-social-apps {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer .hb-social-app {
+  display: block;
+  height: 43px;
+}
+
+.footer .hb-social-badge {
+  width: auto;
+  height: 40px;
+}
+
+.footer .hb-country {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 24px;
+  padding: 0 0 64px;
+  color: var(--hb-black);
+  font-size: 16px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+.footer .hb-country-label {
+  align-self: stretch;
+}
+
+.footer .hb-country-label p {
+  text-decoration: underline;
+}
+
+.footer .hb-country a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  height: 40px;
+  margin-top: 8px;
+  line-height: normal;
+}
+
+.footer .hb-country-icon {
+  display: flex;
+}
+
+.footer .hb-country-text {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding-right: 10px;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.footer .hb-country a svg {
+  width: 15px;
+  height: 11px;
+  fill: var(--hb-black);
+}
+
+.footer .hb-legal {
+  padding: 16px 16px 0;
+  background: var(--hb-footer-legal-bg);
+}
+
+.footer .hb-legal ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 40px;
+}
+
+.footer .hb-legal a {
+  display: block;
+  height: 40px;
+  min-width: 40px;
+  color: var(--hb-black);
+  font-size: 12px;
+  line-height: normal;
+}
+
+.footer .hb-legal strong {
+  font-weight: 700;
+}
+
+.footer .hb-legal-text {
+  display: inline-flex;
+  align-items: flex-start;
+  height: 24px;
+  line-height: normal;
+}
+
+.footer .hb-copyright p {
+  padding: 32px;
+  background: var(--hb-footer-legal-bg);
+  color: var(--hb-grey-text);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+
+/* the homepage footer: the XP copy sits in a white card, the copyright on white */
+body.home .footer .hb-footer-teaser-tone {
+  color: rgb(26 26 26);
+}
+
+body.home .footer .hb-copyright p {
+  background: var(--hb-white);
+}
+
+/* ---------- 1280px ---------- */
+@media (width >= 1280px) {
+  .footer .hb-footer-teaser-media img {
+    height: 286px;
+  }
+
+  .footer .hb-footer-teaser-pic.is-large {
+    display: block;
+  }
+
+  .footer .hb-footer-teaser-pic.is-small {
+    display: none;
+  }
+
+  .footer .hb-footer-teaser-box {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 75px 0 0 75px;
+    background: transparent;
+    text-align: left;
+  }
+
+  body.home .footer .hb-footer-teaser-box {
+    inset: 57px auto auto 45px;
+    width: 655px;
+    padding: 30px;
+    background: var(--hb-white);
+  }
+
+  .footer .hb-footer-teaser-copy {
+    width: 595px;
+    padding-bottom: 24px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .footer .hb-footer-teaser-cta {
+    width: 200px;
+    font-size: 16px;
+  }
+
+  .footer .hb-footer-info {
+    display: flex;
+    max-width: 1440px;
+  }
+
+  .footer .hb-footer-info-group {
+    display: flex;
+    padding: 64px 56.25px 0;
+  }
+
+  .footer .hb-footer-info-group-teasers {
+    gap: 16px;
+    min-width: 40%;
+    max-width: 40%;
+  }
+
+  .footer .hb-footer-info-group-lists {
+    gap: 48px;
+    min-width: 60%;
+    max-width: 60%;
+    padding-left: 56px;
+  }
+
+  .footer .hb-footer-col {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    max-width: 240px;
+    margin: 0;
+  }
+
+  .footer .hb-footer-col-head {
+    display: block;
+    padding: 0;
+    border: 0;
+    font-size: 24px;
+    line-height: 31px;
+    cursor: default;
+  }
+
+  .footer .hb-footer-col-head p {
+    display: block;
+    min-height: 78px;
+    padding: 0 0 16px;
+  }
+
+  .footer .hb-footer-col-arrow {
+    display: none;
+  }
+
+  .footer .hb-footer-col-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .footer .hb-footer-col-media img {
+    height: 120px;
+    aspect-ratio: auto;
+  }
+
+  .footer .hb-footer-col-more {
+    margin-top: auto;
+    padding: 8px 24px 24px 0;
+  }
+
+  .footer .hb-footer-col-list-col .hb-footer-col-more {
+    padding-right: 0;
+  }
+
+  .footer .hb-footer-col-list-col .hb-footer-col-more a {
+    width: auto;
+  }
+
+  .footer .hb-footer-col-list {
+    padding-top: 2px;
+  }
+
+  .footer .hb-footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 64px 0 0;
+  }
+
+  .footer .hb-social {
+    flex-direction: row;
+    width: 827.375px;
+    height: 43px;
+    padding: 0 0 0 56.25px;
+  }
+
+  .footer .hb-social-head {
+    align-self: center;
+  }
+
+  .footer .hb-social-links {
+    margin: 0 0 0 16px;
+  }
+
+  .footer .hb-social-apps {
+    margin-left: auto;
+  }
+
+  .footer .hb-country {
+    flex: 1;
+    flex-direction: row;
+    justify-content: flex-end;
+    height: 43px;
+    margin: 0;
+    padding: 0 56.25px 0 32px;
+  }
+
+  .footer .hb-country-label {
+    align-self: center;
+  }
+
+  .footer .hb-country-label p {
+    padding-right: 10px;
+  }
+
+  .footer .hb-country a {
+    margin: 0;
+  }
+
+  .footer .hb-legal {
+    width: 100%;
+    margin-top: 32px;
+    padding: 32px 206.25px 0;
+  }
+
+  .footer .hb-copyright {
+    width: 100%;
   }
 }

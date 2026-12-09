@@ -1,0 +1,3897 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-09T08:06:08.040Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.hugoboss.com/us/home",
+  "at": "2026-12-09T08:06:07.922Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6279,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#usntA42Toggle > button#usntA42Link",
+    "x": 16,
+    "y": 752,
+    "w": 48,
+    "h": 48,
+    "text": "enable accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.main-header__inner > div.main-header__logo-wrapper > a.main-header__logo-link.js-main-header__logo-link",
+    "x": 16,
+    "y": 16,
+    "w": 166,
+    "h": 56,
+    "text": "",
+    "href": "/us/home"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item.header-icon-nav__item--search > button.header-icon-nav__button",
+    "x": 200,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item > a.header-icon-nav__button.js--current-cart",
+    "x": 244,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "text": "shopping cart & checkout",
+    "href": "/us/cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.main-header__inner > div.main-header__burger-wrapper > button.main-header__burger.js-main-header__burger",
+    "x": 288,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "text": "menu"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dy_unit.dy_smart_object_2917013 > div#dy_service_chat-20424134 > button.dy_service_chat-btn",
+    "x": 298,
+    "y": 822,
+    "w": 50,
+    "h": 50,
+    "text": "your stylist"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 407,
+    "text": "holiday",
+    "file": "HBME_110_WI26_BOSS_16x9_Public_Sale_2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__text-container > div.dch-core__font__refresh_subline.dch-core__font-invert--small > div",
+    "x": 73,
+    "y": 178,
+    "w": 214,
+    "h": 20,
+    "text": "FURTHER REDUCTIONS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__text-container > div.dch-core__font__refresh_subline.dch-core__font-invert--small > div",
+    "x": 73,
+    "y": 218,
+    "w": 214,
+    "h": 115,
+    "text": "Up to 40% off"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__links.unset-column-view > div.dch-head-teaser__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 73,
+    "y": 293,
+    "w": 81,
+    "h": 40,
+    "text": "shop men",
+    "href": "/us/sale-men-all-styles/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__links.unset-column-view > div.dch-head-teaser__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 178,
+    "y": 293,
+    "w": 109,
+    "h": 40,
+    "text": "shop women",
+    "href": "/us/sale-women-all-styles/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section.dch-component.theme-boss > div.dch-stories-teaser-row__main-container > h2.dch-core__font__refresh_h2.dch-stories-teaser-row__headline",
+    "x": 0,
+    "y": 452,
+    "w": 360,
+    "h": 83,
+    "level": 2,
+    "text": "top categories"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "span > center > div",
+    "x": 18,
+    "y": 452,
+    "w": 212,
+    "h": 80,
+    "text": "TOP CATEGORIES"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__wrapper.swiper > div.dch-button-group > button.dch-slick-arrow.dch-stories-teaser-row__slider-arrow",
+    "x": 248,
+    "y": 492,
+    "w": 40,
+    "h": 40,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__wrapper.swiper > div.dch-button-group > button.dch-slick-arrow.dch-stories-teaser-row__slider-arrow",
+    "x": 304,
+    "y": 492,
+    "w": 40,
+    "h": 40,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__item-container.swiper-slide > section.theme-boss.dch-stories-teaser-row-item > a.dch-links-item.dch-links-item--released",
+    "x": 18,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "men's polos",
+    "href": "/us/sale-men-polos/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 18,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "shop men's jackets by hugo boss",
+    "file": "261030_NL2_M_BBCoin_50555829_254-347-209"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__item-container.swiper-slide > section.theme-boss.dch-stories-teaser-row-item > a.dch-links-item.dch-links-item--released",
+    "x": 309,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "men's shirts",
+    "href": "/us/sale-men-shirts/"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 309,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "shop men's shirts by hugo boss",
+    "file": "261030_NL3_M_Shirts_50567316-50567201-50"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__image-area.l_before-animated > div#dch-video-item__dynamicMediaPlayer--13c1f726-5efc-44bd-9d61-165b6362c78d > button.dch-links-item--play.dch-video-item__play",
+    "x": 0,
+    "y": 1046,
+    "w": 360,
+    "h": 576,
+    "text": "holiday styles for men and women by boss"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 1046,
+    "w": 360,
+    "h": 576,
+    "text": "holiday styles for men and women by boss",
+    "file": "261013_HBME_120_WI26_BOSS_Holiday_HERO-E"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__content-area > div.dch-head-teaser__text-container > div.dch-core__font__refresh_subline.dch-core__font-invert--small",
+    "x": 83,
+    "y": 1337,
+    "w": 195,
+    "h": 16,
+    "text": "THE HOLIDAY GIFT GUIDE"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__links.column-view > div.dch-head-teaser__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 155,
+    "y": 1388,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/gifts-men/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__links.column-view > div.dch-head-teaser__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 157,
+    "y": 1452,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/gifts-women/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-head-teaser__links.column-view > div.dch-head-teaser__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 144,
+    "y": 1516,
+    "w": 72,
+    "h": 40,
+    "text": "be inspired",
+    "href": "/us/all-brands/gifts/gift-ideas/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 1622,
+    "w": 360,
+    "h": 348,
+    "text": "shop gift for men",
+    "file": "261012_HBME_120_WI26_BOSS_Holiday_Campai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__wrapper.dch-core--invert > div.dch-fullbleed-grid-teaser-item__content.left > div.dch-core__font__refresh_subline.dch-fullbleed-grid-teaser-item__subline",
+    "x": 18,
+    "y": 1768,
+    "w": 324,
+    "h": 16,
+    "text": "Gifts For him"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-core__font__refresh_copy > p > b",
+    "x": 18,
+    "y": 1812,
+    "w": 272,
+    "h": 44,
+    "text": "Signature pieces, chosen to make an impression."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 18,
+    "y": 1898,
+    "w": 64,
+    "h": 40,
+    "text": "shop now",
+    "href": "/us/all-brands/men/gifts/all-gifts/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 106,
+    "y": 1898,
+    "w": 93,
+    "h": 40,
+    "text": "discover more",
+    "href": "/us/gifts-men/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 1988,
+    "w": 360,
+    "h": 348,
+    "text": "shop gifts for women",
+    "file": "261012_HBME_120_WI26_BOSS_Holiday_Campai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__wrapper.dch-core--invert > div.dch-fullbleed-grid-teaser-item__content.right > div.dch-core__font__refresh_subline.dch-fullbleed-grid-teaser-item__subline",
+    "x": 18,
+    "y": 2158,
+    "w": 324,
+    "h": 16,
+    "text": "Gifts For her"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-core__font__refresh_copy > p > b",
+    "x": 82,
+    "y": 2202,
+    "w": 260,
+    "h": 20,
+    "text": "Little luxuries, designed to delight."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 161,
+    "y": 2264,
+    "w": 64,
+    "h": 40,
+    "text": "shop now",
+    "href": "/us/all-brands/women/gifts/all-gifts/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 249,
+    "y": 2264,
+    "w": 93,
+    "h": 40,
+    "text": "discover more",
+    "href": "/us/gifts-women/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 2368,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__wrapper.dch-core--invert > div.dch-fullbleed-grid-teaser-item__content.left > div.dch-core__font__refresh_subline.dch-fullbleed-grid-teaser-item__subline",
+    "x": 18,
+    "y": 2578,
+    "w": 324,
+    "h": 16,
+    "text": "Winter Accessories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 18,
+    "y": 2644,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/men-accessories/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 91,
+    "y": 2644,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/women-accessories/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 2734,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__wrapper.dch-core--invert > div.dch-fullbleed-grid-teaser-item__content.right > div.dch-core__font__refresh_subline.dch-fullbleed-grid-teaser-item__subline",
+    "x": 18,
+    "y": 2944,
+    "w": 324,
+    "h": 16,
+    "text": "Knitwear to Treasure"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 18,
+    "y": 3010,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/men-knitwear/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 91,
+    "y": 3010,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/women-knitwear/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 3100,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__wrapper.dch-core--invert > div.dch-fullbleed-grid-teaser-item__content.left > div.dch-core__font__refresh_subline.dch-fullbleed-grid-teaser-item__subline",
+    "x": 18,
+    "y": 3310,
+    "w": 324,
+    "h": 16,
+    "text": "STEP INTO THE HOLIDAYS"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 18,
+    "y": 3376,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/men-sneakers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-fullbleed-grid-teaser-item__links > div.dch-fullbleed-grid-teaser-item__links-item > a.dch-links-item.dch-links-item--released",
+    "x": 91,
+    "y": 3376,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/women-sneakers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section.theme-boss.dch-fullbleed-grid-teaser-item > div > a.dch-links-item.dch-links-item--released",
+    "x": 0,
+    "y": 3466,
+    "w": 360,
+    "h": 348,
+    "text": "bags she'll love shop now",
+    "href": "/us/women-bags/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 3466,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "261125_HBME_120_WI26_BOSS_HOLIDAY_Campai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section.dch-component.theme-boss > div.dch-stories-teaser-row__main-container > h2.dch-core__font__refresh_h2.dch-stories-teaser-row__headline",
+    "x": 0,
+    "y": 3859,
+    "w": 360,
+    "h": 43,
+    "level": 2,
+    "text": "highlights"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__wrapper.swiper > div.dch-button-group > button.dch-slick-arrow.dch-stories-teaser-row__slider-arrow",
+    "x": 248,
+    "y": 3859,
+    "w": 40,
+    "h": 40,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__wrapper.swiper > div.dch-button-group > button.dch-slick-arrow.dch-stories-teaser-row__slider-arrow",
+    "x": 304,
+    "y": 3859,
+    "w": 40,
+    "h": 40,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__item-container.swiper-slide > section.theme-boss.dch-stories-teaser-row-item > a.dch-links-item.dch-links-item--released",
+    "x": 18,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "boss 12 days of gifting",
+    "href": "/us/all-brands/gifts/gift-ideas/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 18,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "gift inspiration by hugo boss",
+    "file": "261026_HBME_120_WI26_BOSS_HOLIDAY_Campai"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-stories-teaser-row__item-container.swiper-slide > section.theme-boss.dch-stories-teaser-row-item > a.dch-links-item.dch-links-item--released",
+    "x": 309,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "boss x steiff",
+    "href": "/us/all-brands/men/features/inspiration/boss-steiff/"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 309,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "boss x steiff collection for men and women",
+    "file": "261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_0"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-text-section__text > div.dch-textbox-item.dch-core-color--inherit > div.dch-textbox-item__headline.dch-core__font__h2",
+    "x": 53,
+    "y": 4473,
+    "w": 253,
+    "h": 70,
+    "text": "the hugo boss brands"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-textbox-item__copy.dch-core__font__copy > span.dch-textbox-item__copy-content > p",
+    "x": 53,
+    "y": 4545,
+    "w": 251,
+    "h": 194,
+    "text": "A century ago, HUGO BOSS began in Germany as a small factory and grew into a glo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "span.dch-textbox-item__copy-content > p > a.dch-links-item.dch-links-item--released",
+    "x": 72,
+    "y": 4677,
+    "w": 76,
+    "h": 18,
+    "text": "men's jeans",
+    "href": "/us/men-jeans/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "span.dch-textbox-item__copy-content > p > a.dch-links-item.dch-links-item--released",
+    "x": 180,
+    "y": 4677,
+    "w": 109,
+    "h": 18,
+    "text": "women's blouses",
+    "href": "/us/women-blouses/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dch-textbox-item__copy.dch-core__font__copy > span.dch-textbox-item__copy-content > p",
+    "x": 53,
+    "y": 4741,
+    "w": 253,
+    "h": 198,
+    "text": "HUGO, launched in the 1990s, embraces self-expression with fashion-forward piece"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 5005,
+    "w": 360,
+    "h": 152,
+    "text": "boss_global",
+    "file": "261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "span.dch-textbox-item__copy-content > p > span",
+    "x": 32,
+    "y": 5184,
+    "w": 295,
+    "h": 62,
+    "text": "Join HUGO BOSS XP Register to unlock exclusive offers and benefits, for members "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-textbox-item.dch-core-color--inherit > div.dch-textbox-item__link-items > a.dch-links-item.dch-links-item--released",
+    "x": 25,
+    "y": 5268,
+    "w": 310,
+    "h": 40,
+    "text": "log in / sign up",
+    "href": "/us/account"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 5333,
+    "w": 328,
+    "h": 65,
+    "text": "LOYALTY PROGRAMME"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 5398,
+    "w": 328,
+    "h": 65,
+    "text": "THE HUGO BOSS APP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 5463,
+    "w": 328,
+    "h": 65,
+    "text": "Contact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 5528,
+    "w": 328,
+    "h": 65,
+    "text": "Services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 5593,
+    "w": 328,
+    "h": 65,
+    "text": "Our Company"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-socialbar.widget > div.dch-socialbar__headline",
+    "x": 16,
+    "y": 5722,
+    "w": 328,
+    "h": 20,
+    "text": "FOLLOW US"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-socialbar__appstore-wrapper > div.dch-socialbar__appstore-item > a",
+    "x": 45,
+    "y": 5834,
+    "w": 120,
+    "h": 15,
+    "text": "appstore",
+    "href": "/dk/app/hugo-boss/id336828564"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-socialbar__appstore-wrapper > div.dch-socialbar__appstore-item > a",
+    "x": 181,
+    "y": 5834,
+    "w": 135,
+    "h": 15,
+    "text": "google play",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__change-country > span.dch-links-item__text",
+    "x": 0,
+    "y": 5873,
+    "w": 360,
+    "h": 20,
+    "text": "Change country:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__change-country > a.dch-links-item.dch-links-item--readmore--white",
+    "x": 109,
+    "y": 5901,
+    "w": 142,
+    "h": 40,
+    "text": "united states",
+    "href": "/us/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 50,
+    "y": 6021,
+    "w": 40,
+    "h": 40,
+    "text": "faqs",
+    "href": "/us/omnichannel-service/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 130,
+    "y": 6021,
+    "w": 40,
+    "h": 40,
+    "text": "imprint",
+    "href": "/us/about-hugo-boss/imprint/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 210,
+    "y": 6021,
+    "w": 101,
+    "h": 40,
+    "text": "privacy statement",
+    "href": "/us/about-hugo-boss/privacy-statement/privacy-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 43,
+    "y": 6067,
+    "w": 128,
+    "h": 40,
+    "text": "accessibility statement",
+    "href": "/us/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 211,
+    "y": 6067,
+    "w": 106,
+    "h": 40,
+    "text": "terms & conditions",
+    "href": "/us/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 81,
+    "y": 6113,
+    "w": 199,
+    "h": 40,
+    "text": "terms & conditions hugo boss xp",
+    "href": "/us/terms-and-conditions-experience/terms-conditions-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 26,
+    "y": 6159,
+    "w": 153,
+    "h": 40,
+    "text": "ca supply chain disclosure",
+    "href": "/us/customer-service/ca-supply-chain-disclosure.html/ca-supply-chain-disclosure/ca-supply-chain-disclosure.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 219,
+    "y": 6159,
+    "w": 115,
+    "h": 40,
+    "text": "your privacy choices",
+    "href": "/us/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "section.dch-footer.clearfix > div.dch-footer__bottom.invert > p.dch-footer__copyright",
+    "x": 0,
+    "y": 6199,
+    "w": 360,
+    "h": 80,
+    "text": "© 2026 HUGO BOSS All rights reserved."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 6,
+    "offPage": 30,
+    "textNodes": 84,
+    "controls": 61,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.dch-stories-teaser-row__wrapper.swiper",
+     "path": "div#swiper-wrapper-de3a4e1c5ecc2388 > div.dch-stories-teaser-row__item-container.swiper-slide > section.theme-boss.dch-stories-teaser-row-item > a.dch-links-item.dch-links-item--released",
+     "text": "men's shirts",
+     "cutMin": 222,
+     "cutMax": 222
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.dch-stories-teaser-row__wrapper.swiper",
+     "path": "section.theme-boss.dch-stories-teaser-row-item > a.dch-links-item.dch-links-item--released > div.dch-stories-teaser-row-item__content > div.dch-core__font__copy.dch-stories-teaser-row-item__copy",
+     "text": "men's shirts",
+     "cutMin": 87,
+     "cutMax": 90
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "button#usntA42Link",
+     "path": "div#usntA42Toggle > button#usntA42Link > div#usntA42Txt",
+     "text": "enable accessibility",
+     "cutMin": 0,
+     "cutMax": 0
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "button.dy_service_chat-btn",
+     "path": "div#dy_service_chat-20424134 > button.dy_service_chat-btn > div.dy_service_chat-text > span",
+     "text": "your stylist",
+     "cutMin": 91,
+     "cutMax": 91
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--72329309--aemcoder.aem.page/us/home",
+  "at": "2026-12-09T08:06:03.843Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6279,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-logo-wrap > p > a.hb-header-logo",
+    "x": 16,
+    "y": 16,
+    "w": 166,
+    "h": 56,
+    "text": "hugo boss",
+    "href": "/us/home"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li > button.hb-header-icon-btn.hb-search-trigger",
+    "x": 200,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li > a.hb-header-icon-btn",
+    "x": 244,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "text": "shopping cart & checkout",
+    "href": "/us/cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-bar > div.hb-header-burger-wrap > button.hb-header-burger",
+    "x": 288,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-bar > div.hb-header-burger-wrap > button.hb-header-burger",
+    "x": 288,
+    "y": 16,
+    "w": 44,
+    "h": 56,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic.is-small > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 407,
+    "text": "holiday",
+    "file": "media_1ee9ec6409aaea0f1cb356abd58a483803"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-subline > div.home-hero-lead > h1#further-reductions",
+    "x": 18,
+    "y": 178,
+    "w": 324,
+    "h": 20,
+    "level": 1,
+    "text": "further reductions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-subline > div.home-hero-line > p",
+    "x": 18,
+    "y": 218,
+    "w": 324,
+    "h": 20,
+    "text": "Up to 40% off"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-line > div.home-hero-line > p",
+    "x": 18,
+    "y": 238,
+    "w": 324,
+    "h": 20,
+    "text": "in store & online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.primary",
+    "x": 73,
+    "y": 293,
+    "w": 81,
+    "h": 40,
+    "text": "shop men",
+    "href": "/us/sale-men-all-styles/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.primary",
+    "x": 178,
+    "y": 293,
+    "w": 109,
+    "h": 40,
+    "text": "shop women",
+    "href": "/us/sale-women-all-styles/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.top-categories.block > div.rail-head > h2#top-categories",
+    "x": 18,
+    "y": 452,
+    "w": 212,
+    "h": 80,
+    "level": 2,
+    "text": "top categories"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-wrapper > div.rail-buttons > button.rail-arrow.rail-arrow-prev",
+    "x": 248,
+    "y": 492,
+    "w": 40,
+    "h": 40,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-wrapper > div.rail-buttons > button.rail-arrow.rail-arrow-next",
+    "x": 304,
+    "y": 492,
+    "w": 40,
+    "h": 40,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.rail-track > li.rail-item > a.rail-story",
+    "x": 18,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "men's polos",
+    "href": "/us/sale-men-polos/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-pic > picture > img",
+    "x": 18,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "shop men's jackets by hugo boss",
+    "file": "media_11c450df0a9e5eb9892d9dfb1e93f23da6"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.rail-track > li.rail-item > a.rail-story",
+    "x": 309,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "men's shirts",
+    "href": "/us/sale-men-shirts/"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-pic > picture > img",
+    "x": 309,
+    "y": 560,
+    "w": 273,
+    "h": 456,
+    "text": "shop men's shirts by hugo boss",
+    "file": "media_1f5c0339ecdc23fce0deaa964da94c711e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic.is-small > picture > img",
+    "x": 0,
+    "y": 1046,
+    "w": 360,
+    "h": 576,
+    "text": "holiday styles for men and women by boss",
+    "file": "media_115234dc1f8da65764548edfebd4550c99"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-tile.is-video > div.home-hero-media > button.home-hero-toggle",
+    "x": 0,
+    "y": 1046,
+    "w": 360,
+    "h": 576,
+    "text": "pause"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-subline > div.home-hero-lead > h2#the-holiday-gift-guide",
+    "x": 18,
+    "y": 1329,
+    "w": 324,
+    "h": 16,
+    "level": 2,
+    "text": "the holiday gift guide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 155,
+    "y": 1388,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/gifts-men/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 157,
+    "y": 1452,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/gifts-women/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 144,
+    "y": 1516,
+    "w": 72,
+    "h": 40,
+    "text": "be inspired",
+    "href": "/us/all-brands/gifts/gift-ideas/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic > picture > img",
+    "x": 0,
+    "y": 1622,
+    "w": 360,
+    "h": 348,
+    "text": "shop gift for men",
+    "file": "media_177faf9caa246dfb1aa04ddc04d690781b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-content.is-left > div.home-hero-subline > h3#gifts-for-him",
+    "x": 18,
+    "y": 1768,
+    "w": 324,
+    "h": 16,
+    "level": 3,
+    "text": "gifts for him"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-copy > p > strong",
+    "x": 18,
+    "y": 1812,
+    "w": 272,
+    "h": 44,
+    "text": "Signature pieces, chosen to make an impression."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 18,
+    "y": 1898,
+    "w": 64,
+    "h": 40,
+    "text": "shop now",
+    "href": "/us/all-brands/men/gifts/all-gifts/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 106,
+    "y": 1898,
+    "w": 93,
+    "h": 40,
+    "text": "discover more",
+    "href": "/us/gifts-men/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic > picture > img",
+    "x": 0,
+    "y": 1988,
+    "w": 360,
+    "h": 348,
+    "text": "shop gifts for women",
+    "file": "media_18dcae20232853bfb28d7e7b85556ade75"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-content.is-flush-right > div.home-hero-subline > h3#gifts-for-her",
+    "x": 18,
+    "y": 2158,
+    "w": 324,
+    "h": 16,
+    "level": 3,
+    "text": "gifts for her"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-copy > p > strong",
+    "x": 86,
+    "y": 2202,
+    "w": 256,
+    "h": 20,
+    "text": "Little luxuries, designed to delight."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 161,
+    "y": 2264,
+    "w": 64,
+    "h": 40,
+    "text": "shop now",
+    "href": "/us/all-brands/women/gifts/all-gifts/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 249,
+    "y": 2264,
+    "w": 93,
+    "h": 40,
+    "text": "discover more",
+    "href": "/us/gifts-women/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic > picture > img",
+    "x": 0,
+    "y": 2368,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "media_137113f5ab6a27e0d1e116b9ea6183c64d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-content.is-left > div.home-hero-subline > h3#winter-accessories",
+    "x": 18,
+    "y": 2578,
+    "w": 324,
+    "h": 16,
+    "level": 3,
+    "text": "winter accessories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 18,
+    "y": 2644,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/men-accessories/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 91,
+    "y": 2644,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/women-accessories/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic > picture > img",
+    "x": 0,
+    "y": 2734,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "media_1febc5b44e63dce5e7c6eaea99e30531f3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-content.is-right > div.home-hero-subline > h3#knitwear-to-treasure",
+    "x": 18,
+    "y": 2944,
+    "w": 324,
+    "h": 16,
+    "level": 3,
+    "text": "knitwear to treasure"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 18,
+    "y": 3010,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/men-knitwear/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 91,
+    "y": 3010,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/women-knitwear/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic > picture > img",
+    "x": 0,
+    "y": 3100,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "media_1a005aed975471c258ff48679095d3e583"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-content.is-left > div.home-hero-subline > h3#step-into-the-holidays",
+    "x": 18,
+    "y": 3310,
+    "w": 324,
+    "h": 16,
+    "level": 3,
+    "text": "step into the holidays"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 18,
+    "y": 3376,
+    "w": 49,
+    "h": 40,
+    "text": "for him",
+    "href": "/us/men-sneakers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-links-item > p.button-wrapper > a.button.secondary",
+    "x": 91,
+    "y": 3376,
+    "w": 46,
+    "h": 40,
+    "text": "for her",
+    "href": "/us/women-sneakers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-items > div.home-hero-cell.l_fadeInUpHint > a.home-hero-item",
+    "x": 0,
+    "y": 3466,
+    "w": 360,
+    "h": 348,
+    "text": "bags she'll love shop now",
+    "href": "/us/women-bags/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-pic > picture > img",
+    "x": 0,
+    "y": 3466,
+    "w": 360,
+    "h": 348,
+    "text": "boss holiday",
+    "file": "media_1cae89fcfef2c3133774843be9fffcbc22"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-content.is-right > div.home-hero-subline > h3#bags-shell-love",
+    "x": 18,
+    "y": 3676,
+    "w": 324,
+    "h": 16,
+    "level": 3,
+    "text": "bags she'll love"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.highlights.block > div.rail-head > h2#highlights",
+    "x": 18,
+    "y": 3859,
+    "w": 212,
+    "h": 40,
+    "level": 2,
+    "text": "highlights"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-wrapper > div.rail-buttons > button.rail-arrow.rail-arrow-prev",
+    "x": 248,
+    "y": 3859,
+    "w": 40,
+    "h": 40,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-wrapper > div.rail-buttons > button.rail-arrow.rail-arrow-next",
+    "x": 304,
+    "y": 3859,
+    "w": 40,
+    "h": 40,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.rail-track > li.rail-item.l_fadeInUpHint > a.rail-story",
+    "x": 18,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "boss 12 days of gifting",
+    "href": "/us/all-brands/gifts/gift-ideas/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-pic > picture > img",
+    "x": 18,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "gift inspiration by hugo boss",
+    "file": "media_165f6640d2beb48d6c8e4f82506cb6ca3e"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.rail-track > li.rail-item.l_fadeInUpHint > a.rail-story",
+    "x": 309,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "boss x steiff",
+    "href": "/us/all-brands/men/features/inspiration/boss-steiff/"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-pic > picture > img",
+    "x": 309,
+    "y": 3927,
+    "w": 273,
+    "h": 456,
+    "text": "boss x steiff collection for men and women",
+    "file": "media_1634e6b830943d385dd2b12be18978a77d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-section.section > div.default-content-wrapper > h2#the-hugo-boss-brands",
+    "x": 53,
+    "y": 4473,
+    "w": 253,
+    "h": 70,
+    "level": 2,
+    "text": "the hugo boss brands"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-section.section > div.default-content-wrapper > p",
+    "x": 53,
+    "y": 4543,
+    "w": 253,
+    "h": 198,
+    "text": "A century ago, HUGO BOSS began in Germany as a small factory and grew into a glo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 72,
+    "y": 4677,
+    "w": 76,
+    "h": 18,
+    "text": "men's jeans",
+    "href": "/us/men-jeans/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 180,
+    "y": 4677,
+    "w": 109,
+    "h": 18,
+    "text": "women's blouses",
+    "href": "/us/women-blouses/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-section.section > div.default-content-wrapper > p",
+    "x": 53,
+    "y": 4741,
+    "w": 253,
+    "h": 198,
+    "text": "HUGO, launched in the 1990s, embraces self-expression with fashion-forward piece"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 5005,
+    "w": 360,
+    "h": 152,
+    "text": "boss_global",
+    "file": "media_1bfcde683c80adbba0e380daa40e3d4f41"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-copy > p > span.hb-footer-teaser-tone",
+    "x": 32,
+    "y": 5184,
+    "w": 295,
+    "h": 62,
+    "text": "Join HUGO BOSS XP Register to unlock exclusive offers and benefits, for members "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-links > p > a.hb-footer-teaser-cta",
+    "x": 25,
+    "y": 5268,
+    "w": 310,
+    "h": 40,
+    "text": "log in / sign up",
+    "href": "/us/account"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5333,
+    "w": 328,
+    "h": 65,
+    "text": "loyalty programme"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5333,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "loyalty programme",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5398,
+    "w": 328,
+    "h": 65,
+    "text": "the hugo boss app"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5398,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "the hugo boss app",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5463,
+    "w": 328,
+    "h": 65,
+    "text": "contact"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5463,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "contact",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5528,
+    "w": 328,
+    "h": 65,
+    "text": "services"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5528,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "services",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5593,
+    "w": 328,
+    "h": 65,
+    "text": "our company"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 5593,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "our company",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-social > div.hb-social-head > p",
+    "x": 16,
+    "y": 5722,
+    "w": 328,
+    "h": 20,
+    "text": "FOLLOW US"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 108,
+    "y": 5758,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/boss/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 148,
+    "y": 5758,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/hugoboss"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 188,
+    "y": 5758,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/hugoboss/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 228,
+    "y": 5758,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/c/boss"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-apps > li > a.hb-social-app",
+    "x": 45,
+    "y": 5806,
+    "w": 120,
+    "h": 43,
+    "text": "appstore",
+    "href": "/dk/app/hugo-boss/id336828564"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-apps > li > a.hb-social-app",
+    "x": 181,
+    "y": 5806,
+    "w": 135,
+    "h": 43,
+    "text": "google play",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-country > div.hb-country-label > p",
+    "x": 0,
+    "y": 5873,
+    "w": 360,
+    "h": 20,
+    "text": "Change country:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-country-link > p > a",
+    "x": 109,
+    "y": 5901,
+    "w": 142,
+    "h": 40,
+    "text": "united states",
+    "href": "/us/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 50,
+    "y": 6021,
+    "w": 40,
+    "h": 40,
+    "text": "faqs",
+    "href": "/us/omnichannel-service/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 6021,
+    "w": 40,
+    "h": 40,
+    "text": "imprint",
+    "href": "/us/about-hugo-boss/imprint/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 210,
+    "y": 6021,
+    "w": 101,
+    "h": 40,
+    "text": "privacy statement",
+    "href": "/us/about-hugo-boss/privacy-statement/privacy-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 43,
+    "y": 6067,
+    "w": 128,
+    "h": 40,
+    "text": "accessibility statement",
+    "href": "/us/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 211,
+    "y": 6067,
+    "w": 106,
+    "h": 40,
+    "text": "terms & conditions",
+    "href": "/us/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 81,
+    "y": 6113,
+    "w": 199,
+    "h": 40,
+    "text": "terms & conditions hugo boss xp",
+    "href": "/us/terms-and-conditions-experience/terms-conditions-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 26,
+    "y": 6159,
+    "w": 153,
+    "h": 40,
+    "text": "ca supply chain disclosure",
+    "href": "/us/customer-service/ca-supply-chain-disclosure.html/ca-supply-chain-disclosure/ca-supply-chain-disclosure.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 219,
+    "y": 6159,
+    "w": 115,
+    "h": 40,
+    "text": "your privacy choices",
+    "href": "/us/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-bottom > div.hb-copyright > p",
+    "x": 0,
+    "y": 6199,
+    "w": 360,
+    "h": 80,
+    "text": "© 2026 HUGO BOSS All rights reserved."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 4,
+    "offPage": 29,
+    "textNodes": 82,
+    "controls": 68,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.top-categories.block",
+     "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+     "text": "men's shirts",
+     "cutMin": 222,
+     "cutMax": 222
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.top-categories.block",
+     "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+     "text": "men's shirts",
+     "cutMin": 87,
+     "cutMax": 87
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.highlights.block",
+     "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_fadeInUpHint > a.rail-story",
+     "text": "boss x steiff",
+     "cutMin": 222,
+     "cutMax": 222
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.highlights.block",
+     "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+     "text": "boss x steiff",
+     "cutMin": 90,
+     "cutMax": 90
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 222,
+     "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+     "text": "men's shirts",
+     "clipper": "div.top-categories.block",
+     "rect": {
+      "l": 309,
+      "t": 560,
+      "r": 582,
+      "b": 1016,
+      "w": 273,
+      "h": 456
+     },
+     "clip": {
+      "l": 0,
+      "t": 407,
+      "r": 360,
+      "b": 1046,
+      "w": 360,
+      "h": 639
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 87,
+     "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+     "text": "men's shirts",
+     "clipper": "div.top-categories.block",
+     "rect": {
+      "l": 341,
+      "t": 966,
+      "r": 447,
+      "b": 986,
+      "w": 106,
+      "h": 20
+     },
+     "clip": {
+      "l": 0,
+      "t": 407,
+      "r": 360,
+      "b": 1046,
+      "w": 360,
+      "h": 639
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 222,
+     "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_fadeInUpHint > a.rail-story",
+     "text": "boss x steiff",
+     "clipper": "div.highlights.block",
+     "rect": {
+      "l": 309,
+      "t": 3927,
+      "r": 582,
+      "b": 4383,
+      "w": 273,
+      "h": 456
+     },
+     "clip": {
+      "l": 0,
+      "t": 3814,
+      "r": 360,
+      "b": 4413,
+      "w": 360,
+      "h": 599
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 90,
+     "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+     "text": "boss x steiff",
+     "clipper": "div.highlights.block",
+     "rect": {
+      "l": 341,
+      "t": 4333,
+      "r": 450,
+      "b": 4353,
+      "w": 109,
+      "h": 20
+     },
+     "clip": {
+      "l": 0,
+      "t": 3814,
+      "r": 360,
+      "b": 4413,
+      "w": 360,
+      "h": 599
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "top categories",
+   "variable": false,
+   "origin": {
+    "link": 15,
+    "button": 5,
+    "text": 9,
+    "image": 8
+   },
+   "eds": {
+    "link": 15,
+    "linkHidden": 1,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 8,
+    "imageHidden": 1
+   },
+   "findings": [
+    "EXTRA LINK",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "highlights",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 2,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 1,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"enable accessibility\" in band \"top categories\" (origin y 752) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "enable accessibility"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"your stylist\" in band \"top categories\" (origin y 822) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "your stylist"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"holiday styles for men and women by boss\" in band \"top categories\" (origin y 1046) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "holiday styles for men and women by boss"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"further reductions\" (y 178) has no origin heading",
+   "text": "further reductions"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"the holiday gift guide\" (y 1329) has no origin heading",
+   "text": "the holiday gift guide"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"gifts for him\" (y 1768) has no origin heading",
+   "text": "gifts for him"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"gifts for her\" (y 2158) has no origin heading",
+   "text": "gifts for her"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"winter accessories\" (y 2578) has no origin heading",
+   "text": "winter accessories"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"knitwear to treasure\" (y 2944) has no origin heading",
+   "text": "knitwear to treasure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"step into the holidays\" (y 3310) has no origin heading",
+   "text": "step into the holidays"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"bags she'll love\" (y 3676) has no origin heading",
+   "text": "bags she'll love"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"the hugo boss brands\" (y 4473) has no origin heading",
+   "text": "the hugo boss brands"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"pause\" served in band \"top categories\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "pause"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"top categories\": 9 origin → 2 served visible",
+   "band": 1,
+   "origin": 9,
+   "eds": 2,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 9,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 3,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 14,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": -104,
+    "y": 767,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 349,
+    "y": 838,
+    "w": 102,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 176,
+    "w": 212,
+    "h": 24
+   },
+   {
+    "x": 130,
+    "y": 220,
+    "w": 101,
+    "h": 16
+   },
+   {
+    "x": 128,
+    "y": 241,
+    "w": 103,
+    "h": 14
+   },
+   {
+    "x": 73,
+    "y": 305,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 178,
+    "y": 305,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 95,
+    "y": 453,
+    "w": 59,
+    "h": 37
+   },
+   {
+    "x": 32,
+    "y": 493,
+    "w": 184,
+    "h": 37
+   },
+   {
+    "x": 50,
+    "y": 966,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 341,
+    "y": 966,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 1335,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 155,
+    "y": 1388,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 157,
+    "y": 1452,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 1516,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 1766,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1812,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1836,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1910,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 106,
+    "y": 1910,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 227,
+    "y": 2156,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 2202,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 161,
+    "y": 2276,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 249,
+    "y": 2276,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 2576,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2656,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 91,
+    "y": 2656,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 2942,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3022,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 91,
+    "y": 3022,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 3308,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3388,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 91,
+    "y": 3388,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 3674,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3754,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 3862,
+    "w": 166,
+    "h": 34
+   },
+   {
+    "x": 50,
+    "y": 4333,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 341,
+    "y": 4333,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 4473,
+    "w": 190,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 4503,
+    "w": 96,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 4545,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4567,
+    "w": 237,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4589,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4611,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 170,
+    "y": 4611,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 281,
+    "y": 4611,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4633,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4655,
+    "w": 237,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4677,
+    "w": 18,
+    "h": 18
+   },
+   {
+    "x": 72,
+    "y": 4677,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 147,
+    "y": 4677,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4677,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 289,
+    "y": 4677,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4699,
+    "w": 209,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4721,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4743,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4765,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4787,
+    "w": 231,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4809,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4831,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4853,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 104,
+    "y": 4853,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 266,
+    "y": 4853,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4875,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 110,
+    "y": 4875,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 252,
+    "y": 4875,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4897,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4919,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 114,
+    "y": 5184,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 5206,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 122,
+    "y": 5228,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 121,
+    "y": 5268,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5355,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5420,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5485,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5550,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5615,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 5722,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 104,
+    "y": 5873,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 5909,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 55,
+    "y": 6021,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 6021,
+    "w": 40,
+    "h": 15
+   },
+   {
+    "x": 210,
+    "y": 6021,
+    "w": 101,
+    "h": 15
+   },
+   {
+    "x": 43,
+    "y": 6067,
+    "w": 128,
+    "h": 15
+   },
+   {
+    "x": 211,
+    "y": 6067,
+    "w": 106,
+    "h": 15
+   },
+   {
+    "x": 81,
+    "y": 6113,
+    "w": 199,
+    "h": 15
+   },
+   {
+    "x": 26,
+    "y": 6159,
+    "w": 153,
+    "h": 15
+   },
+   {
+    "x": 219,
+    "y": 6159,
+    "w": 115,
+    "h": 15
+   },
+   {
+    "x": 70,
+    "y": 6231,
+    "w": 219,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 74,
+    "y": 176,
+    "w": 212,
+    "h": 24
+   },
+   {
+    "x": 130,
+    "y": 220,
+    "w": 101,
+    "h": 16
+   },
+   {
+    "x": 128,
+    "y": 241,
+    "w": 103,
+    "h": 14
+   },
+   {
+    "x": 73,
+    "y": 304,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 178,
+    "y": 304,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 95,
+    "y": 453,
+    "w": 59,
+    "h": 37
+   },
+   {
+    "x": 32,
+    "y": 493,
+    "w": 184,
+    "h": 37
+   },
+   {
+    "x": 50,
+    "y": 966,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 341,
+    "y": 966,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 83,
+    "y": 1327,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 155,
+    "y": 1399,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 157,
+    "y": 1463,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 1527,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 1766,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1812,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1836,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 1910,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 106,
+    "y": 1910,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 227,
+    "y": 2156,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 86,
+    "y": 2202,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 161,
+    "y": 2276,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 249,
+    "y": 2276,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 2576,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2656,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 91,
+    "y": 2656,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 2942,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3022,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 91,
+    "y": 3022,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 3308,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3388,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 91,
+    "y": 3388,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 3674,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 3754,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 3862,
+    "w": 166,
+    "h": 34
+   },
+   {
+    "x": 50,
+    "y": 4333,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 341,
+    "y": 4333,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 4473,
+    "w": 190,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 4503,
+    "w": 96,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 4545,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4567,
+    "w": 237,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4589,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4611,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 170,
+    "y": 4611,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 281,
+    "y": 4611,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4633,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4655,
+    "w": 237,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4677,
+    "w": 18,
+    "h": 18
+   },
+   {
+    "x": 72,
+    "y": 4677,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 147,
+    "y": 4677,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4677,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 289,
+    "y": 4677,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4699,
+    "w": 209,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4721,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4743,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4765,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4787,
+    "w": 231,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4809,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4831,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4853,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 108,
+    "y": 4853,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 266,
+    "y": 4853,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4875,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 110,
+    "y": 4875,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 252,
+    "y": 4875,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4897,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 53,
+    "y": 4919,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 114,
+    "y": 5184,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 5206,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 124,
+    "y": 5228,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 121,
+    "y": 5271,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5355,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5420,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5485,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5550,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5615,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 5722,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 104,
+    "y": 5873,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 5911,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 55,
+    "y": 6021,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 6021,
+    "w": 40,
+    "h": 15
+   },
+   {
+    "x": 210,
+    "y": 6021,
+    "w": 101,
+    "h": 15
+   },
+   {
+    "x": 43,
+    "y": 6067,
+    "w": 128,
+    "h": 15
+   },
+   {
+    "x": 211,
+    "y": 6067,
+    "w": 106,
+    "h": 15
+   },
+   {
+    "x": 81,
+    "y": 6113,
+    "w": 199,
+    "h": 15
+   },
+   {
+    "x": 26,
+    "y": 6159,
+    "w": 153,
+    "h": 15
+   },
+   {
+    "x": 219,
+    "y": 6159,
+    "w": 115,
+    "h": 15
+   },
+   {
+    "x": 70,
+    "y": 6231,
+    "w": 219,
+    "h": 15
+   }
+  ]
+ }
+}

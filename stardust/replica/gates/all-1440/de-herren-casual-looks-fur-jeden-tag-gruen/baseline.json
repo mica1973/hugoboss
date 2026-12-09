@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T12:40:02.862Z",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gruen/",
+  "width": 1440,
+  "vh": 900,
+  "height": 10395,
+  "settle": true,
+  "chunks": 12,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 91,
+    "intervals": 17,
+    "chains": 74,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 10395,
+    "pct": 3.05,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    10395,
+    10395
+  ],
+  "noiseFloor": 0.04,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 96,
+      "pct": 13.2
+    }
+  ],
+  "variableShare": 0.92,
+  "maskArg": "132:96",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T12:40:49.820Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-alle-kategorien_weiss/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-alle-kategorien-weiss",
+    "capturedAt": "2026-12-09T14:04:46.353Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.02,
+    "variableRows": 96,
+    "maskArg": "13292:96"
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-alle-kategorien-weiss/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:05:35.773Z"
+}

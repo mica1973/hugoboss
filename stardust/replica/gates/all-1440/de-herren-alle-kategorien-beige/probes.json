@@ -1,0 +1,123 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T11:20:21.649Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 1,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 5,
+   "structural": 1,
+   "missing": 1,
+   "hidden": 0
+  },
+  "variable": [
+   "#verbolia-linking=.discover-more-container",
+   ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+   ".simplepagination=.hb-pagination"
+  ],
+  "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 22,
+   "offPage": 11,
+   "textNodes": 262,
+   "controls": 398,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 17,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "lange wasserabweisende steppjacke mit verdecktem verschluss",
+    "cutMin": 31,
+    "cutMax": 300
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.plp-tabs-track",
+    "path": "div.plp-tabs-list > ul > li > a",
+    "text": "sweats & hoodies",
+    "cutMin": 27,
+    "cutMax": 27
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.plp-tabs-track",
+    "path": "div.plp-tabs-list > ul > li > a",
+    "text": "sweats & hoodies",
+    "cutMin": 27,
+    "cutMax": 27
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "text": "",
+    "cutMin": 220,
+    "cutMax": 220
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail-viewport",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+    "cutMin": 220,
+    "cutMax": 220
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "p",
+    "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+    "text": "| online special",
+    "cutMin": 61,
+    "cutMax": 61
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 105,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 24,
+   "offPage": 17,
+   "textNodes": 393,
+   "controls": 394,
+   "total": 105
+  },
+  "source": "content-presence"
+ }
+}

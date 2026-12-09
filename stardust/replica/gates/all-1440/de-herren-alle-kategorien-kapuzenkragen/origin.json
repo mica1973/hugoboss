@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-alle-kategorien_kapuzenkragen/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-alle-kategorien-kapuzenkragen",
+    "capturedAt": "2026-12-09T11:41:46.713Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-alle-kategorien-kapuzenkragen/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T11:42:34.844Z"
+}

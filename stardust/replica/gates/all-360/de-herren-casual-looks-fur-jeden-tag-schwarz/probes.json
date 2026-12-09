@@ -1,0 +1,74 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T15:24:27.990Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 6,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 10,
+   "structural": 1,
+   "missing": 1,
+   "hidden": 0
+  },
+  "variable": [
+   "#verbolia-linking=.discover-more-container",
+   ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+   ".simplepagination=.hb-pagination",
+   ".search-result-items=.product-grid"
+  ],
+  "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts. · product grid: live catalogue drift at 360 — hot bands 3000-9000 at 360, Δh 1: catalogue reorder; tile hbeu50574206_001 (Jacke aus Baumwoll-Mix) is new on the source, not in the capture",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 41,
+   "offPage": 49,
+   "textNodes": 210,
+   "controls": 392,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 41,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "wasserabweisende steppjacke mit abnehmbarer kapuze",
+    "cutMin": 16,
+    "cutMax": 276
+   }
+  ],
+  "origin": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 40,
+   "offPage": 42,
+   "textNodes": 257,
+   "controls": 377,
+   "total": 3
+  },
+  "source": "content-presence"
+ }
+}

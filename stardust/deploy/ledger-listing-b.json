@@ -1,0 +1,290 @@
+{
+  "/de/herren-alle-kategorien-button-down-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:29:34.409Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-cutaway-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:29:41.188Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gelb": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:29:49.020Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gemustert": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:29:55.166Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gold": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:02.328Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:10.610Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-hemdkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:20.084Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-kapuzenkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:26.147Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:33.153Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-klappenkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:41.252Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-kragenlos": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:47.779Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-lila": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:30:56.631Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:04.136Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-orange": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:10.860Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:17.407Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:24.833Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:31.619Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-spitzkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:38.084Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-stehkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:46.762Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:53.204Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:31:58.980Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:08.404Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-cutaway-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:14.091Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:19.878Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:26.997Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:32.670Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:40.364Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:45.317Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:50.117Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:32:58.865Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-stehkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:33:03.536Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:33:09.155Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

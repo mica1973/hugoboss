@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "seo-text",
+  "title": "Seo text",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    }
+  ]
+}

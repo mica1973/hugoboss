@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T12:49:11.268Z",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_weiss/",
+  "width": 1440,
+  "vh": 900,
+  "height": 9099,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 70,
+    "intervals": 16,
+    "chains": 54,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9099,
+    "pct": 0.37,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9099,
+    9099
+  ],
+  "noiseFloor": 0.42,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 132,
+      "h": 96,
+      "pct": 13
+    },
+    {
+      "y": 4852,
+      "h": 576,
+      "pct": 23.4
+    }
+  ],
+  "variableShare": 7.39,
+  "maskArg": "132:96,4852:576",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T12:49:56.589Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

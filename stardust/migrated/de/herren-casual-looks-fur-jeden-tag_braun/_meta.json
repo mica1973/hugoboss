@@ -1,0 +1,3753 @@
+{
+  "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "de-herren-anzuege-grau",
+  "modules": [
+    "plp-header",
+    "category-teaser-slider",
+    "product-grid",
+    "popular-styles",
+    "discover-more",
+    "seo-text"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hb-plp__results",
+    "hb-reco",
+    "hb-reco"
+  ],
+  "canonShas": {
+    "header": "870d4d932907",
+    "footer": "538290d552cc",
+    "css": "101f458627c9"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Online Specials | Braun | HUGO BOSS",
+    "description": "",
+    "canonical": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/",
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Online Specials | Braun | HUGO BOSS",
+    "description": "",
+    "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/"
+  },
+  "migratedAt": "2026-12-09T05:42:28Z",
+  "designSha": "63258deb72ad",
+  "migrationJsonSha": "7e5ab9452201",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "a606c65cef60",
+  "sourceProposedSha": "0ac6e9e9e73b",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-herren-anzuege-grau",
+  "archetypeSha": "61104dc7c84c",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "listing-c content-check: capture h1/h2/h3 all present in content file except an empty unhydrated BELIEBTESTE STYLES rail head (encoder drops empty rail, deviation logged); product tiles+rail rows = migrated input count; .work/rollout/listing-c/content-check.mjs"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.hugoboss.com/de/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/#extendedreturnpolicy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugo-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/beckham-x-boss-campaign/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-by-beckham/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-boss-x-steiff/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-abendgarderobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-winter-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-alle-kategorien/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-jacken-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-strickwaren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sakkos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-hemden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-hosen-shorts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-poloshirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/men-sweats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-jogginganzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-unterwaesche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/kleidung/nachtwaesche-loungewear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-bademode/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-big-tall/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-capsule-wardrobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-business-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-loafers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-stiefel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-slides/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-taschen-reisegepaeck/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-uhren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-guertel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-muetzen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/duefte-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-manschettenknoepfe-krawattennadeln/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-socken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-manschettenknoepfe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-brillen-sonnenbrillen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-krawatten-fliegen-einstecktuecher/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-geldboersen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-schals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-handschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-schreibinstrumente/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-home-lifestyle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-hunde-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-boss-australian-open/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-tennis-und-padel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sportkleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-golfkleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/sport/outdoor-bekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/sport/reitbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/schwimmen-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-zone/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugo-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/neuheiten-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-alle-neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-boss-x-steiff/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/highlights/outfit-inspiration/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-damen-abendgarderobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-winter-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-pullover-strickjacken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-kleider/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-jacken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-hosenanzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-blazer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-blusen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-hosen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-rocke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hb-damen-t-shirts-tops/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sweats-hoodies/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-jogginganzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-loungewear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-unterwaesche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-bademode/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-zweiteiler/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-capsule-wardrobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damenschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-boots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-pumps/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-flache-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-taschen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-uhren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schmuck/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/duefte-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-guertel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-huete-muetzen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-socken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-brillen-sonnenbrillen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/caps/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-geldboersen-schluesselanhaenger/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schreibinstrumente/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-home-lifestyle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-hunde-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-boss-australian-open/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sportkleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/sport/reitbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schwimmen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-baby/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-kleinkinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungen-oberteile/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hosen-fur-jungen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/babymode-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kleinkindermode-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/oberteile-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchen-hosen-roecke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchen-shuche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kinder-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/accessoires-fuer-kinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/baby-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermuetzen-schals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-strickwaren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-uhren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-accessoires/?prefn1=hbRpg&prefv1=M%C3%BCtzen%7CCaps%7CHandschuhe%7CSchals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-unter-150/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-damen-unter-150/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/accessoires-fuer-kinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/?prefn1=hbRpg&prefv1=Handt%C3%BCcher%20und%20Badematten&prefn2=hbRpg&prefv2=Badem%C3%A4ntel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/?prefn1=hbRpg&prefv1=Lifestyle&prefn2=hbRpg&prefv2=Schreibinstrumente",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/geschenke-fuer-hunde/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/entdecken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/entdecken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-mix-match/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#occasion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/#performance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-guides/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-mix-match/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-specials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-porsche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-kampagne/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-zone/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-duefte-inspirationen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-pflegeleitfaden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/inspirationen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/styleinspotlight/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/member-only-styles/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hb-porsche-x-boss-signature-edition/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-brandlines-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-brandlines-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Login-Logout",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/stores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/selectcountry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/cart",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/cart",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/search",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-alle-kategorien/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-capsule-wardrobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-sakkos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-hemden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-poloshirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-strickwaren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-hosen-shorts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-jacken-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/men-sweats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-jogginganzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-unterwaesche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/alle-marken/herren/kleidung/nachtwaesche-loungewear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-bademode/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boss-herren-big-tall/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-pullover/hbeu50576546_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-pullover/hbeu50576546_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-pullover/hbeu50576546_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-pullover/hbeu50576546_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-pullover/hbeu50576546_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rollkragen-sweatshirt/hbeu50576659_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_204.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_204.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_204.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_204.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_204.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tapered-fit-chino-aus-stretch-baumwoll-cord/hbeu50569442_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pilotenjacke-aus-leder/hbeu50572267_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pilotenjacke-aus-leder/hbeu50572267_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pilotenjacke-aus-leder/hbeu50572267_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pilotenjacke-aus-leder/hbeu50572267_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pilotenjacke-aus-leder/hbeu50572267_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-baumwoll-mix/hbeu50576555_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/jacquard-pullover-mit-quadratischem-logo-badge/hbeu50576547_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/jacquard-pullover-mit-quadratischem-logo-badge/hbeu50576547_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/jacquard-pullover-mit-quadratischem-logo-badge/hbeu50576547_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/jacquard-pullover-mit-quadratischem-logo-badge/hbeu50576547_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/jacquard-pullover-mit-quadratischem-logo-badge/hbeu50576547_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_447.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_721.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_447.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_721.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-interlock-baumwolle/hbeu50576575_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-t-shirt/hbeu50574254_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwolle/hbeu50583113_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geflochtenes-braunes-lederarmband-mit-logo-auf-dem-magnetverschluss/hbeuHB1580623_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geflochtenes-braunes-lederarmband-mit-logo-auf-dem-magnetverschluss/hbeuHB1580623_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geflochtenes-braunes-lederarmband-mit-logo-auf-dem-magnetverschluss/hbeuHB1580623_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geflochtenes-braunes-lederarmband-mit-logo-auf-dem-magnetverschluss/hbeuHB1580623_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geflochtenes-braunes-lederarmband-mit-logo-auf-dem-magnetverschluss/hbeuHB1580623_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/poloshirt-aus-stretch-baumwolle/hbeu50575789_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/armband-mit-tigerperlen-und-geflochtenem-leder-in-braun/hbeuHB1580787_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/armband-mit-tigerperlen-und-geflochtenem-leder-in-braun/hbeuHB1580787_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/armband-mit-tigerperlen-und-geflochtenem-leder-in-braun/hbeuHB1580787_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/armband-mit-tigerperlen-und-geflochtenem-leder-in-braun/hbeuHB1580787_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/armband-mit-tigerperlen-und-geflochtenem-leder-in-braun/hbeuHB1580787_999.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hemd-aus-baumwolle/hbeu50575390_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_086.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_086.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/sweatshirt-aus-baumwoll-terry-mit-logo-patch/hbeu50509323_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_020.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_032.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_043.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_076.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_106.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_297.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_368.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_466.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_472.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_495.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_927.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_020.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_032.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_043.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_076.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_106.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_297.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_368.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_466.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_472.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_495.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_927.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_927.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_051.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_489.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_051.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_489.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_246.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/straight-fit-hose/hbeu50574273_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/bomberjacke-mit-logo/hbeu50572132_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-steppjacke-mit-abnehmbarer-kapuze/hbeu50565757_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-steppjacke-mit-abnehmbarer-kapuze/hbeu50565757_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-steppjacke-mit-abnehmbarer-kapuze/hbeu50565757_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-steppjacke-mit-abnehmbarer-kapuze/hbeu50565757_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/relaxed-fit-steppjacke-mit-abnehmbarer-kapuze/hbeu50565757_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-poloshirt-aus-elastischem-baumwoll-pique/hbeu50507704_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_047.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_053.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_086.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_489.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_632.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_047.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_053.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_086.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_489.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_632.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-polohemd-aus-stretch-baumwolle-mit-logo-aufnaeher/hbeu50507803_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino-aus-mouline-baumwoll-mix-mit-twill-struktur/hbeu50569308_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_029.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_029.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chino-aus-strukturierter-stretch-baumwolle/hbeu50578005_029.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/hoodie-aus-baumwoll-terry-mit-logo-print/hbeu50514530_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_639.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_417.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_639.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey/hbeu50508243_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-mit-stehkragen/hbeu50578016_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_020.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_032.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_043.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_076.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_106.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_297.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_368.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_466.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_472.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_495.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_927.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_020.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_032.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_043.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_076.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_106.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_297.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_368.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_466.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_472.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_495.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_910.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_927.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-chino/hbeu50510933_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_447.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_721.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_325.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_349.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_384.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_424.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_447.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_618.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_690.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_721.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_210.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-stretch-baumwolle/hbeu50473278_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_020.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_076.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_464.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_020.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_070.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_076.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_464.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_239.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_271.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-chino-aus-elastischem-baumwoll-satin/hbeu50534378_330.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_051.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_489.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_051.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_084.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_100.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_207.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_406.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_458.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_489.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_308.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_370.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/t-shirt-aus-baumwoll-jersey-mit-logo-patch/hbeu50508584_377.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_030.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_240.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_030.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_240.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_001.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/pullover-aus-extrafeiner-merinowolle-mit-v-ausschnitt/hbeu50570616_030.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/delaware-slim-fit-jeans-aus-komfortablem-stretch-denim/hbeu50564546_412.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/delaware-slim-fit-jeans-aus-komfortablem-stretch-denim/hbeu50564546_412.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/delaware-slim-fit-jeans-aus-komfortablem-stretch-denim/hbeu50564546_412.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/delaware-slim-fit-jeans-aus-komfortablem-stretch-denim/hbeu50564546_412.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/delaware-slim-fit-jeans-aus-komfortablem-stretch-denim/hbeu50564546_412.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-dunkelblauem-stretch-denim/hbeu50509918_403.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-dunkelblauem-stretch-denim/hbeu50509918_403.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-dunkelblauem-stretch-denim/hbeu50509918_403.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-dunkelblauem-stretch-denim/hbeu50509918_403.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/maine-regular-fit-jeans-aus-dunkelblauem-stretch-denim/hbeu50509918_403.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-mantel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-tasche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-lederjacken",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-schuhe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-strickjacken",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-boots",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braune-pullover",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/hosen-von-boss-fur-herren",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/boss-orange-steppjacken",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/braunes-lederarmband-fur-herren",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/app/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/app/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/stores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/bestellstatus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/#Returnpolicy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/#Shipping",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/omnichannel-service/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/black-friday-event/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/omnichannel-service/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/consumer-rights/consumer-rights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/imprint/about-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/privacy-statement/privacy-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/accessibility-statement/accessibility-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/privacy-statement-newsletter/privacy-statement-newsletter.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/terms-and-conditions/terms-conditions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/header-and-footer/terms-of-use/terms-of-use.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/app/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/herren-casual-looks-fur-jeden-tag_braun/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/herren-casual-looks-fur-jeden-tag_braun/_meta.json",
+  "driverVersion": "1"
+}

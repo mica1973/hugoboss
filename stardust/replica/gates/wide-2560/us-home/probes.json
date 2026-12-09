@@ -1,0 +1,107 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T15:49:45.896Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 12,
+   "textNodes": 117,
+   "controls": 99,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.top-categories.block",
+    "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+    "text": "women's knitwear",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.top-categories.block",
+    "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+    "text": "women's knitwear",
+    "cutMin": 0,
+    "cutMax": 99
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.highlights.block",
+    "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_before-animated > a.rail-story",
+    "text": "winter essentials for little bosses",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.highlights.block",
+    "path": "a.rail-story > div.rail-content > div.rail-copy > p",
+    "text": "winter essentials for little bosses",
+    "cutMin": 0,
+    "cutMax": 98
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.top-categories.block",
+    "path": "div.rail-wrapper > ul.rail-track > li.rail-item > a.rail-story",
+    "text": "men's jackets & coats",
+    "cutMin": 96,
+    "cutMax": 96
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.highlights.block",
+    "path": "ul.rail-track > li.rail-item.l_fadeInUpHint > div.rail-story.is-video > a.rail-content.rail-hit",
+    "text": "seasonal wardrobe essentials",
+    "cutMin": 96,
+    "cutMax": 96
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.highlights.block",
+    "path": "div.rail-story.is-video > a.rail-content.rail-hit > div.rail-copy > p",
+    "text": "seasonal wardrobe essentials",
+    "cutMin": 57,
+    "cutMax": 57
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 8,
+   "within": 22,
+   "off": 12,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 12
+  },
+  "required": true,
+  "errors": []
+ }
+}

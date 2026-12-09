@@ -1,0 +1,42 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "anatomy": [
+    { "part": "teaser", "selector": ".hb-footer-teaser", "description": "HUGO BOSS XP band: art-directed image, copy, CTA" },
+    { "part": "info", "selector": ".hb-footer-info", "description": "Teaser columns (40%) and list columns (60%) at 1280px+, accordions below" },
+    { "part": "column", "selector": ".hb-footer-col", "repeats": true },
+    { "part": "column-head", "selector": ".hb-footer-col-head" },
+    { "part": "payments", "selector": ".hb-footer-payments" },
+    { "part": "social", "selector": ".hb-social" },
+    { "part": "country", "selector": ".hb-country" },
+    { "part": "legal", "selector": ".hb-legal" },
+    { "part": "copyright", "selector": ".hb-copyright" }
+  ],
+  "properties": [
+    { "name": "teaser", "type": "list", "part": "teaser", "description": "Section style teaser", "of": [
+      { "name": "image-large", "type": "image" },
+      { "name": "image-small", "type": "image" },
+      { "name": "copy", "type": "richtext" },
+      { "name": "cta", "type": "link" }
+    ] },
+    { "name": "columns", "type": "list", "part": "column", "description": "Section style column, repeatable", "of": [
+      { "name": "head", "type": "text" },
+      { "name": "image", "type": "image", "description": "Teaser column only" },
+      { "name": "copy", "type": "text", "description": "Teaser column only" },
+      { "name": "items", "type": "list", "description": "List column: links, text items, a payment item", "of": [{ "name": "item", "type": "link" }] },
+      { "name": "more", "type": "link" }
+    ] },
+    { "name": "social", "type": "list", "part": "social", "description": "Section style social: head, social links, app-store links", "of": [
+      { "name": "head", "type": "text" },
+      { "name": "links", "type": "list", "of": [{ "name": "link", "type": "link" }] },
+      { "name": "apps", "type": "list", "of": [{ "name": "link", "type": "link" }] }
+    ] },
+    { "name": "country", "type": "list", "part": "country", "description": "Section style country", "of": [
+      { "name": "label", "type": "text" },
+      { "name": "link", "type": "link" }
+    ] },
+    { "name": "legal", "type": "list", "part": "legal", "description": "Section style legal", "of": [{ "name": "link", "type": "link" }] },
+    { "name": "copyright", "type": "text", "part": "copyright", "description": "Section style copyright" }
+  ]
+}

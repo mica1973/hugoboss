@@ -1,0 +1,302 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-blau/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-blau/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 10187,
+    "mode": "overlap"
+  },
+  "heightDelta": 77,
+  "differingPixels": 2994779,
+  "pct": 20.61,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-blau/diff.png",
+  "masks": [
+    {
+      "yA": 132,
+      "h": 96,
+      "yB": 132
+    }
+  ],
+  "maskedRows": 96,
+  "textPct": 21.29,
+  "textBoxes": 252,
+  "textPixels": 655238,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 22
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 32.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 23.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 29.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 24.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 23.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 30.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 27.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 19.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 28.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 24.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 21.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 17.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 10.7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 25.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 13.8
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 26.1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 7
+    },
+    {
+      "y0": 10000,
+      "y1": 10187,
+      "pct": 1.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.36,
+    "differingPixels": 491417,
+    "compared": {
+      "width": 1440,
+      "height": 10171,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 650,
+        "shift": -47,
+        "cumulative": -47
+      },
+      {
+        "y": 883,
+        "shift": -33,
+        "cumulative": -80
+      },
+      {
+        "y": 8764,
+        "shift": 3,
+        "cumulative": -77
+      }
+    ],
+    "maxOffset": 80,
+    "totalShift": 83,
+    "insertedRows": 3,
+    "deletedRows": 80,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.7,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 17.1,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 22
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 32.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.5,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.7,
+        "unaligned": 29.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.9,
+        "unaligned": 24.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 23.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.3,
+        "unaligned": 30.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.7,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.3,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.6,
+        "unaligned": 28.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.3,
+        "unaligned": 24.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.7,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.6,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.2,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 19.5,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 8.5,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.9,
+        "unaligned": 26.1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.6,
+        "unaligned": 7
+      },
+      {
+        "y0": 10000,
+        "y1": 10264,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-blau/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 103,
+    "totalShift": 83,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.14%)"
+}

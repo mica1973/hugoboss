@@ -1,0 +1,193 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-09T04:20:13.695Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-09T05:35:24.250Z",
+  "blocks": [
+    {
+      "id": "category-teaser-slider",
+      "label": "category-teaser-slider",
+      "kind": "module",
+      "signature": "module:category-teaser-slider",
+      "source": null,
+      "usedByTemplates": [
+        "de-herren-anzuege-grau"
+      ],
+      "usedByPages": [
+        "de-herren-anzuege-grau"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "category-teaser-slider",
+        "blockPath": null,
+        "convertedAt": "2026-12-09T05:35:24.208Z"
+      }
+    },
+    {
+      "id": "discover-more",
+      "label": "discover-more",
+      "kind": "module",
+      "signature": "module:discover-more",
+      "source": null,
+      "usedByTemplates": [
+        "de-herren-anzuege-grau"
+      ],
+      "usedByPages": [
+        "de-herren-anzuege-grau"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "discover-more",
+        "blockPath": null,
+        "convertedAt": "2026-12-09T05:35:24.157Z"
+      }
+    },
+    {
+      "id": "highlights",
+      "label": "highlights",
+      "kind": "module",
+      "signature": "module:highlights",
+      "source": null,
+      "usedByTemplates": [
+        "us-home"
+      ],
+      "usedByPages": [
+        "us-home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "highlights",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "home-hero",
+      "label": "home-hero",
+      "kind": "module",
+      "signature": "module:home-hero",
+      "source": null,
+      "usedByTemplates": [
+        "us-home"
+      ],
+      "usedByPages": [
+        "us-home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "home-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "plp-header",
+      "label": "plp-header",
+      "kind": "module",
+      "signature": "module:plp-header",
+      "source": null,
+      "usedByTemplates": [
+        "de-herren-anzuege-grau"
+      ],
+      "usedByPages": [
+        "de-herren-anzuege-grau"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "plp-header",
+        "blockPath": null,
+        "convertedAt": "2026-12-09T05:35:24.024Z"
+      }
+    },
+    {
+      "id": "popular-styles",
+      "label": "popular-styles",
+      "kind": "module",
+      "signature": "module:popular-styles",
+      "source": null,
+      "usedByTemplates": [
+        "de-herren-anzuege-grau"
+      ],
+      "usedByPages": [
+        "de-herren-anzuege-grau"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "popular-styles",
+        "blockPath": null,
+        "convertedAt": "2026-12-09T05:35:24.116Z"
+      }
+    },
+    {
+      "id": "product-grid",
+      "label": "product-grid",
+      "kind": "module",
+      "signature": "module:product-grid",
+      "source": null,
+      "usedByTemplates": [
+        "de-herren-anzuege-grau"
+      ],
+      "usedByPages": [
+        "de-herren-anzuege-grau"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "product-grid",
+        "blockPath": null,
+        "convertedAt": "2026-12-09T05:35:24.071Z"
+      }
+    },
+    {
+      "id": "seo-text",
+      "label": "seo-text",
+      "kind": "module",
+      "signature": "module:seo-text",
+      "source": null,
+      "usedByTemplates": [
+        "de-herren-anzuege-grau"
+      ],
+      "usedByPages": [
+        "de-herren-anzuege-grau"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "default-content",
+        "blockPath": null,
+        "convertedAt": "2026-12-09T05:35:24.250Z"
+      }
+    },
+    {
+      "id": "top-categories",
+      "label": "top-categories",
+      "kind": "module",
+      "signature": "module:top-categories",
+      "source": null,
+      "usedByTemplates": [
+        "us-home"
+      ],
+      "usedByPages": [
+        "us-home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "top-categories",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

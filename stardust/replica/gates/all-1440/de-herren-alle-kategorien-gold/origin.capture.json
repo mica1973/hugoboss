@@ -1,0 +1,27 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-1440/de-herren-alle-kategorien-gold/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 94,
+    "intervals": 17,
+    "chains": 77,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      3500,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

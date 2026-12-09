@@ -1,0 +1,313 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-herren-alle-neuheiten-schwarz/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-herren-alle-neuheiten-schwarz/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 11390,
+    "mode": "overlap"
+  },
+  "heightDelta": 5697,
+  "differingPixels": 10922761,
+  "pct": 37.71,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-herren-alle-neuheiten-schwarz/diff.png",
+  "masks": [
+    {
+      "yA": 812,
+      "h": 76,
+      "yB": 812
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 16.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 42.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 47
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 42.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 45.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 38.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 45.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 48.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 59.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 26.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 46.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 38
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 58.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 28.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 50
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 20.7
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 37.8
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 13.8
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 44.4
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 30.6
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 46.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11390,
+      "pct": 24
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 37.71,
+    "differingPixels": 10922761,
+    "compared": {
+      "width": 2560,
+      "height": 11390,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 16.9,
+        "unaligned": 16.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 42.2,
+        "unaligned": 42.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 47,
+        "unaligned": 47
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 42.6,
+        "unaligned": 42.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 45.2,
+        "unaligned": 45.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 38.8,
+        "unaligned": 38.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 45.3,
+        "unaligned": 45.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 48.4,
+        "unaligned": 48.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 59.3,
+        "unaligned": 59.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 26.9,
+        "unaligned": 26.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 46.6,
+        "unaligned": 46.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 38,
+        "unaligned": 38
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 58.9,
+        "unaligned": 58.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 28.4,
+        "unaligned": 28.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 50,
+        "unaligned": 50
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 20.7,
+        "unaligned": 20.7
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 37.8,
+        "unaligned": 37.8
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 13.8,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 44.4,
+        "unaligned": 44.4
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 30.6,
+        "unaligned": 30.6
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 46.6,
+        "unaligned": 46.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11390,
+        "pct": 24,
+        "unaligned": 24
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 58.57,
+      "steps": 1,
+      "totalShift": 5697
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 37.71% > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0%)"
+}

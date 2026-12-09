@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_braun/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-braun",
+    "capturedAt": "2026-12-09T14:26:50.552Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-capsule-wardrobe-braun/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:27:19.964Z"
+}

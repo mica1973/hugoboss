@@ -1,0 +1,142 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-gemustert/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-gemustert/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3496,
+    "mode": "overlap"
+  },
+  "heightDelta": 95,
+  "differingPixels": 278369,
+  "pct": 22.12,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-gemustert/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.65,
+  "textBoxes": 67,
+  "textPixels": 140280,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 44.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 17.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 20.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 8.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 45.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3496,
+      "pct": 3.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.45,
+    "differingPixels": 109254,
+    "compared": {
+      "width": 360,
+      "height": 3591,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 118,
+        "shift": -64,
+        "cumulative": -64
+      },
+      {
+        "y": 1607,
+        "shift": -31,
+        "cumulative": -95
+      }
+    ],
+    "maxOffset": 95,
+    "totalShift": 95,
+    "insertedRows": 0,
+    "deletedRows": 95,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17.8,
+        "unaligned": 44.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.7,
+        "unaligned": 17.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 15.6,
+        "unaligned": 20.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 12.1,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.1,
+        "unaligned": 45.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": null
+      },
+      {
+        "y0": 3500,
+        "y1": 3591,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-gemustert/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 36,
+    "totalShift": 95,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 95px total — −64px at y=118, −31px at y=1607 (bound 36px)"
+}

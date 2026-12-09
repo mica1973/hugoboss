@@ -1,0 +1,324 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-gold/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-gold/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 11403,
+    "mode": "overlap"
+  },
+  "heightDelta": 77,
+  "differingPixels": 3392570,
+  "pct": 20.84,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-gold/diff.png",
+  "masks": [
+    {
+      "yA": 132,
+      "h": 96,
+      "yB": 132
+    }
+  ],
+  "maskedRows": 96,
+  "textPct": 20.28,
+  "textBoxes": 285,
+  "textPixels": 773577,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 22
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 38.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 27.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 24.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 19.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 28.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 24.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 22.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 23.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 20.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 22.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 22.6
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 22.4
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 12.6
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 22.9
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 18.9
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 21.3
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 14.4
+    },
+    {
+      "y0": 11000,
+      "y1": 11403,
+      "pct": 5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.75,
+    "differingPixels": 450741,
+    "compared": {
+      "width": 1440,
+      "height": 11386,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 650,
+        "shift": -47,
+        "cumulative": -47
+      },
+      {
+        "y": 841,
+        "shift": -32,
+        "cumulative": -79
+      },
+      {
+        "y": 9980,
+        "shift": 2,
+        "cumulative": -77
+      }
+    ],
+    "maxOffset": 79,
+    "totalShift": 81,
+    "insertedRows": 2,
+    "deletedRows": 79,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.7,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 16.8,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 22
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 38.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.1,
+        "unaligned": 26.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.7,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.9,
+        "unaligned": 24.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.1,
+        "unaligned": 28.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.5,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 20.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.6,
+        "unaligned": 22.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.5,
+        "unaligned": 23.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.8,
+        "unaligned": 20.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.8,
+        "unaligned": 22.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.5,
+        "unaligned": 22.6
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.9,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.5,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 8,
+        "unaligned": 22.9
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 19.3,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 1.2,
+        "unaligned": 21.3
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.4,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 11000,
+        "y1": 11480,
+        "pct": 0.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-gold/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 115,
+    "totalShift": 81,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.12%)"
+}

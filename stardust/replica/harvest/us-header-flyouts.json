@@ -1,0 +1,237 @@
+{
+ "Sale": {
+  "cards": []
+ },
+ "Men": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/us/boss-men/",
+    "title": "Shop now",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_HERO_011_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795102898555&qlt=80&wid=468&hei=782",
+    "alt": "BOSS",
+    "label": "BOSS",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     460,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/hugo-men/",
+    "title": "Shop now",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261106_HBME_120_WI26_HUGO_PM_Stories_Holiday_HERO_001_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795102898998&qlt=90&wid=468&hei=782",
+    "alt": "HUGO",
+    "label": "HUGO",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/",
+    "title": "Shop now",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795102899459&qlt=80&wid=468&hei=782",
+    "alt": "BOSS by Beckham",
+    "label": "BOSS BY BECKHAM",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     176,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Women": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/us/boss-women/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_HERO_010_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795103427904&qlt=90&wid=468&hei=782",
+    "alt": "BOSS",
+    "label": "BOSS",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/hugo-women/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261106_HBME_120_WI26_HUGO_PM_Stories_Holiday_WW_004__733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795103428394&qlt=90&wid=468&hei=782",
+    "alt": "HUGO",
+    "label": "HUGO",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     176,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Kids": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/us/all-brands/kids/boys/shop-all-for-boys/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260730_HBME_120_WI26_BOSS_Kidswear_004_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795103617379&qlt=60&wid=468&hei=782",
+    "alt": "Kids styles by Hugo Boss",
+    "label": "SHOP ALL",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     752,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/boss-kids-boys-size-102-174/",
+    "title": "Shop now",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260730_HBME_120_WI26_BOSS_Kidswear_001_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795103617793&qlt=60&wid=468&hei=782",
+    "alt": "Junior boy styles by Hugo Boss",
+    "label": "SHOP JUNIOR STYLES",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1044,
+     176,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Gifts": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/us/men-knitwear/",
+    "title": "Shop now",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795116845277&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "KNITWEAR",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     738,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/men-watches/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_Gift_Giving_PF_023_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795116845389&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "WATCHES",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     1030,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/men-accessories/?prefn1=hbRpg&prefv1=Beanies%7CCaps%7CGloves%7CScarves",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1795116845573&qlt=60&wid=468&hei=782",
+    "alt": "Gifts for Men by Hugo Boss",
+    "label": "WINTER ACCESSORIES",
+    "labelTag": "div",
+    "color": "rgb(0, 0, 0)",
+    "weight": "400",
+    "rect": [
+     1322,
+     176,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "Discover": {
+  "cards": [
+   {
+    "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_001_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796326208622&qlt=60&wid=468&hei=782",
+    "alt": "Eveningwear collection for men",
+    "label": "EVENING LOOKS",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1029,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/boss-recommends/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom_MW_07_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796326208741&qlt=60&wid=468&hei=782",
+    "alt": "Seasonal Wardrobe Essentials for Men and Women by BOSS",
+    "label": "SEASONAL WARDROBE ESSENTIALS",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1321,
+     176,
+     276,
+     461
+    ]
+   },
+   {
+    "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/",
+    "title": "Discover more",
+    "img": "https://images.hugoboss.com/is/image/hugobosscsprod/260731_HBME_120_WI26_BOSS_BY_BECKHAM_HERO_IMAGES_008_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796326208869&qlt=60&wid=468&hei=782",
+    "alt": "BOSS by BECKHAM",
+    "label": "BOSS BY BECKHAM",
+    "labelTag": "div",
+    "color": "rgb(255, 255, 255)",
+    "weight": "400",
+    "rect": [
+     1613,
+     176,
+     276,
+     461
+    ]
+   }
+  ]
+ },
+ "_provenance": {
+  "from": "live hover states harvested 2026-12-09 (stardust/.work/proto/harvest-us.mjs)",
+  "url": "https://www.hugoboss.com/us/home"
+ }
+}

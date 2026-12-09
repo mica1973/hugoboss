@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-cutaway-kragen",
+    "capturedAt": "2026-12-09T14:27:39.221Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.19,
+    "variableRows": 268,
+    "maskArg": "172:36,2952:96,3092:136"
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-capsule-wardrobe-cutaway-kragen/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:28:09.380Z"
+}

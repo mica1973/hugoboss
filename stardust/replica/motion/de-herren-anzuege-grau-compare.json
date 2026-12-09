@@ -1,0 +1,253 @@
+{
+  "live": "stardust/replica/motion/de-herren-anzuege-grau-live.json",
+  "build": "stardust/replica/motion/de-herren-anzuege-grau-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 7,
+  "counts": {
+    "behaviors": 33,
+    "parity": 14,
+    "missing": 6,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 8,
+    "advisory": 4
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 707px > 8px [restore threshold: live y≤1773, build y≤2480]"
+      ],
+      "note": "Δheight 0px, restore at y≤1773, 250ms",
+      "line": "motion header scroll-morph: magnitude delta 707px > 8px [restore threshold: live y≤1773, build y≤2480] (Δheight 0px, restore at y≤1773, 250ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".dch-topbanner__play_button → .hb-topbanner__play",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .dch-topbanner__play_button → .hb-topbanner__play: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".productrail__button--next → .hb-rail__btn--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .productrail__button--next → .hb-rail__btn--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".slides__button--next → .hb-tile__arrow--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .slides__button--next → .hb-tile__arrow--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".product-tile-plp__gallery → .hb-tile__media",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .product-tile-plp__gallery → .hb-tile__media: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".main-header__nav-link → .hb-nav__link",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .main-header__nav-link → .hb-nav__link: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".secondary-nav__item → .hb-tabs__list a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .secondary-nav__item → .hb-tabs__list a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".product-tile-plp__title-link → .hb-tile__title-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .product-tile-plp__title-link → .hb-tile__title-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".dch-footer__links .dch-links-item → .hb-legal a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .dch-footer__links .dch-links-item → .hb-legal a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".similar-products-item → .hb-similar__list a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .similar-products-item → .hb-similar__list a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".header-icon-nav__button → .hb-header__icon-btn",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .header-icon-nav__button → .hb-header__icon-btn: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "l_fadeInUp",
+      "state": "parity",
+      "note": "fired on 3 element(s)",
+      "line": "motion entrance l_fadeInUp: parity (fired on 3 element(s))"
+    },
+    {
+      "cls": "transition",
+      "name": "backdrop-filter",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition backdrop-filter: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition background-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "fill",
+      "state": "parity",
+      "note": "11 event(s) on live, 2 on build, 300ms",
+      "line": "motion transition fill: parity (11 event(s) on live, 2 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "12 event(s) on live, 12 on build, 500ms",
+      "line": "motion transition opacity: parity (12 event(s) on live, 12 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "top",
+      "state": "parity",
+      "note": "5 event(s) on live, 3 on build, 250ms",
+      "line": "motion transition top: parity (5 event(s) on live, 3 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "10 event(s) on live, 11 on build, 1000ms",
+      "line": "motion transition transform: parity (10 event(s) on live, 11 on build, 1000ms)"
+    },
+    {
+      "cls": "class",
+      "name": "dch-pointer-events",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class dch-pointer-events: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-intersecting",
+      "state": "missing",
+      "note": "trigger class added 11× on live, never on build",
+      "line": "motion class is-intersecting: MISSING on build (trigger class added 11× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "js-is-in-viewport",
+      "state": "missing",
+      "note": "trigger class added 12× on live, never on build",
+      "line": "motion class js-is-in-viewport: MISSING on build (trigger class added 12× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__wrapper--down",
+      "state": "parity",
+      "note": "added 1× on live, 3× on build",
+      "line": "motion class main-header__wrapper--down: parity (added 1× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "search-result-options__outer--scrolling-down",
+      "state": "parity",
+      "note": "added 1× on live, 6× on build",
+      "line": "motion class search-result-options__outer--scrolling-down: parity (added 1× on live, 6× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "search-result-options__outer--sticky",
+      "state": "parity",
+      "note": "added 2× on live, 3× on build",
+      "line": "motion class search-result-options__outer--sticky: parity (added 2× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slides__arrow--hide",
+      "state": "parity",
+      "note": "added 39× on live, 2× on build",
+      "line": "motion class slides__arrow--hide: parity (added 39× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slides__arrow--inactive",
+      "state": "missing",
+      "note": "trigger class added 56× on live, never on build",
+      "line": "motion class slides__arrow--inactive: MISSING on build (trigger class added 56× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slides__arrow--show",
+      "state": "parity",
+      "note": "added 11× on live, 1× on build",
+      "line": "motion class slides__arrow--show: parity (added 11× on live, 1× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "widget-initialized",
+      "state": "missing",
+      "note": "trigger class added 152× on live, never on build",
+      "line": "motion class widget-initialized: MISSING on build (trigger class added 152× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "widget-processing",
+      "state": "missing",
+      "note": "trigger class added 344× on live, never on build",
+      "line": "motion class widget-processing: MISSING on build (trigger class added 344× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 3× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 3× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "l_animated-1000",
+      "state": "advisory",
+      "note": "added 3× on build, never on live — check it drives no invented behavior",
+      "line": "motion class l_animated-1000: extra on build — advisory (added 3× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "l_fadeInUp",
+      "state": "advisory",
+      "note": "added 3× on build, never on live — check it drives no invented behavior",
+      "line": "motion class l_fadeInUp: extra on build — advisory (added 3× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

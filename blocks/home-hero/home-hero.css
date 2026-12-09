@@ -1,0 +1,453 @@
+/*
+ * home-hero — head teaser (image / looping video) and grid teaser, lifted from
+ * stardust/prototypes/us-home.css (measured on hugoboss.com/us/home). Source steps 47/64/80/90rem.
+ */
+
+/* ---------- head teaser ---------- */
+.home-hero .home-hero-tile {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+
+.home-hero .home-hero-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 360 / 576;
+  background: #000;
+}
+
+.home-hero .is-image .home-hero-media {
+  aspect-ratio: 360 / 407;
+}
+
+.home-hero .home-hero-tile .home-hero-pic,
+.home-hero .home-hero-tile .home-hero-pic picture,
+.home-hero .home-hero-tile .home-hero-pic img,
+.home-hero .home-hero-video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.home-hero .home-hero-pic.is-large {
+  display: none;
+}
+
+.home-hero .home-hero-video {
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* the viewer's toggle: transparent over the media, its glyph bottom-left */
+.home-hero .home-hero-toggle {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.home-hero .home-hero-play {
+  position: absolute;
+  left: 15px;
+  bottom: 17px;
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+}
+
+.home-hero .home-hero-play svg {
+  width: 40px;
+  height: 40px;
+}
+
+.home-hero .home-hero-toggle .is-play,
+.home-hero .home-hero-toggle.is-paused .is-pause {
+  display: none;
+}
+
+.home-hero .home-hero-toggle.is-paused .is-play {
+  display: block;
+}
+
+.home-hero .home-hero-tile .home-hero-content {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.home-hero .home-hero-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  padding: 0 18px 66px;
+  text-align: center;
+  pointer-events: auto;
+}
+
+.home-hero .home-hero-tile .home-hero-subline {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.home-hero .is-image .home-hero-subline {
+  line-height: 20px;
+}
+
+.home-hero .home-hero-subline :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+/* the source's sized steps: a larger lead, a blank line (its <br>), then the smaller lines */
+.home-hero .is-image .home-hero-lead {
+  margin-bottom: 1lh;
+  font-size: 1.2em;
+}
+
+.home-hero .is-image .home-hero-line {
+  font-size: 0.8333em;
+}
+
+.home-hero .home-hero-tile .home-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 35px;
+  font-size: 16px;
+}
+
+.home-hero .is-image .home-hero-links {
+  font-size: 1rem;
+}
+
+.home-hero .is-video .home-hero-links {
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-hero .home-hero-tile .home-hero-links-item a:any-link {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: auto;
+}
+
+.home-hero .is-image .home-hero-links-item a:any-link {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ---------- grid teaser ---------- */
+.home-hero.grid {
+  position: relative;
+  display: flow-root;
+  overflow: hidden;
+  margin: 0 0 32px;
+  background: #000;
+}
+
+.home-hero.grid.shrink {
+  margin-bottom: 0;
+  background: transparent;
+}
+
+.home-hero .home-hero-items {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 18px;
+}
+
+.home-hero .home-hero-cell {
+  position: relative;
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.home-hero .home-hero-item {
+  position: relative;
+  display: block;
+  color: #fff;
+}
+
+.home-hero .home-hero-item .home-hero-media {
+  aspect-ratio: 360 / 348;
+  background: none;
+}
+
+.home-hero .home-hero-item .home-hero-pic,
+.home-hero .home-hero-item .home-hero-pic picture,
+.home-hero .home-hero-item .home-hero-pic img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.home-hero .home-hero-item .home-hero-content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 18px;
+  color: #fff;
+  text-align: left;
+}
+
+.home-hero .home-hero-item .is-flush-right {
+  text-align: right;
+}
+
+.home-hero .home-hero-item .home-hero-subline {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.home-hero .home-hero-item .home-hero-subline :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.home-hero .home-hero-copy p {
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: 100;
+  line-height: 24px;
+}
+
+.home-hero .home-hero-copy strong {
+  font-weight: 700;
+}
+
+.home-hero .home-hero-item .home-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.home-hero .home-hero-item .is-flush-right .home-hero-links {
+  justify-content: flex-end;
+}
+
+.home-hero .home-hero-item .home-hero-links-item p {
+  display: flex;
+  align-items: flex-start;
+  height: 40px;
+  margin: 0;
+  padding-top: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.home-hero .home-hero-item .home-hero-links-item p:has(a) {
+  padding-top: 0;
+}
+
+/* live: the link is the 40px box, its 28px text box bottom-aligned (text top at 12px) */
+.home-hero .home-hero-item .home-hero-links-item a:any-link {
+  display: flex;
+  align-items: flex-start;
+  height: 40px;
+  padding-top: 12px;
+  color: #fff;
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: auto;
+}
+
+@media (width >= 47rem) {
+  .home-hero .home-hero-media {
+    aspect-ratio: 1440 / 660;
+  }
+
+  .home-hero .is-image .home-hero-media {
+    aspect-ratio: 1440 / 487;
+  }
+
+  .home-hero .home-hero-pic.is-large {
+    display: block;
+  }
+
+  .home-hero .home-hero-pic.is-small {
+    display: none;
+  }
+
+  .home-hero .home-hero-tile .is-left {
+    justify-content: flex-start;
+    padding-left: 14.27%;
+  }
+
+  .home-hero .home-hero-tile :is(.is-right, .is-flush-right) {
+    justify-content: flex-end;
+    padding-right: 14.27%;
+  }
+
+  .home-hero .home-hero-tile .is-center {
+    justify-content: center;
+    padding-bottom: 5.37%;
+  }
+
+  .home-hero .home-hero-tile .home-hero-area {
+    width: 60%;
+    padding: 0;
+  }
+
+  .home-hero .home-hero-tile .is-left .home-hero-area {
+    text-align: left;
+  }
+
+  .home-hero .home-hero-tile :is(.is-right, .is-flush-right) .home-hero-area {
+    justify-content: center;
+    text-align: right;
+  }
+
+  .home-hero .is-video .home-hero-links {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .home-hero .home-hero-tile .is-left .home-hero-links {
+    justify-content: flex-start;
+  }
+
+  .home-hero .home-hero-tile :is(.is-right, .is-flush-right) .home-hero-links {
+    justify-content: flex-end;
+  }
+
+  .home-hero .home-hero-items {
+    row-gap: 0;
+    margin: -9px;
+  }
+
+  .home-hero .home-hero-cell {
+    flex-basis: 50%;
+    max-width: 50%;
+    padding: 9px;
+  }
+
+  .home-hero .home-hero-item .home-hero-media {
+    aspect-ratio: 720 / 696;
+  }
+
+  .home-hero .home-hero-item .home-hero-content {
+    padding: 53px;
+  }
+
+  .home-hero .home-hero-item .is-flush-right {
+    text-align: left;
+  }
+
+  .home-hero .home-hero-item :is(.is-right, .is-flush-right) {
+    text-align: right;
+  }
+
+  .home-hero .home-hero-item .is-flush-right .home-hero-links {
+    justify-content: flex-start;
+  }
+
+  .home-hero .home-hero-item :is(.is-right, .is-flush-right) .home-hero-links {
+    justify-content: flex-end;
+  }
+}
+
+@media (width >= 64rem) {
+  .home-hero .home-hero-item .home-hero-content {
+    padding: 70px;
+  }
+}
+
+@media (width >= 80rem) {
+  .home-hero .home-hero-tile .home-hero-subline {
+    margin-bottom: 2px;
+    font-size: 24px;
+    line-height: 31px;
+  }
+
+  .home-hero .is-image .home-hero-subline {
+    line-height: 26px;
+  }
+
+  .home-hero .home-hero-tile .home-hero-links {
+    margin-top: 63px;
+  }
+
+  .home-hero .home-hero-tile .home-hero-links-item a:any-link {
+    font-size: 16px;
+  }
+
+  .home-hero.grid {
+    margin-bottom: 80px;
+  }
+
+  .home-hero.grid.shrink {
+    margin-bottom: 0;
+  }
+
+  .home-hero .home-hero-items {
+    margin: -12px;
+  }
+
+  .home-hero .home-hero-cell {
+    padding: 12px;
+  }
+
+  .home-hero .home-hero-item .home-hero-content {
+    padding: 88px;
+  }
+
+  .home-hero .home-hero-item .home-hero-subline {
+    font-size: 24px;
+    line-height: 31px;
+  }
+
+  .home-hero .home-hero-item .home-hero-links-item p {
+    font-size: 16px;
+  }
+}
+
+@media (width >= 90rem) {
+  .home-hero .home-hero-item .home-hero-content {
+    padding: 99px;
+  }
+}

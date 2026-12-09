@@ -1,0 +1,35 @@
+/* HUGO BOSS replica — shared motion layer. Only behaviours OBSERVED firing on the live page
+   (stardust/replica/motion/de-herren-anzuege-grau-live.json) are implemented; trigger and state
+   classes reuse the live class names so the capture instruments treat both sides alike.
+   Values lifted from core.css / dch-allStyles.min.css. */
+
+/* Header scroll morph: hidden while scrolling down, back on scroll up (transform .25s) */
+.hb-header { transition: background-color .25s ease, transform .25s ease, box-shadow .25s ease; }
+.hb-header.main-header__wrapper--down { transform: translateY(-150%); }
+
+/* Filter bar sticks under the header once scrolled past; to the top while the header is hidden */
+.hb-filterbar { transition: top .25s; }
+.hb-filterbar.search-result-options__outer--sticky {
+  position: sticky; z-index: 500; top: 72px; margin-top: 0; background: var(--hb-page-bg);
+  box-shadow: 0 2px 2px #0000000d;
+}
+.hb-filterbar.search-result-options__outer--sticky.search-result-options__outer--scrolling-down { top: 0; }
+@media (min-width: 1280px) {
+  .hb-filterbar.search-result-options__outer--sticky { top: 96px; }
+}
+
+/* Entrance: l_fadeInUp (footer teaser), desktop only as on live (min-width 64rem) */
+@keyframes l_fadeInUp {
+  from { opacity: .001; transform: translate3d(0, 3.125rem, 0); }
+  to { opacity: 1; transform: none; will-change: auto; }
+}
+@media only screen and (min-width: 64rem) {
+  .l_before-animated { visibility: visible; opacity: .001; }
+  .l_fadeInUpHint { will-change: opacity, transform; opacity: .001; }
+  .l_animated-1000 { visibility: visible !important; animation-fill-mode: both; animation-duration: 1s; }
+  .l_animated-500 { visibility: visible !important; animation-fill-mode: both; animation-duration: .5s; }
+  .l_fadeInUp { animation-name: l_fadeInUp; }
+}
+
+/* Product-tile gallery arrows fade in on hover (opacity .5s, icon fill .3s) */
+.hb-tile__arrow svg { transition: fill .3s; }

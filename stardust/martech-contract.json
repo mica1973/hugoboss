@@ -1,0 +1,81 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics plan",
+    "writtenAt": "2026-12-09T01:37:41.069Z",
+    "input": "stardust/current/_dynamics.json",
+    "martech": "stardust/martech"
+  },
+  "productionHosts": [
+    "www.hugoboss.com"
+  ],
+  "consent": {
+    "cmp": {
+      "vendor": "Usercentrics",
+      "src": "https://app.usercentrics.eu/browser-ui/latest/loader.js",
+      "idAttr": "data-settings-id",
+      "id": "Z3lXdRoyNyZyXq",
+      "idByLocale": {
+        "us": "Z3lXdRoyNyZyXq",
+        "de": "6FLrzWh-M"
+      },
+      "attrs": {
+        "id": "usercentrics-cmp",
+        "data-settings-id": "Z3lXdRoyNyZyXq",
+        "data-block-data-layer-push": "1"
+      },
+      "enabled": false,
+      "from": "stardust/current/pages/us-home.html script#usercentrics-cmp; de-herren-anzuege-grau.html (data-settings-id 6FLrzWh-M, data-language de)"
+    },
+    "model": "owner-decision",
+    "categories": [],
+    "ruleSets": 0,
+    "consentMode": null
+  },
+  "routes": [
+    {
+      "id": "gtm-KCB2KPC",
+      "vendor": "Google Tag Manager",
+      "src": "https://www.googletagmanager.com/gtm.js?id=GTM-KCB2KPC",
+      "category": null,
+      "enabled": false,
+      "from": "rendered DOM of us-home and de-herren-anzuege-grau (GTM-KCB2KPC \u00d73)"
+    },
+    {
+      "id": "gtm-KCB5DLP",
+      "vendor": "Google Tag Manager",
+      "src": "https://www.googletagmanager.com/gtm.js?id=GTM-KCB5DLP",
+      "category": null,
+      "enabled": false,
+      "from": "rendered DOM of us-home and de-herren-anzuege-grau (GTM-KCB5DLP \u00d71)"
+    },
+    {
+      "id": "tealium-collect",
+      "vendor": "Tealium",
+      "src": "https://tags.tiqcdn.com/libs/tealiumjs/latest/tealium_collect.min.js",
+      "category": null,
+      "enabled": false,
+      "from": "rendered DOM of de-herren-anzuege-grau (injected by a tag manager on the source)"
+    }
+  ],
+  "otherTags": [
+    "experimentation: Dynamic Yield (cdn.dynamicyield.com)",
+    "recommendations: Salesforce Einstein (cdn.cquotient.com)"
+  ],
+  "tagManagers": [
+    "Google Tag Manager",
+    "Tealium"
+  ],
+  "dataLayers": [
+    "dataLayer"
+  ],
+  "tagNotes": {},
+  "rewrite": {
+    "library": null,
+    "rules": [],
+    "dataElements": [],
+    "dataLayer": [],
+    "dataLayerPaths": []
+  },
+  "aemMartech": null,
+  "target": null
+}

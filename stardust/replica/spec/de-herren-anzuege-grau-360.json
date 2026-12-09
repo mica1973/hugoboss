@@ -1,0 +1,503 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-09T01:40:57.175Z",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+  "width": 360,
+  "main": "#main",
+  "locale": "de-DE"
+ },
+ "page": {
+  "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 6185,
+  "scrollWidth": 360,
+  "root": "#main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "AvertaPE, sans-serif",
+    "n": 88
+   }
+  ],
+  "loadedFaces": [
+   "AvertaPE 100 normal",
+   "AvertaPE 300 normal",
+   "AvertaPE 400 normal",
+   "AvertaPE 700 normal",
+   "AvertaPE 900 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "12/15 400 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 27,
+    "roles": {
+     "div": 18,
+     "button": 7,
+     "span": 2
+    },
+    "sample": "499,00 €"
+   },
+   {
+    "key": "12/15 700 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": 15,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 18,
+    "roles": {
+     "link": 18
+    },
+    "sample": "Slim-Fit Zweiteiler aus Schurwolle"
+   },
+   {
+    "key": "12/normal 400 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "link": 12
+    },
+    "sample": "Verbraucherrechte"
+   },
+   {
+    "key": "14/17.5 400 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": 17.5,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 5,
+     "span": 4,
+     "h1": 1
+    },
+    "sample": "Shop"
+   },
+   {
+    "key": "16/20 700 AvertaPE uppercase",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "div": 5
+    },
+    "sample": "LOYALTY-PROGRAMM"
+   },
+   {
+    "key": "24/24 900 AvertaPE uppercase",
+    "fontSize": 24,
+    "lineHeight": 24,
+    "fontWeight": "900",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "h3": 1
+    },
+    "sample": "Anzüge für Herren"
+   },
+   {
+    "key": "16/20 400 AvertaPE uppercase",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "div": 1,
+     "span": 1
+    },
+    "sample": "FOLLOW US"
+   },
+   {
+    "key": "14/22 100 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": 22,
+    "fontWeight": "100",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 1,
+     "p": 1
+    },
+    "sample": "Sichere dir exklusiven Zugang zu unserem Member Sale und profitiere von unschla…"
+   },
+   {
+    "key": "14/normal 700 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Einloggen/Registrieren"
+   },
+   {
+    "key": "24/30 900 AvertaPE uppercase",
+    "fontSize": 24,
+    "lineHeight": 30,
+    "fontWeight": "900",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Nur online: Member Early Access"
+   },
+   {
+    "key": "16/20 400 AvertaPE",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Du hast 16 von 16 Produkten angesehen"
+   },
+   {
+    "key": "16/normal 400 AvertaPE uppercase",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Deutschland"
+   },
+   {
+    "key": "14/17.5 700 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": 17.5,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Anzüge"
+   },
+   {
+    "key": "14/17.5 400 AvertaPE uppercase",
+    "fontSize": 14,
+    "lineHeight": 17.5,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Filtern & sortieren (1)"
+   },
+   {
+    "key": "14/22 700 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": 22,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "HUGO BOSS XP"
+   },
+   {
+    "key": "12/normal 700 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Widerruf erklären"
+   },
+   {
+    "key": "12/16 700 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "© 2026 HUGO BOSS All rights reserved."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 82
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   },
+   {
+    "color": "rgb(74, 74, 74)",
+    "n": 3
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 360,
+   "leftCommon": {
+    "x": 10,
+    "n": 16
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":62,"h":56,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.main-header__wrapper.js-main-header","firstText":""},
+  {"i":1,"region":"main","y":134,"h":3701,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.search-result.js-search-result-container","firstText":"Shop"},
+  {"i":2,"region":"main","y":3867,"h":435,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.recommendations__outer","firstText":"BELIEBTESTE STYLES"},
+  {"i":3,"region":"footer","y":4727,"h":1458,"background":"rgb(28, 28, 28)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#footer.footer__homepage","firstText":"HUGO BOSS XP"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":40,"y":83,"w":118,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/home","scroll":"sticky 16"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":212,"y":80,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 16"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":256,"y":80,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/cart","scroll":"sticky 16"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Shop","x":16,"y":134,"w":33,"h":21,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/home"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"|","x":59,"y":134,"w":4,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Herren","x":73,"y":134,"w":43,"h":21,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/herren/"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"|","x":126,"y":134,"w":4,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Kleidung","x":140,"y":134,"w":57,"h":21,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/herren-alle-kategorien/"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"|","x":206,"y":134,"w":4,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Anzüge","x":220,"y":134,"w":48,"h":21,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Anzüge für Herren","x":0,"y":171,"w":360,"h":52,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":24,"fontWeight":"900","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"Grau","x":16,"y":195,"w":328,"h":28,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Anzüge","x":16,"y":254,"w":49,"h":26,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/de/herren-anzuege/"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Baukasten-Anzüge","x":89,"y":254,"w":121,"h":26,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(74, 74, 74)","lines":1,"href":"/de/herren-mix-match/"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Business-Anzüge","x":233,"y":254,"w":108,"h":26,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(74, 74, 74)","lines":1,"href":"/de/herren-business-anzuege/"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":16,"y":301,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Filtern & sortieren (1)","x":16,"y":301,"w":191,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle, Grau","x":10,"y":355,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_254_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300118000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_254.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":371,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":573,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle","x":10,"y":605,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_254.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":10,"y":640,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Grau","x":13,"y":668,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_254_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_254.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Beige","x":43,"y":668,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_255_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelblau","x":73,"y":668,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_404_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_404.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 2","x":92,"y":661,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle, Hellgrau","x":185,"y":355,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_075_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796354758000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_075.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":371,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":573,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle","x":185,"y":605,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_075.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":185,"y":640,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Hellgrau","x":188,"y":668,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_075_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_075.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Grau","x":218,"y":668,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_254_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_254.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Beige","x":248,"y":668,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569802_255_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 2","x":267,"y":661,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"BOSS ONE Regular-Fit Zweiteiler aus Woll-Mix, Grau gestreift","x":10,"y":719,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50566962_075_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796508024000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/boss-one-regular-fit-zweiteiler-aus-woll-mix/hbeu50566962_075.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":735,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":937,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"BOSS ONE Regular-Fit Zweiteiler aus Woll-Mix","x":10,"y":969,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/boss-one-regular-fit-zweiteiler-aus-woll-mix/hbeu50566962_075.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"749,00 €","x":10,"y":1004,"w":46,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Grau gestreift","x":13,"y":1032,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50566962_075_SW","href":"/de/boss-one-regular-fit-zweiteiler-aus-woll-mix/hbeu50566962_075.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Blau gestreift","x":43,"y":1032,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50566962_459_SW","href":"/de/boss-one-regular-fit-zweiteiler-aus-woll-mix/hbeu50566962_459.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zweiteiliger Slim-Fit Anzug aus Performance-Stretch-Twill, Dunkelgrau","x":185,"y":719,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569466_025_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300119000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/zweiteiliger-slim-fit-anzug-aus-performance-stretch-twill/hbeu50569466_025.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":735,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":937,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zweiteiliger Slim-Fit Anzug aus Performance-Stretch-Twill","x":185,"y":969,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/zweiteiliger-slim-fit-anzug-aus-performance-stretch-twill/hbeu50569466_025.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":185,"y":1004,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":188,"y":1032,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569466_025_SW","href":"/de/zweiteiliger-slim-fit-anzug-aus-performance-stretch-twill/hbeu50569466_025.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Braun","x":218,"y":1032,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569466_212_SW","href":"/de/zweiteiliger-slim-fit-anzug-aus-performance-stretch-twill/hbeu50569466_212.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrün","x":248,"y":1032,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50569466_302_SW","href":"/de/zweiteiliger-slim-fit-anzug-aus-performance-stretch-twill/hbeu50569466_302.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 1","x":267,"y":1025,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zweiteiliger Extra Slim-Fit Anzug aus Stretch-Gewebe, Hellgrau","x":10,"y":1083,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50574798_074_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796594407000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/zweiteiliger-extra-slim-fit-anzug-aus-stretch-gewebe/hbeu50574798_074.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":1099,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":1301,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zweiteiliger Extra Slim-Fit Anzug aus Stretch-Gewebe","x":10,"y":1333,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/zweiteiliger-extra-slim-fit-anzug-aus-stretch-gewebe/hbeu50574798_074.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":10,"y":1368,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Hellgrau","x":13,"y":1396,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50574798_074_SW","href":"/de/zweiteiliger-extra-slim-fit-anzug-aus-stretch-gewebe/hbeu50574798_074.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zweiteiliger Slim-Fit Anzug aus Stretch-Gewebe, Hellgrau","x":185,"y":1083,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50574743_055_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300121000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/zweiteiliger-slim-fit-anzug-aus-stretch-gewebe/hbeu50574743_055.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":1099,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":1301,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zweiteiliger Slim-Fit Anzug aus Stretch-Gewebe","x":185,"y":1333,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/zweiteiliger-slim-fit-anzug-aus-stretch-gewebe/hbeu50574743_055.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"399,00 €","x":185,"y":1368,"w":47,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Hellgrau","x":188,"y":1396,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50574743_055_SW","href":"/de/zweiteiliger-slim-fit-anzug-aus-stretch-gewebe/hbeu50574743_055.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Member Sale von HUGO BOSS","x":10,"y":1447,"w":340,"h":443,"fit":"cover","shape":{"pos":"0% 0%"},"natural":[360,469],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261118_HBME_120_WI26_BOSS_16x9_Member_Sale_2026_01_1440x2304?%24large%24&fmt=webp&cropN=0,0.05625,0.9775,0.7984375&align=0,-1&fit=crop,1&ts=1796661…","href":"https://www.hugoboss.com/de/account"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":"link","text":"Nur online: Member Early Access","x":40,"y":1649,"w":280,"h":70,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":30,"fontWeight":"900","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":2,"href":"https://www.hugoboss.com/de/account"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":"link","text":"Sichere dir exklusiven Zugang zu unserem Member Sale und profitiere von unschla…","x":40,"y":1719,"w":280,"h":98,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":22,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4,"href":"https://www.hugoboss.com/de/account"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Einloggen/Registrieren","x":148,"y":1819,"w":172,"h":24,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":1,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/de/account"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle, Grau gestreift","x":10,"y":1951,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50574804_025_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300120000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50574804_025.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":1967,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":2169,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle","x":10,"y":2201,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50574804_025.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":10,"y":2236,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Grau gestreift","x":13,"y":2264,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50574804_025_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50574804_025.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Woll-Mix, Dunkelgrau","x":185,"y":1951,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_028_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300120000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":1967,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":2169,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Woll-Mix","x":185,"y":2201,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_028.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"399,00 €","x":185,"y":2236,"w":47,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":188,"y":2264,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_028_SW","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrün","x":218,"y":2264,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_306_SW","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_306.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelblau","x":248,"y":2264,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_405_SW","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_405.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 4","x":267,"y":2258,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Extra Slim-Fit Anzug aus elastischem Woll-Mix, Grau","x":10,"y":2315,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50576632_034_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796430175000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/extra-slim-fit-anzug-aus-elastischem-woll-mix/hbeu50576632_034.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":2331,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":2533,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Extra Slim-Fit Anzug aus elastischem Woll-Mix","x":10,"y":2565,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/extra-slim-fit-anzug-aus-elastischem-woll-mix/hbeu50576632_034.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"449,00 €","x":10,"y":2600,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Grau","x":13,"y":2628,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50576632_034_SW","href":"/de/extra-slim-fit-anzug-aus-elastischem-woll-mix/hbeu50576632_034.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Fein gemusterter Slim-Fit Zweiteiler aus strukturiertem Gewebe, Dunkelgrau","x":185,"y":2315,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50579592_024_170?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796508019000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/fein-gemusterter-slim-fit-zweiteiler-aus-strukturiertem-gewebe/hbeu50579592_024.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":2331,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":2533,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Fein gemusterter Slim-Fit Zweiteiler aus strukturiertem Gewebe","x":185,"y":2565,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/fein-gemusterter-slim-fit-zweiteiler-aus-strukturiertem-gewebe/hbeu50579592_024.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"549,00 €","x":185,"y":2600,"w":47,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":188,"y":2628,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50579592_024_SW","href":"/de/fein-gemusterter-slim-fit-zweiteiler-aus-strukturiertem-gewebe/hbeu50579592_024.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle, Grau gestreift","x":10,"y":2679,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50584890_039_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1795725327000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50584890_039.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":2695,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":2897,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Schurwolle","x":10,"y":2929,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50584890_039.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":10,"y":2964,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Grau gestreift","x":13,"y":2992,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50584890_039_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50584890_039.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Blau gestreift","x":43,"y":2992,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50584890_494_SW","href":"/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50584890_494.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Extra Slim-Fit Zweiteiler aus Woll-Mix, Dunkelgrau","x":185,"y":2679,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50540141_028_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796162408000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/extra-slim-fit-zweiteiler-aus-woll-mix/hbeu50540141_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":2695,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":2897,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Extra Slim-Fit Zweiteiler aus Woll-Mix","x":185,"y":2929,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/extra-slim-fit-zweiteiler-aus-woll-mix/hbeu50540141_028.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"399,00 €","x":185,"y":2964,"w":47,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":188,"y":2992,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50540141_028_SW","href":"/de/extra-slim-fit-zweiteiler-aus-woll-mix/hbeu50540141_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelblau","x":218,"y":2992,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50540141_405_SW","href":"/de/extra-slim-fit-zweiteiler-aus-woll-mix/hbeu50540141_405.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Schwarz","x":248,"y":2992,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50540141_001_SW","href":"/de/extra-slim-fit-zweiteiler-aus-woll-mix/hbeu50540141_001.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zweiteiliger Regular-Fit Anzug aus Stretch-Wolle, Dunkelgrau","x":10,"y":3043,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50552082_021_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796162410000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/zweiteiliger-regular-fit-anzug-aus-stretch-wolle/hbeu50552082_021.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":3059,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":3261,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zweiteiliger Regular-Fit Anzug aus Stretch-Wolle","x":10,"y":3293,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/zweiteiliger-regular-fit-anzug-aus-stretch-wolle/hbeu50552082_021.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":10,"y":3328,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":13,"y":3356,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50552082_021_SW","href":"/de/zweiteiliger-regular-fit-anzug-aus-stretch-wolle/hbeu50552082_021.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Blau","x":43,"y":3356,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50552082_419_SW","href":"/de/zweiteiliger-regular-fit-anzug-aus-stretch-wolle/hbeu50552082_419.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelblau","x":73,"y":3356,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50552082_480_SW","href":"/de/zweiteiliger-regular-fit-anzug-aus-stretch-wolle/hbeu50552082_480.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 1","x":92,"y":3350,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Stretch-Wolle, Dunkelgrau","x":185,"y":3043,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50493667_021_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796162408000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-stretch-wolle/hbeu50493667_021.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":3059,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":3261,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Stretch-Wolle","x":185,"y":3293,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-stretch-wolle/hbeu50493667_021.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"499,00 €","x":185,"y":3328,"w":48,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":188,"y":3356,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50493667_021_SW","href":"/de/slim-fit-zweiteiler-aus-stretch-wolle/hbeu50493667_021.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Blau","x":218,"y":3356,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50493667_419_SW","href":"/de/slim-fit-zweiteiler-aus-stretch-wolle/hbeu50493667_419.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelblau","x":248,"y":3356,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50493667_480_SW","href":"/de/slim-fit-zweiteiler-aus-stretch-wolle/hbeu50493667_480.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 1","x":267,"y":3350,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zweiteiler aus Schurwoll-Mix, Dunkelgrau","x":10,"y":3407,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50576192_028_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300120000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":145,"y":3423,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":143,"y":3625,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zweiteiler aus Schurwoll-Mix","x":10,"y":3657,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"399,00 €","x":10,"y":3692,"w":47,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":13,"y":3720,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50576192_028_SW","href":"/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelblau","x":43,"y":3720,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50576192_404_SW","href":"/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_404.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Schwarz","x":73,"y":3720,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50576192_001_SW","href":"/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_001.html"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Slim-Fit Zweiteiler aus Woll-Mix, Hellgrau","x":185,"y":3407,"w":165,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[338,513],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_021_300?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1795903224000&qlt=80&resMode=sharp2&wid=338&fmt=webp","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_021.html"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":3423,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":318,"y":3625,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Slim-Fit Zweiteiler aus Woll-Mix","x":185,"y":3657,"w":165,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_021.html"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"399,00 €","x":185,"y":3692,"w":47,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Hellgrau","x":188,"y":3720,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_021_SW","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_021.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrau","x":218,"y":3720,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_028_SW","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_028.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Dunkelgrün","x":248,"y":3720,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"50%"},"natural":[26,26],"src":"https://images.hugoboss.com/is/image/boss/hbeu50572150_306_SW","href":"/de/slim-fit-zweiteiler-aus-woll-mix/hbeu50572150_306.html"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"+ 4","x":267,"y":3714,"w":40,"h":34,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Du hast 16 von 16 Produkten angesehen","x":16,"y":3771,"w":328,"h":20,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"BELIEBTESTE STYLES","x":0,"y":3923,"w":360,"h":48,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":24,"fontWeight":"900","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":261,"y":3941,"w":12,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"50%","by":[40,40]}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":319,"y":3941,"w":12,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"50%","by":[40,40]}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Maine Regular-Fit Jeans aus bequemem Stretch-Denim in Stay-Black, Schwarz","x":16,"y":3995,"w":156,"h":236,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[160,243],"src":"https://images.hugoboss.com/is/image/boss/hbeu50495920_003_350?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796300106000&qlt=80&resMode=sharp2&wid=160&fmt=webp","href":"/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":142,"y":4011,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Maine Regular-Fit Jeans aus bequemem Stretch-Denim in Stay-Black","x":16,"y":4232,"w":156,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"99,95 €","x":16,"y":4267,"w":40,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":16,"y":4292,"w":32,"h":9,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"| Online Special","x":54,"y":4288,"w":87,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Maine Regular-Fit Jeans aus bequemem Stretch-Denim in Blau, Blau","x":188,"y":3995,"w":156,"h":236,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[160,243],"src":"https://images.hugoboss.com/is/image/boss/hbeu50501843_427_100?$large$=&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1796312725000&qlt=80&resMode=sharp2&wid=160&fmt=webp","href":"/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":314,"y":4011,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Maine Regular-Fit Jeans aus bequemem Stretch-Denim in Blau","x":188,"y":4232,"w":156,"h":27,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"119,95 €","x":188,"y":4267,"w":42,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":188,"y":4292,"w":32,"h":9,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"| Größere Größen","x":226,"y":4288,"w":96,"h":15,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":null,"text":"BOSS_GLOBAL","x":0,"y":4727,"w":360,"h":152,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,145],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x608?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796197452407&qlt=60&wid=360&hei=145"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"HUGO BOSS XP","x":25,"y":4904,"w":310,"h":86,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Entdecke exklusive Angebote, Vorteile und Styles nur für Member. Deine Treue wi…","x":25,"y":4926,"w":310,"h":44,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":22,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Jetzt registrieren","x":25,"y":4990,"w":310,"h":40,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":1,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/registration"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"LOYALTY-PROGRAMM","x":16,"y":5055,"w":328,"h":65,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":330,"y":5080,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"DIE HUGO BOSS APP","x":16,"y":5120,"w":328,"h":65,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":330,"y":5145,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Kontakt & FAQ","x":16,"y":5185,"w":328,"h":65,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":330,"y":5210,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Services","x":16,"y":5250,"w":328,"h":65,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":330,"y":5275,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Das Unternehmen","x":16,"y":5315,"w":328,"h":65,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":330,"y":5340,"w":14,"h":14,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"FOLLOW US","x":16,"y":5444,"w":328,"h":20,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":112,"y":5484,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":152,"y":5484,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":192,"y":5484,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":232,"y":5484,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":45,"y":5528,"w":120,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://apps.apple.com/dk/app/hugo-boss/id336828564"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":181,"y":5528,"w":135,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://play.google.com/store/apps/details?id=com.hugoboss.hugoboss&hl=dk"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Change country:","x":0,"y":5595,"w":360,"h":20,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Deutschland","x":109,"y":5623,"w":142,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":236,"y":5637,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Widerruf erklären","x":20,"y":5743,"w":99,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Verbraucherrechte","x":158,"y":5743,"w":102,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/consumer-rights/consumer-rights.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ","x":300,"y":5743,"w":40,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/faq-help/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":96,"y":5789,"w":60,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/about-hugo-boss/imprint/about-us.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz","x":196,"y":5789,"w":69,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/privacy-statement/privacy-statement.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Barrierefreiheitserklärung","x":110,"y":5835,"w":139,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/about-hugo-boss/accessibility-statement/accessibility-statement.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz HUGO BOSS XP","x":99,"y":5881,"w":161,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutz HUGO BOSS Newsletter","x":78,"y":5927,"w":204,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/privacy-statement-newsletter/privacy-statement-newsletter.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AGB & Informationen zum Widerrufsrecht","x":66,"y":5973,"w":228,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/about-hugo-boss/terms-and-conditions/terms-conditions.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AGB HUGO BOSS XP","x":39,"y":6019,"w":117,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nutzungsbedingungen","x":196,"y":6019,"w":125,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/header-and-footer/terms-of-use/terms-of-use.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie-Einstellungen","x":82,"y":6065,"w":117,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"App","x":238,"y":6065,"w":40,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/de/app/"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026 HUGO BOSS All rights reserved.","x":0,"y":6105,"w":360,"h":80,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(74, 74, 74)","lines":1}
+ ]
+}

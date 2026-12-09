@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+  "reference": {
+    "dir": "stardust/replica/gates/de-herren-anzuege-grau-360",
+    "capturedAt": "2026-12-09T04:16:57.263Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.33,
+    "variableRows": 116,
+    "maskArg": "112:116"
+  },
+  "note": "froze stardust/replica/gates/de-herren-anzuege-grau-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T04:17:31.998Z"
+}

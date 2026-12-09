@@ -1,0 +1,122 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "home-hero",
+  "title": "Home hero",
+  "anatomy": [
+    {
+      "part": "tile",
+      "selector": ".home-hero-tile",
+      "repeats": true,
+      "description": "Head teaser: full-bleed image (360/407, 1440/487) or looping video (360/576, 1440/660) with a text overlay; block variants: video | grid | grid shrink"
+    },
+    {
+      "part": "media",
+      "selector": ".home-hero-media",
+      "description": "Pictures (desktop .is-large, small-screen .is-small below 47rem), the video and its toggle"
+    },
+    {
+      "part": "video",
+      "selector": ".home-hero-video",
+      "description": "Scene7 MP4, autoplay muted loop; the small rendition below 47rem"
+    },
+    {
+      "part": "toggle",
+      "selector": ".home-hero-toggle",
+      "description": "Pause / play; glyph bars while playing, triangle when paused"
+    },
+    {
+      "part": "content",
+      "selector": ".home-hero-content",
+      "description": "Overlay; position classes is-left | is-right | is-flush-right | is-center"
+    },
+    {
+      "part": "subline",
+      "selector": ".home-hero-subline",
+      "description": "Uppercase lead (h1/h2/h3) and the stepped smaller lines"
+    },
+    {
+      "part": "links",
+      "selector": ".home-hero-links"
+    },
+    {
+      "part": "items",
+      "selector": ".home-hero-items",
+      "description": "Grid variant: 1-up below 47rem, 2-up above"
+    },
+    {
+      "part": "cell",
+      "selector": ".home-hero-cell",
+      "repeats": true,
+      "description": "Grid tile (image 360/348, 720/696) with the text at the bottom; a card tile is one link"
+    },
+    {
+      "part": "copy",
+      "selector": ".home-hero-copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tiles",
+      "type": "list",
+      "part": "tile",
+      "required": true,
+      "description": "One row per tile (grid: per cell)",
+      "of": [
+        {
+          "name": "media",
+          "type": "list",
+          "part": "media",
+          "description": "One image, or desktop then small-screen image; the video variant leads with the MP4 links (desktop, then small)",
+          "of": [
+            {
+              "name": "image",
+              "type": "image"
+            }
+          ]
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "part": "subline",
+          "description": "The lead line (the page's h1 on the first teaser)"
+        },
+        {
+          "name": "lines",
+          "type": "list",
+          "part": "subline",
+          "description": "Further lines, each smaller (head teaser); grid: copy paragraphs",
+          "of": [
+            {
+              "name": "line",
+              "type": "richtext"
+            }
+          ]
+        },
+        {
+          "name": "ctas",
+          "type": "list",
+          "part": "links",
+          "description": "<strong><a> uppercase buttons, <em><a> text links; a plain <a> alone makes a grid tile one link",
+          "of": [
+            {
+              "name": "cta",
+              "type": "link"
+            }
+          ]
+        },
+        {
+          "name": "position",
+          "type": "select",
+          "part": "content",
+          "options": [
+            "left",
+            "right",
+            "flush-right",
+            "center"
+          ],
+          "description": "Overlay position word (default left; head teaser right)"
+        }
+      ]
+    }
+  ]
+}

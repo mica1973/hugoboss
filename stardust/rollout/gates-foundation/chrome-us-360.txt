@@ -1,0 +1,18 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.hugoboss.com/us/home
+  build: https://main--72329309--aemcoder.aem.page/drafts/shell-us
+
+■ header: 1 delta(s) — 0 paired of 0/0 texts, 3/3 icons
+  region live:  header.main-header__wrapper.js-main-header — outermost <header>, box 0,16 360×56; selector #wrapper > header
+  region build: header.header-wrapper — outermost <header>, box 0,16 360×56; selector body > header
+  REGION STYLE backgroundColor rgba(237, 237, 237, 0.8) → rgb(249, 249, 249)
+  advisory     NAMES: 1 carried by another channel (aria-label ↔ hidden text)
+  advisory     REST STATE: 13 live / 13 build text(s) inside panels not shown at rest left out (live: opacity:0 13; build: opacity:0 12, aria-hidden 1) — --strict-names counts them
+
+■ footer: ✓ parity — 19 paired of 19/19 texts, 13/13 icons
+  region live:  footer#footer.footer__homepage[role=contentinfo] — [role=contentinfo] landmark, box 0,5005 360×1274; selector #footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,88 360×1274; selector body > footer
+  advisory     REGION OFFSET: page Δy -4917px (5005→88) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  advisory     NAMES: 4 carried by another channel (svg title ↔ hidden text)
+
+✗ 1 delta(s), 4 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

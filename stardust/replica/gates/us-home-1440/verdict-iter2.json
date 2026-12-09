@@ -1,0 +1,41 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/us-home-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/us-home-1440/pixel-iter2.json",
+    "pct": 37.69,
+    "alignedPct": 10.92,
+    "alignedUsed": true,
+    "totalShift": 61,
+    "steps": [
+      {
+        "y": 0,
+        "shift": -60,
+        "cumulative": -60
+      },
+      {
+        "y": 6714,
+        "shift": -1,
+        "cumulative": -61
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0.01,
+    "reason": "pixel aligned 10.92% (unaligned 37.69%) > 10%"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-09T03:53:50.598Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-09T03:55:24.251Z"
+}

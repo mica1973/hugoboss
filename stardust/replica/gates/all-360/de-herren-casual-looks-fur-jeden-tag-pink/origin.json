@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_pink/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-pink",
+    "capturedAt": "2026-12-09T14:49:32.114Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.17,
+    "variableRows": 76,
+    "maskArg": "812:76"
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-pink/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:49:59.156Z"
+}

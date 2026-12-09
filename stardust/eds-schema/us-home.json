@@ -1,0 +1,740 @@
+{
+  "source": "http://localhost:8793/us-home-proposed.html",
+  "width": 1280,
+  "profile": "eds",
+  "sections": [
+    {
+      "section": "hb-hero",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "FURTHER REDUCTIONS"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Up to 40% off"
+        },
+        {
+          "role": "eyebrow",
+          "order": 2,
+          "text": "in store & online"
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "Shop Men",
+          "href": "https://www.hugoboss.com/us/sale-men-all-styles/"
+        },
+        {
+          "role": "cta",
+          "order": 4,
+          "text": "Shop Women",
+          "href": "https://www.hugoboss.com/us/sale-women-all-styles/"
+        }
+      ],
+      "imgCount": 1,
+      "editableTexts": 0,
+      "repeats": [
+        {
+          "unitSelector": "DIV.hb-hero__links-item",
+          "count": 2,
+          "unit": {
+            "headings": 0,
+            "ctas": 1,
+            "imgs": 0,
+            "textRuns": 1
+          },
+          "uniform": true
+        }
+      ]
+    },
+    {
+      "section": "hb-stories",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "TOP CATEGORIES"
+        },
+        {
+          "role": "cta",
+          "order": 1,
+          "text": "MEN'S POLOS",
+          "href": "https://www.hugoboss.com/us/sale-men-polos/"
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "MEN'S SHIRTS",
+          "href": "https://www.hugoboss.com/us/sale-men-shirts/"
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "MEN'S KNITWEAR",
+          "href": "https://www.hugoboss.com/us/sale-men-sweaters-cardigans/"
+        },
+        {
+          "role": "cta",
+          "order": 4,
+          "text": "MEN'S JACKETS & COATS",
+          "href": "https://www.hugoboss.com/us/sale-men-jackets-coats/"
+        },
+        {
+          "role": "cta",
+          "order": 5,
+          "text": "WOMEN'S KNITWEAR",
+          "href": "https://www.hugoboss.com/us/sale-women-sweaters-cardigans/"
+        },
+        {
+          "role": "cta",
+          "order": 6,
+          "text": "WOMEN'S JACKETS",
+          "href": "https://www.hugoboss.com/us/sale-women-tailored-jackets/"
+        },
+        {
+          "role": "cta",
+          "order": 7,
+          "text": "WOMEN'S COATS",
+          "href": "https://www.hugoboss.com/us/sale-women-jackets-coats/"
+        },
+        {
+          "role": "cta",
+          "order": 8,
+          "text": "WOMEN'S TROUSERS",
+          "href": "https://www.hugoboss.com/us/sale-women-pants/"
+        }
+      ],
+      "imgCount": 8,
+      "editableTexts": 2,
+      "repeats": [
+        {
+          "unitSelector": "LI.hb-stories__item",
+          "count": 8,
+          "unit": {
+            "headings": 0,
+            "ctas": 0,
+            "imgs": 2,
+            "textRuns": 1
+          },
+          "uniform": true
+        }
+      ]
+    },
+    {
+      "section": "hb-hero",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "0:00"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "0:00 / 0:05"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "AUDIO"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "default"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Email Link"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "Wrong email address"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Primary Email Address*"
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Add Another Email Address"
+        },
+        {
+          "role": "body",
+          "order": 8,
+          "text": "Wrong email address"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "From*"
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "Message"
+        },
+        {
+          "role": "body",
+          "order": 11,
+          "text": "Cancel"
+        },
+        {
+          "role": "body",
+          "order": 12,
+          "text": "Send Email"
+        },
+        {
+          "role": "cta",
+          "order": 13,
+          "text": "320x240",
+          "href": ""
+        },
+        {
+          "role": "cta",
+          "order": 14,
+          "text": "640x480",
+          "href": ""
+        },
+        {
+          "role": "cta",
+          "order": 15,
+          "text": "1280x960",
+          "href": ""
+        },
+        {
+          "role": "cta",
+          "order": 16,
+          "text": "Custom Size",
+          "href": ""
+        },
+        {
+          "role": "body",
+          "order": 17,
+          "text": "Get Embed Code"
+        },
+        {
+          "role": "body",
+          "order": 18,
+          "text": "To get embed code, copy and paste:"
+        },
+        {
+          "role": "body",
+          "order": 19,
+          "text": "Embed Size"
+        },
+        {
+          "role": "body",
+          "order": 20,
+          "text": "640x480"
+        },
+        {
+          "role": "body",
+          "order": 21,
+          "text": "Cancel"
+        },
+        {
+          "role": "body",
+          "order": 22,
+          "text": "Select All"
+        },
+        {
+          "role": "body",
+          "order": 23,
+          "text": "Share Link"
+        },
+        {
+          "role": "body",
+          "order": 24,
+          "text": "To share this link, copy and paste:"
+        },
+        {
+          "role": "body",
+          "order": 25,
+          "text": "Cancel"
+        },
+        {
+          "role": "body",
+          "order": 26,
+          "text": "Select All"
+        },
+        {
+          "role": "body",
+          "order": 27,
+          "text": "THE HOLIDAY GIFT GUIDE"
+        },
+        {
+          "role": "cta",
+          "order": 28,
+          "text": "For him",
+          "href": "https://www.hugoboss.com/us/gifts-men/"
+        },
+        {
+          "role": "cta",
+          "order": 29,
+          "text": "For her",
+          "href": "https://www.hugoboss.com/us/gifts-women/"
+        },
+        {
+          "role": "cta",
+          "order": 30,
+          "text": "Be inspired",
+          "href": "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/"
+        }
+      ],
+      "imgCount": 1,
+      "editableTexts": 1,
+      "repeats": [
+        {
+          "unitSelector": "DIV.hb-hero__links-item",
+          "count": 3,
+          "unit": {
+            "headings": 0,
+            "ctas": 1,
+            "imgs": 0,
+            "textRuns": 1
+          },
+          "uniform": true
+        }
+      ],
+      "_pruned": "hidden Scene7 viewer markup (div.hb-hidden, display:none on live) dropped from repeats: not content (conversion log, us-home)"
+    },
+    {
+      "section": "hb-gridteaser",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "Gifts For him"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Signature pieces, chosen to make an impression."
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "Shop now",
+          "href": "https://www.hugoboss.com/us/all-brands/men/gifts/all-gifts/"
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "Discover more",
+          "href": "https://www.hugoboss.com/us/gifts-men/"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Gifts For her"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "Little luxuries, designed to delight."
+        },
+        {
+          "role": "cta",
+          "order": 6,
+          "text": "Shop now",
+          "href": "https://www.hugoboss.com/us/all-brands/women/gifts/all-gifts/"
+        },
+        {
+          "role": "cta",
+          "order": 7,
+          "text": "Discover more",
+          "href": "https://www.hugoboss.com/us/gifts-women/"
+        }
+      ],
+      "imgCount": 2,
+      "editableTexts": 2,
+      "repeats": [
+        {
+          "unitSelector": "DIV.hb-gridteaser__cell",
+          "count": 2,
+          "unit": {
+            "headings": 0,
+            "ctas": 2,
+            "imgs": 2,
+            "textRuns": 4
+          },
+          "uniform": true
+        }
+      ]
+    },
+    {
+      "section": "hb-gridteaser",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "Winter Accessories"
+        },
+        {
+          "role": "cta",
+          "order": 1,
+          "text": "For him",
+          "href": "https://www.hugoboss.com/us/men-accessories/"
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "For her",
+          "href": "https://www.hugoboss.com/us/women-accessories/"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "Knitwear to Treasure"
+        },
+        {
+          "role": "cta",
+          "order": 4,
+          "text": "For him",
+          "href": "https://www.hugoboss.com/us/men-knitwear/"
+        },
+        {
+          "role": "cta",
+          "order": 5,
+          "text": "For her",
+          "href": "https://www.hugoboss.com/us/women-knitwear/"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "STEP INTO THE HOLIDAYS"
+        },
+        {
+          "role": "cta",
+          "order": 7,
+          "text": "For him",
+          "href": "https://www.hugoboss.com/us/men-sneakers/"
+        },
+        {
+          "role": "cta",
+          "order": 8,
+          "text": "For her",
+          "href": "https://www.hugoboss.com/us/women-sneakers/"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "BAGS SHE'LL LOVE"
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "Shop now"
+        }
+      ],
+      "imgCount": 4,
+      "editableTexts": 1,
+      "repeats": [
+        {
+          "unitSelector": "DIV.hb-gridteaser__cell",
+          "count": 4,
+          "unit": {
+            "headings": 0,
+            "ctas": 2,
+            "imgs": 2,
+            "textRuns": 3
+          },
+          "uniform": false
+        }
+      ]
+    },
+    {
+      "section": "hb-stories",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "HIGHLIGHTS"
+        },
+        {
+          "role": "cta",
+          "order": 1,
+          "text": "BOSS 12 DAYS OF GIFTING",
+          "href": "https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/#12gifts"
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "BOSS x STEIFF",
+          "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-steiff/"
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "WINTER WARDROBE",
+          "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "0:00"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "0:00 / 0:08"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "AUDIO"
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "default"
+        },
+        {
+          "role": "body",
+          "order": 8,
+          "text": "Email Link"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "Wrong email address"
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "Primary Email Address*"
+        },
+        {
+          "role": "body",
+          "order": 11,
+          "text": "Add Another Email Address"
+        },
+        {
+          "role": "body",
+          "order": 12,
+          "text": "Wrong email address"
+        },
+        {
+          "role": "body",
+          "order": 13,
+          "text": "From*"
+        },
+        {
+          "role": "body",
+          "order": 14,
+          "text": "Message"
+        },
+        {
+          "role": "body",
+          "order": 15,
+          "text": "Cancel"
+        },
+        {
+          "role": "body",
+          "order": 16,
+          "text": "Send Email"
+        },
+        {
+          "role": "cta",
+          "order": 17,
+          "text": "320x240",
+          "href": ""
+        },
+        {
+          "role": "cta",
+          "order": 18,
+          "text": "640x480",
+          "href": ""
+        },
+        {
+          "role": "cta",
+          "order": 19,
+          "text": "1280x960",
+          "href": ""
+        },
+        {
+          "role": "cta",
+          "order": 20,
+          "text": "Custom Size",
+          "href": ""
+        },
+        {
+          "role": "body",
+          "order": 21,
+          "text": "Get Embed Code"
+        },
+        {
+          "role": "body",
+          "order": 22,
+          "text": "To get embed code, copy and paste:"
+        },
+        {
+          "role": "body",
+          "order": 23,
+          "text": "Embed Size"
+        },
+        {
+          "role": "body",
+          "order": 24,
+          "text": "640x480"
+        },
+        {
+          "role": "body",
+          "order": 25,
+          "text": "Cancel"
+        },
+        {
+          "role": "body",
+          "order": 26,
+          "text": "Select All"
+        },
+        {
+          "role": "body",
+          "order": 27,
+          "text": "Share Link"
+        },
+        {
+          "role": "body",
+          "order": 28,
+          "text": "To share this link, copy and paste:"
+        },
+        {
+          "role": "body",
+          "order": 29,
+          "text": "Cancel"
+        },
+        {
+          "role": "body",
+          "order": 30,
+          "text": "Select All"
+        },
+        {
+          "role": "body",
+          "order": 31,
+          "text": "SEASONAL WARDROBE ESSENTIALS"
+        },
+        {
+          "role": "cta",
+          "order": 32,
+          "text": "WINTER ESSENTIALS FOR LITTLE BOSSES",
+          "href": "https://www.hugoboss.com/us/boss-kids/"
+        },
+        {
+          "role": "cta",
+          "order": 33,
+          "text": "BOSS BY BECKHAM",
+          "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/beckham-x-boss-campaign/"
+        },
+        {
+          "role": "cta",
+          "order": 34,
+          "text": "BOSS PERFORMANCE",
+          "href": "https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-performance/"
+        },
+        {
+          "role": "cta",
+          "order": 35,
+          "text": "PORSCHE x BOSS",
+          "href": "https://www.hugoboss.com/us/boss-porsche/"
+        },
+        {
+          "role": "cta",
+          "order": 36,
+          "text": "BOSS MEN'S BRAND LINES",
+          "href": "https://www.hugoboss.com/us/all-brands/boss-brandlines/"
+        },
+        {
+          "role": "cta",
+          "order": 37,
+          "text": "BOSS WOMEN'S BRAND LINES",
+          "href": "https://www.hugoboss.com/us/boss-brandlines-women/"
+        }
+      ],
+      "imgCount": 10,
+      "editableTexts": 2,
+      "repeats": [
+        {
+          "unitSelector": "LI.hb-stories__item",
+          "count": 10,
+          "unit": {
+            "headings": 0,
+            "ctas": 0,
+            "imgs": 2,
+            "textRuns": 1
+          },
+          "uniform": false
+        }
+      ]
+    },
+    {
+      "section": "hb-textsec",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "the hugo boss brands"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "A century ago, HUGO BOSS began in Germany as a small factory and grew into a global fashion icon. Today, it offers two brands: . BOSS is known for tailoring excellence, offering suits, smart casual wear, such as and , and refined accessories, blending timeless elegance with modern touches."
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "BOSS and HUGO"
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "men's jeans",
+          "href": "https://www.hugoboss.com/us/men-jeans/"
+        },
+        {
+          "role": "cta",
+          "order": 4,
+          "text": "women's blouses",
+          "href": "https://www.hugoboss.com/us/women-blouses/"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "HUGO, launched in the 1990s, embraces self-expression with fashion-forward pieces, vibrant colors, and innovative cuts, appealing to a trend-conscious audience. Together, BOSS and HUGO balance , ensuring . Discover timeless, confident style from BOSS and HUGO."
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "tradition and innovation"
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "quality craftsmanship"
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 2,
+      "repeats": [
+        {
+          "unitSelector": "P.",
+          "count": 2,
+          "unit": {
+            "headings": 0,
+            "ctas": 2,
+            "imgs": 0,
+            "textRuns": 3
+          },
+          "uniform": false
+        }
+      ]
+    }
+  ]
+}

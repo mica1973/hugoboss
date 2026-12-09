@@ -1,0 +1,1821 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-09T04:20:54.074Z",
+  "input": "stardust/current/_dynamics.json",
+  "target": "https://main--72329309--aemcoder.aem.page",
+  "migrated": "stardust/migrated",
+  "knowledge": null,
+  "chrome": null
+ },
+ "rows": [
+  {
+   "id": "a-experimentation-a-b-personalisation",
+   "class": "A",
+   "feature": "experimentation: A/B / personalisation",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "cdn.dynamicyield.com",
+    "st.dynamicyield.com",
+    "cdn-eu.dynamicyield.com",
+    "async-px.dynamicyield.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which experiments move to the new host"
+  },
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "www.google.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-accdn-lpsnmedia-net",
+   "class": "A",
+   "feature": "unknown third-party host accdn.lpsnmedia.net",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "accdn.lpsnmedia.net"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-post-6iu4znsv-gfgpwpu-tpitjf8-kb-yebu8w8wl",
+   "class": "A",
+   "feature": "first-party API POST /6iu4znsV/GfgpwPU/TpitJf8/KB/YEbu8w8wLV2DhbiG/bBJnKQVZfQ/KDB7/eGt2V3o",
+   "pages": 2,
+   "probed": 2,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "POST /6iu4znsV/GfgpwPU/TpitJf8/KB/YEbu8w8wLV2DhbiG/bBJnKQVZfQ/KDB7/eGt2V3o → 201"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "a-unknown-third-party-host-svc-prod-us-liveshopping-bambuser",
+   "class": "A",
+   "feature": "unknown third-party host svc-prod-us.liveshopping.bambuser.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "svc-prod-us.liveshopping.bambuser.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-s7mbrstream-g1-scene7-com",
+   "class": "A",
+   "feature": "unknown third-party host s7mbrstream-g1.scene7.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "s7mbrstream-g1.scene7.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn0-forter-com",
+   "class": "A",
+   "feature": "unknown third-party host cdn0.forter.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "cdn0.forter.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-data-cdnbasket-net",
+   "class": "A",
+   "feature": "unknown third-party host data.cdnbasket.net",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data.cdnbasket.net"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-page-cdnbasket-net",
+   "class": "A",
+   "feature": "unknown third-party host page.cdnbasket.net",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "page.cdnbasket.net"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-view-cdnbasket-net",
+   "class": "A",
+   "feature": "unknown third-party host view.cdnbasket.net",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "view.cdnbasket.net"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-1edaf30b5b1c4ed98e8ce585dfdea781-",
+   "class": "A",
+   "feature": "unknown third-party host 1edaf30b5b1c4ed98e8ce585dfdea781-3b6fecf18f31.cdn.forter.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "1edaf30b5b1c4ed98e8ce585dfdea781-3b6fecf18f31.cdn.forter.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-adservice-google-com",
+   "class": "A",
+   "feature": "unknown third-party host adservice.google.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "adservice.google.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-pd-cdnwidget-com",
+   "class": "A",
+   "feature": "unknown third-party host pd.cdnwidget.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "pd.cdnwidget.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-cdnwidget-com",
+   "class": "A",
+   "feature": "unknown third-party host ids.cdnwidget.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "ids.cdnwidget.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-us-site-en-u",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-US-Site/en_US/Wishlist-GetSerializedWishlist",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /on/demandware.store/Sites-US-Site/en_US/Wishlist-GetSerializedWishlist → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-post-on-demandware-store-sites-us-site-en-",
+   "class": "A",
+   "feature": "first-party API POST /on/demandware.store/Sites-US-Site/en_US/Privacy-SalesforceTracking",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "POST /on/demandware.store/Sites-US-Site/en_US/Privacy-SalesforceTracking?format → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-us-site-en-u",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-US-Site/en_US/Cart-GetSerializedCart",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /on/demandware.store/Sites-US-Site/en_US/Cart-GetSerializedCart → 200"
+   ],
+   "pattern": "decided-out",
+   "disposition": "data-fed",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "none (session-bound off-origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-unknown-third-party-host-direct-dy-api-eu",
+   "class": "A",
+   "feature": "unknown third-party host direct.dy-api.eu",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "direct.dy-api.eu"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-widget-fitanalytics-com",
+   "class": "A",
+   "feature": "unknown third-party host widget.fitanalytics.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "widget.fitanalytics.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-tr-snapchat-com",
+   "class": "A",
+   "feature": "unknown third-party host tr.snapchat.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tr.snapchat.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-sessions-fitanalytics-com",
+   "class": "A",
+   "feature": "unknown third-party host sessions.fitanalytics.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "sessions.fitanalytics.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-de-site-de-d",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-DE-Site/de_DE/Cart-GetSerializedCart",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 99,
+    "of": 100
+   },
+   "evidence": [
+    "GET /on/demandware.store/Sites-DE-Site/de_DE/Cart-GetSerializedCart → 200"
+   ],
+   "pattern": "decided-out",
+   "disposition": "data-fed",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "none (session-bound off-origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-de-site-de-d",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-DE-Site/de_DE/Wishlist-GetSerializedWishlist",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 99,
+    "of": 100
+   },
+   "evidence": [
+    "GET /on/demandware.store/Sites-DE-Site/de_DE/Wishlist-GetSerializedWishlist → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-de-v-api-gial",
+   "class": "A",
+   "feature": "first-party API GET /de/v/api/gial",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 99,
+    "of": 100
+   },
+   "evidence": [
+    "GET /de/v/api/gial?relevantSize,smartSize,st → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-post-on-demandware-store-sites-de-site-de-",
+   "class": "A",
+   "feature": "first-party API POST /on/demandware.store/Sites-DE-Site/de_DE/Privacy-SalesforceTracking",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 3,
+    "of": 100
+   },
+   "evidence": [
+    "POST /on/demandware.store/Sites-DE-Site/de_DE/Privacy-SalesforceTracking?format → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-de-site-de-d",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-DE-Site/de_DE/FitAnalytics-GenerateToken",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 74,
+    "of": 100
+   },
+   "evidence": [
+    "GET /on/demandware.store/Sites-DE-Site/de_DE/FitAnalytics-GenerateToken → 201"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-newsletter-logged-in-overlay-hide",
+   "class": "CR",
+   "feature": "client-rendered slot js-newsletter-logged-in-overlay hide-s",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "News from BOSS and HUGO To receive newsletters and exclusive",
+    "NEWS VON BOSS UND HUGO Passe deine Konfiguration unter MEINE"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-aem-slotcontent",
+   "class": "CR",
+   "feature": "client-rendered slot js-aem-slotcontent",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "FURTHER REDUCTIONSUp to 40% offin store & online Shop Men Sh",
+    "TOP CATEGORIES MEN'S POLOS MEN'S SHIRTS MEN'S KNITWEAR MEN'S",
+    "/* #HUG-26185 - hide sub navigation */ .secondary-nav { disp",
+    "Kleidung Strick Jacken & Mäntel Hosen Accessoires"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-body-en-us-is-home",
+   "class": "CR",
+   "feature": "client-rendered slot body en_US is-home",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Member Saleclose promotional bannerFURTHER REDUCTIONS | Up t"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-dchimageitem-dch-video-item-dch-vide",
+   "class": "CR",
+   "feature": "client-rendered slot dchimageitem dch-video-item dch-video-item__dynamicMediaPlayer-lite",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "0:000:00 / 0:05AUDIOdefaultEmail LinkWrong email addressPrim",
+    "0:000:00 / 0:08Email LinkWrong email addressPrimary Email Ad"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-s7container",
+   "class": "CR",
+   "feature": "client-rendered slot s7container",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-component=Container"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-s7controlbar",
+   "class": "CR",
+   "feature": "client-rendered slot s7controlbar",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-component=ControlBar"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-s7emaildialog",
+   "class": "CR",
+   "feature": "client-rendered slot s7emaildialog",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-component=EmailDialog"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-s7embeddialog",
+   "class": "CR",
+   "feature": "client-rendered slot s7embeddialog",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-component=EmbedDialog"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-s7linkdialog",
+   "class": "CR",
+   "feature": "client-rendered slot s7linkdialog",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-component=LinkDialog"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-de-de-product-list-page-cgid30885",
+   "class": "CR",
+   "feature": "client-rendered slot de_DE product-list-page cgid30885",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "icon_tiktokicon_tiktokicon_tiktok <div class=\"browser-compat"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-full-width-wrapper-js-pdp-via-ajax",
+   "class": "CR",
+   "feature": "client-rendered slot full-width-wrapper js-pdp-via-ajax",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "/* #HUG-26185 - hide sub navigation */ .secondary-nav { disp"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-cat-banner-content-slot",
+   "class": "CR",
+   "feature": "client-rendered slot js-cat-banner-content-slot",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Kleidung Strick Jacken & Mäntel Hosen Accessoires"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-search-result-js-search-result-conta",
+   "class": "CR",
+   "feature": "client-rendered slot search-result js-search-result-container dychoose-initialized",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-url-parameters=prefn1=refinementColor&prefv1=Schwarz&cgid=30885"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-fade-out-slider-fade-out-slider",
+   "class": "CR",
+   "feature": "client-rendered slot js-fade-out-slider fade-out-slider",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Breadcrumb überspringen Shop | Herren | Neuheiten | Alle Neu",
+    "Slideshow-Navigation überspringen Alle Neuheiten"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-search-result-options-headline-se",
+   "class": "CR",
+   "feature": "client-rendered slot js-search-result-options__headline search-result-options__headline ",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Alle Neuheiten für Herren Schwarz"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-secondary-nav-wrapper-secondary-n",
+   "class": "CR",
+   "feature": "client-rendered slot js-secondary-nav__wrapper secondary-nav__wrapper fade-out-slider-wrapper",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Slideshow-Navigation überspringen Alle Neuheiten"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-search-result-options-outer-js-searc",
+   "class": "CR",
+   "feature": "client-rendered slot search-result-options__outer js-search-result-options__outer search-result-options__outer--scrolling-down",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Filtern & sortieren (1)"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "f-form-bx-form-3367386-step-1-third-party-api-bounceexchange",
+   "class": "F",
+   "feature": "form \"bx-form-3367386-step-1\" → third-party api.bounceexchange.com (2 fields)",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "email:email,text:carb-trap",
+    "campaign_id,SOURCE,zip,country"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-bx-form-3367386-step-2-third-party-api-bounceexchange",
+   "class": "F",
+   "feature": "form \"bx-form-3367386-step-2\" → third-party api.bounceexchange.com (3 fields)",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tel:phone_number,text:sms-optin,text:carb-trap",
+    "campaign_id"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-bx-form-3367468-step-1-third-party-api-bounceexchange",
+   "class": "F",
+   "feature": "form \"bx-form-3367468-step-1\" → third-party api.bounceexchange.com (2 fields)",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "email:email,text:carb-trap",
+    "campaign_id,SOURCE,zip,country"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-bx-form-3367468-step-2-third-party-api-bounceexchange",
+   "class": "F",
+   "feature": "form \"bx-form-3367468-step-2\" → third-party api.bounceexchange.com (3 fields)",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tel:phone_number,text:sms-optin,text:carb-trap",
+    "campaign_id"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "i18n-locale-variants-x-default-en-al-en-dz-en-ad-en-au-de-at",
+   "class": "I18N",
+   "feature": "locale variants x-default,en-al,en-dz,en-ad,en-au,de-at,en-bh,nl-be,fr-be,en-bg,en-hr,en-cy,en-cz,da-dk,en-dk,en-eg,en-ee,en-fi,fr-fr,de-de,en-gr,en-hk,en-hu,en-in,en-id,en-ie,en-il,it-it,ja-jp,en-kw,en-lv,en-lt,en-lu,en-mo,en-my,en-mt,en-mu,en-mc,en-me,en-ma,nl-nl,en-nz,en-ng,en-no,en-om,en-ph,pl-pl,en-pl,pt-pt,en-pt,en-qa,en-mk,en-ro,en-sa,en-rs,en-sg,en-sk,en-si,en-za,ko-kr,es-es,sv-se,en-se,de-ch,fr-ch,en-tw,en-th,en-tn,en-tr,en-ua,en-gb,en-vn,en-ca,fr-ca,es-mx,en-us",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Login-Logout",
+    "https://group.hugoboss.com/en/investors",
+    "https://group.hugoboss.com/en/responsibility"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees",
+   "alreadyDelivered": "output already carries \"https://group.hugoboss.com/en/responsibi\""
+  },
+  {
+   "id": "i18n-locale-variants-x-default-en-al-en-dz-en-ad-en-au-de-at",
+   "class": "I18N",
+   "feature": "locale variants x-default,en-al,en-dz,en-ad,en-au,de-at,en-bh,nl-be,fr-be,en-bg,en-ca,fr-ca,en-hr,en-cy,en-cz,da-dk,en-dk,en-eg,en-ee,en-fi,fr-fr,de-de,en-gr,en-hk,en-hu,en-in,en-id,en-ie,en-il,it-it,ja-jp,en-kw,en-lv,en-lt,en-lu,en-mo,en-my,en-mt,en-mu,es-mx,en-mc,en-me,en-ma,nl-nl,en-nz,en-ng,en-no,en-om,en-ph,pl-pl,en-pl,pt-pt,en-pt,en-qa,en-mk,en-ro,en-sa,en-rs,en-sg,en-sk,en-si,en-za,ko-kr,es-es,sv-se,en-se,de-ch,fr-ch,en-tw,en-th,en-tn,en-tr,en-ua,en-gb,en-us,en-vn",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Login-Logout",
+    "https://group.hugoboss.com/en/responsibility/we-vision-strategy/hugo-boss-foundation?=",
+    "https://apps.apple.com/dk/app/hugo-boss/id336828564"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees",
+   "alreadyDelivered": "output already carries \"https://group.hugoboss.com/en/responsibi\""
+  },
+  {
+   "id": "m-modal-trigger-newsletter-logged-in-overlay-button-target-o",
+   "class": "M",
+   "feature": "modal trigger newsletter__logged-in-overlay-button → target outside DOM at capture",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "https://www.hugoboss.com/us/preferences",
+    "https://www.hugoboss.com/de/preferences"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none"
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-menu-content-button-content",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup → menu:content/button:content",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "640x480"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "delivered-by-capture",
+   "phase": "interactive",
+   "decision": "none",
+   "alreadyDelivered": "output already carries \"640x480\""
+  },
+  {
+   "id": "m-modal-trigger-s7dialogaddemailbutton-button-content",
+   "class": "M",
+   "feature": "modal trigger s7dialogaddemailbutton → button:content",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Add Another Email Address"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "delivered-by-capture",
+   "phase": "interactive",
+   "decision": "none",
+   "alreadyDelivered": "output already carries \"Add Another Email Address\""
+  },
+  {
+   "id": "m-modal-trigger-s7dialogcancelbutton-chrome-only-button-cont",
+   "class": "M",
+   "feature": "modal trigger s7dialogcancelbutton (chrome only) → button:content",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Cancel"
+   ],
+   "pattern": "chrome-interaction",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none (the header contract is the spec)"
+  },
+  {
+   "id": "m-modal-trigger-s7dialogactionbutton-chrome-only-button-cont",
+   "class": "M",
+   "feature": "modal trigger s7dialogactionbutton (chrome only) → button:content",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "Send Email",
+    "Select All"
+   ],
+   "pattern": "chrome-interaction",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "delivered-by-capture",
+   "phase": "interactive",
+   "decision": "none (the header contract is the spec)",
+   "alreadyDelivered": "output already carries \"Send Email\""
+  },
+  {
+   "id": "m-modal-trigger-lpmoverlay-button-content",
+   "class": "M",
+   "feature": "modal trigger LPMoverlay → button:content",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none"
+  },
+  {
+   "id": "s-site-search-form-us-search",
+   "class": "S",
+   "feature": "site search form → /us/search",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 0,
+    "of": 100
+   },
+   "evidence": [
+    "text:q,text:search-header__suggestion"
+   ],
+   "pattern": "search-index-backed",
+   "disposition": "index-backed",
+   "target": "widget",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "search",
+   "decision": "none (corpus = the migrated pages; second corpora stay out)"
+  },
+  {
+   "id": "s-site-search-form-de-search",
+   "class": "S",
+   "feature": "site search form → /de/search",
+   "pages": 1,
+   "probed": 2,
+   "reach": {
+    "pages": 0,
+    "of": 100
+   },
+   "evidence": [
+    "text:q,text:search-header__suggestion"
+   ],
+   "pattern": "search-index-backed",
+   "disposition": "index-backed",
+   "target": "widget",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "search",
+   "decision": "none (corpus = the migrated pages; second corpora stay out)"
+  },
+  {
+   "id": "t-consent-usercentrics",
+   "class": "T",
+   "feature": "consent: Usercentrics",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "app.usercentrics.eu",
+    "api.usercentrics.eu",
+    "uct.service.usercentrics.eu",
+    "consent-api.service.consent.usercentrics.eu"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "CMP domain script reuse on the new host"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-cquotient-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.cquotient.com",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "cdn.cquotient.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "connect.facebook.net",
+    "8811833.fls.doubleclick.net",
+    "bat.bing.com",
+    "ad.doubleclick.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-tag-manager-tealium",
+   "class": "T",
+   "feature": "tag manager: Tealium",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tags.tiqcdn.com",
+    "collect-us-west-2.tealiumiq.com",
+    "visitor-service-us-west-2.tealiumiq.com",
+    "collect-eu-west-1.tealiumiq.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-sc-static-net",
+   "class": "T",
+   "feature": "unknown third-party host sc-static.net",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "sc-static.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-analytics-session-replay",
+   "class": "T",
+   "feature": "analytics: session replay",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "t.contentsquare.net",
+    "c.contentsquare.net",
+    "k-aeu1.contentsquare.net",
+    "srm.ba.contentsquare.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-chat-live-chat-widget",
+   "class": "T",
+   "feature": "chat: live chat widget",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "lptag.liveperson.net",
+    "va.v.liveperson.net",
+    "euwe1.idp.liveperson.net",
+    "lo.v.liveperson.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-pixel-tapad-com",
+   "class": "T",
+   "feature": "unknown third-party host pixel.tapad.com",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "pixel.tapad.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-www-facebook-com",
+   "class": "T",
+   "feature": "unknown third-party host www.facebook.com",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "www.facebook.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids",
+   "alreadyDelivered": "output already carries \"www.facebook.com\""
+  },
+  {
+   "id": "t-unknown-third-party-host-lpcdn-lpsnmedia-net",
+   "class": "T",
+   "feature": "unknown third-party host lpcdn.lpsnmedia.net",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "lpcdn.lpsnmedia.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-tr6-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr6.snapchat.com",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tr6.snapchat.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "www.google-analytics.com",
+    "www.googleadservices.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-third-party-mount-div-data-widgetclass-tag-manager-injecte",
+   "class": "T",
+   "feature": "third-party mount <div data-widgetclass> (tag-manager-injected widget)",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-widgetclass data-privacy-url data-imprint-url data-language-code data-terms-and-condition",
+    "data-widgetclass",
+    "data-widgetclass data-as-click",
+    "data-widgetclass data-maximum-notifications-per-session"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-credential",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "vendor account ids stay the owner's"
+  },
+  {
+   "id": "t-third-party-mount-div-data-trackingpos-tag-manager-injecte",
+   "class": "T",
+   "feature": "third-party mount <div data-trackingpos> (tag-manager-injected widget)",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-trackingpos data-as-promotion data-widgetclass"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-credential",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "vendor account ids stay the owner's"
+  },
+  {
+   "id": "t-third-party-mount-div-data-as-promotion-tag-manager-inject",
+   "class": "T",
+   "feature": "third-party mount <div data-as-promotion> (tag-manager-injected widget)",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-as-promotion data-widgetclass"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-credential",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "vendor account ids stay the owner's"
+  },
+  {
+   "id": "t-unknown-third-party-host-lcx-embed-bambuser-com",
+   "class": "T",
+   "feature": "unknown third-party host lcx-embed.bambuser.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "lcx-embed.bambuser.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-a42cdn-usablenet-com",
+   "class": "T",
+   "feature": "unknown third-party host a42cdn.usablenet.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "a42cdn.usablenet.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-tag-rmp-rakuten-com",
+   "class": "T",
+   "feature": "unknown third-party host tag.rmp.rakuten.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tag.rmp.rakuten.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-3b6fecf18f31-cdn4-forter-com",
+   "class": "T",
+   "feature": "unknown third-party host 3b6fecf18f31.cdn4.forter.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "3b6fecf18f31.cdn4.forter.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-tag-bounceexchange-com",
+   "class": "T",
+   "feature": "unknown third-party host tag.bounceexchange.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tag.bounceexchange.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-tr-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr.snapchat.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "tr.snapchat.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-www-upsellit-com",
+   "class": "T",
+   "feature": "unknown third-party host www.upsellit.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "www.upsellit.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn3-forter-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn3.forter.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "cdn3.forter.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-assets-bounceexchange-com",
+   "class": "T",
+   "feature": "unknown third-party host assets.bounceexchange.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "assets.bounceexchange.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn6-forter-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn6.forter.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "cdn6.forter.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-pix-cdnwidget-com",
+   "class": "T",
+   "feature": "unknown third-party host pix.cdnwidget.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "pix.cdnwidget.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-idr-cdnwidget-com",
+   "class": "T",
+   "feature": "unknown third-party host idr.cdnwidget.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "idr.cdnwidget.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-pippio-com",
+   "class": "T",
+   "feature": "unknown third-party host pippio.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "pippio.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-events-bouncex-net",
+   "class": "T",
+   "feature": "unknown third-party host events.bouncex.net",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "events.bouncex.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-third-party-mount-div-data-motionbreakpoints-tag-manager-i",
+   "class": "T",
+   "feature": "third-party mount <div data-motionbreakpoints> (tag-manager-injected widget)",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-motionbreakpoints data-trackingpos data-as-promotion data-widgetclass data-motionbreakpoints-initialized"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-credential",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "vendor account ids stay the owner's"
+  },
+  {
+   "id": "t-third-party-mount-div-data-as-click-tag-manager-injected-w",
+   "class": "T",
+   "feature": "third-party mount <div data-as-click> (tag-manager-injected widget)",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "data-as-click data-widgetclass data-is-external data-countryredirectbuttonurl"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-credential",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "vendor account ids stay the owner's"
+  },
+  {
+   "id": "t-unknown-third-party-host-c-bing-com",
+   "class": "T",
+   "feature": "unknown third-party host c.bing.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "c.bing.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-analytics-ipv6-tiktokw-us",
+   "class": "T",
+   "feature": "unknown third-party host analytics-ipv6.tiktokw.us",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "analytics-ipv6.tiktokw.us"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-metrics-fitanalytics-com",
+   "class": "T",
+   "feature": "unknown third-party host metrics.fitanalytics.com",
+   "pages": 1,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "metrics.fitanalytics.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "0×0"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "resolve the runtime src from a rendered capture"
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [
+    "https://www.hugoboss.com/us/sale-men-accessories/",
+    "https://www.hugoboss.com/us/sale-women-accessories/",
+    "https://www.hugoboss.com/us/men-new-arrivals-accessoires/",
+    "https://www.hugoboss.com/us/men-accessories/"
+   ],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-0",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 0)",
+   "pages": 2,
+   "probed": 2,
+   "reach": null,
+   "evidence": [],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  }
+ ]
+}

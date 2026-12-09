@@ -1,0 +1,11 @@
+{
+  "/de/herren-anzuege-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:24:59.372Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

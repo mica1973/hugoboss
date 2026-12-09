@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_beige/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-beige",
+    "capturedAt": "2026-12-09T12:31:01.573Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 5.02,
+    "variableRows": 2472,
+    "maskArg": "2932:2376,5332:96"
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-beige/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:31:43.566Z"
+}

@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_blau/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-au-men-all-new-arrivals-blau",
+    "capturedAt": "2026-12-09T13:13:20.393Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-au-men-all-new-arrivals-blau/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T13:14:03.186Z"
+}

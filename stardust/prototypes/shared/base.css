@@ -1,0 +1,56 @@
+/* HUGO BOSS replica — shared base layer (fonts, tokens, reset).
+   Values lifted from the source stylesheets (core.css) and measured computed styles.
+   Reused by every archetype prototype: import before chrome.css and the page CSS. */
+
+/* AvertaPE — self-hosted captured faces (proprietary: deploy licensing alert applies). */
+@font-face { font-family: AvertaPE; src: url("../assets/fonts/AvertaPE-Light.woff2") format("woff2"); font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: AvertaPE; src: url("../assets/fonts/AvertaPE-Light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: AvertaPE; src: url("../assets/fonts/AvertaPE-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: AvertaPE; src: url("../assets/fonts/AvertaPE-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: AvertaPE; src: url("../assets/fonts/AvertaPE-Extrabold.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+
+:root {
+  --hb-font: AvertaPE, sans-serif;
+  --hb-black: #000;
+  --hb-white: #fff;
+  --hb-page-bg: #f9f9f9;          /* body / .product-list-page */
+  --hb-grey-text: #4a4a4a;        /* inactive tabs, copyright */
+  --hb-grey-copy: #666;           /* footer teaser copy */
+  --hb-grey-line: #b2b2b2;        /* secondary-nav line */
+  --hb-grey-border: #d7d7d7;
+  --hb-header-bg: rgba(237, 237, 237, .8);
+  --hb-footer-bg: #f6f6f6;
+  --hb-footer-legal-bg: #f0f0f0;
+  --hb-footer-dark: #1c1c1c;
+  --hb-flyout-bg: #f9f9f9;
+  --hb-flyout-side-bg: #f2f2f2;
+  --hb-boss-orange: #f26a1b;
+  --hb-gutter: 16px;              /* < 1280px */
+  --hb-radius: 8px;
+}
+@media (min-width: 1280px) {
+  :root { --hb-gutter: 32px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-family: var(--hb-font); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0; border: 0;
+  font-family: var(--hb-font); font-size: 16px; color: var(--hb-black);
+  background-color: var(--hb-page-bg);
+  max-width: 100%; overflow-x: hidden;
+}
+@media (min-width: 768px) { body { overflow-y: scroll; } }
+h1, h2, h3, h4, p, ul, ol, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
+img { display: block; max-width: 100%; }
+svg { display: block; }
+.hb-visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; padding: 0; margin: -1px;
+}
+.hb-hidden { display: none !important; }
+.hb-skiplink { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.hb-skiplink:focus-within { left: 16px; top: 8px; z-index: 1000; width: auto; height: auto; background: #fff; padding: 8px; }

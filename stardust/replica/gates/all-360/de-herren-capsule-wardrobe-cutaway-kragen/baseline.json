@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:27:39.221Z",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/",
+  "width": 360,
+  "vh": 900,
+  "height": 4753,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 34,
+    "intervals": 14,
+    "chains": 20,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4753,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4753,
+    4753
+  ],
+  "noiseFloor": 0.19,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 172,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 2952,
+      "h": 96,
+      "pct": 4.9
+    },
+    {
+      "y": 3092,
+      "h": 136,
+      "pct": 6.5
+    }
+  ],
+  "variableShare": 5.64,
+  "maskArg": "172:36,2952:96,3092:136",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:28:09.363Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

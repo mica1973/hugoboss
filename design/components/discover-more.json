@@ -1,0 +1,36 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "discover-more",
+  "title": "Discover more links",
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".discover-more-container .default-content-wrapper h2",
+      "description": "Default-content head"
+    },
+    {
+      "part": "list",
+      "selector": ".discover-more-list",
+      "description": "Column list (4 rows, 35% columns at 1280px+)"
+    },
+    {
+      "part": "link",
+      "selector": ".discover-more-list li",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "links",
+      "type": "list",
+      "part": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

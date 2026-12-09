@@ -1,0 +1,6429 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-09T12:46:59.593Z",
+  "width": 1440,
+  "variable": [
+   "#verbolia-linking",
+   ".recommendationwrapper.more-products-content--visible",
+   ".simplepagination"
+  ],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.hugoboss.com/de/herren-mix-match_pink/",
+  "at": "2026-12-09T12:46:59.438Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3485,
+  "root": null,
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "p > b > a.dch-links-item.dch-links-item--released",
+    "x": 581,
+    "y": 13,
+    "w": 302,
+    "h": 18,
+    "text": "verlängerte rückgabefrist von bis zu 60 tagen",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "section#0EE48AB998CAD3D3D8C84DB834411B04 > div.dch-topbanner__button-wrapper > button.dch-topbanner__play_button",
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 46,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.main-header__inner > div.main-header__logo-wrapper > a.main-header__logo-link.js-main-header__logo-link",
+    "x": 40,
+    "y": 75,
+    "w": 166,
+    "h": 64,
+    "text": "",
+    "href": "/de/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.main-header__nav-list > li.main-header__nav-item.js-main-header__nav-item > a.main-header__nav-link.font--copy2",
+    "x": 278,
+    "y": 75,
+    "w": 154,
+    "h": 64,
+    "text": "member sale",
+    "href": "/de/member-early-access/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.main-header__nav-list > li.main-header__nav-item.js-main-header__nav-item > a.main-header__nav-link.font--copy2",
+    "x": 432,
+    "y": 75,
+    "w": 112,
+    "h": 64,
+    "text": "herren",
+    "href": "/de/herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.main-header__nav-list > li.main-header__nav-item.js-main-header__nav-item > a.main-header__nav-link.font--copy2",
+    "x": 544,
+    "y": 75,
+    "w": 115,
+    "h": 64,
+    "text": "damen",
+    "href": "/de/damen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.main-header__nav-list > li.main-header__nav-item.js-main-header__nav-item > a.main-header__nav-link.font--copy2",
+    "x": 659,
+    "y": 75,
+    "w": 111,
+    "h": 64,
+    "text": "kinder",
+    "href": "/de/kindermode-jungen-maedchen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.main-header__nav-list > li.main-header__nav-item.js-main-header__nav-item > a.main-header__nav-link.font--copy2",
+    "x": 770,
+    "y": 75,
+    "w": 139,
+    "h": 64,
+    "text": "geschenke",
+    "href": "/de/geschenkideen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.main-header__nav-list > li.main-header__nav-item.js-main-header__nav-item > a.main-header__nav-link.font--copy2",
+    "x": 909,
+    "y": 75,
+    "w": 136,
+    "h": 64,
+    "text": "entdecken",
+    "href": "/de/alle-marken/entdecken/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item.header-icon-nav__item--search > button.header-icon-nav__button",
+    "x": 1182,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "suchen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item.header-icon-nav__item--desktop > a.header-icon-nav__button.js-logged-in",
+    "x": 1234,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "anmelden oder registrieren",
+    "href": "/de/account"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item.header-icon-nav__item--desktop > a.header-icon-nav__button.js-analytics--wishlistIcon",
+    "x": 1286,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "wunschliste",
+    "href": "/de/wishlist"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item > a.header-icon-nav__button.js--current-cart",
+    "x": 1338,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "warenkorb & kasse",
+    "href": "/de/cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dy_unit.dy_smart_object_3225358 > div#dy_service_window-106389590 > button.dy_service_window-btn.dy_service_window-btn--animate",
+    "x": 1362,
+    "y": 828,
+    "w": 44,
+    "h": 44,
+    "text": "ask hugo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 32,
+    "y": 171,
+    "w": 33,
+    "h": 21,
+    "text": "shop",
+    "href": "/de/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 89,
+    "y": 171,
+    "w": 43,
+    "h": 21,
+    "text": "herren",
+    "href": "/de/herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 156,
+    "y": 171,
+    "w": 57,
+    "h": 21,
+    "text": "kleidung",
+    "href": "/de/herren-alle-kategorien/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 236,
+    "y": 171,
+    "w": 48,
+    "h": 21,
+    "text": "anzüge",
+    "href": "/de/herren-anzuege/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "li.breadcrumb__item > span.breadcrumb__content-item > span.breadcrumb__title.breadcrumb__title--no-underline",
+    "x": 308,
+    "y": 171,
+    "w": 121,
+    "h": 21,
+    "text": "Baukasten-Anzüge"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#primary > div.search-result.js-search-result-container > h1.js-search-result-options__headline.search-result-options__headline",
+    "x": 0,
+    "y": 216,
+    "w": 1440,
+    "h": 62,
+    "level": 1,
+    "text": "baukasten-anzüge für herren pink"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result.js-search-result-container > h1.js-search-result-options__headline.search-result-options__headline > span.search-result-options__headline-filter-text.font--copy2",
+    "x": 32,
+    "y": 248,
+    "w": 1376,
+    "h": 30,
+    "text": "Pink"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item.secondary-nav__item--active",
+    "x": 32,
+    "y": 310,
+    "w": 122,
+    "h": 26,
+    "text": "baukasten-anzüge",
+    "href": "/de/herren-mix-match/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 178,
+    "y": 310,
+    "w": 108,
+    "h": 26,
+    "text": "business-anzüge",
+    "href": "/de/herren-business-anzuege/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 310,
+    "y": 310,
+    "w": 109,
+    "h": 26,
+    "text": "hochzeitsanzüge",
+    "href": "/de/herren-hochzeitsanzuege/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 443,
+    "y": 310,
+    "w": 62,
+    "h": 26,
+    "text": "smokings",
+    "href": "/de/herren-smokings/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 529,
+    "y": 310,
+    "w": 58,
+    "h": 26,
+    "text": "dreiteiler",
+    "href": "/de/herren-dreiteiler/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 611,
+    "y": 310,
+    "w": 68,
+    "h": 26,
+    "text": "boss one",
+    "href": "/de/alle-marken/herren/kleidung/anzuege/boss-one/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 702,
+    "y": 310,
+    "w": 136,
+    "h": 26,
+    "text": "performance-anzüge",
+    "href": "/de/herren-performance-anzuege/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 862,
+    "y": 310,
+    "w": 48,
+    "h": 26,
+    "text": "anzüge",
+    "href": "/de/herren-anzuege/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result-options__container.js-search-result-options__container > div.search-result-options__filter-control.search-result-options__filter-control--is-hidden > button.js-open-refinements-button.search-result-options__filter-button",
+    "x": 32,
+    "y": 356,
+    "w": 216,
+    "h": 20,
+    "text": "filtern & sortieren (1)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result__refinements.js-search-result-refinements > div.search-result__refinement-tags > a.search-result__refinement-tag.js-clear-refinement",
+    "x": 32,
+    "y": 405,
+    "w": 79,
+    "h": 32,
+    "text": "pink",
+    "href": "/de/herren-mix-match/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result.js-search-result-container > div.search-result__refinements.js-search-result-refinements > a.search-result__refinement-clear-all.js-search-refinebar__refinement__clearall__link",
+    "x": 119,
+    "y": 404,
+    "w": 172,
+    "h": 34,
+    "text": "filter zurücksetzen",
+    "href": "/de/herren-mix-match/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 32,
+    "y": 462,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit blazer aus stretch-gewebe, dunkelrosa",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 32,
+    "y": 462,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit blazer aus stretch-gewebe, dunkelrosa",
+    "file": "hbeu50544622_654_350"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 363,
+    "y": 462,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit blazer aus stretch-gewebe, dunkelrosa",
+    "file": "hbeu50544622_654_300"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 315,
+    "y": 474,
+    "w": 36,
+    "h": 36,
+    "text": "zur wunschliste hinzufügen: modern-fit blazer aus stretch-gewebe"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 64,
+    "y": 1001,
+    "w": 267,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__gallery-wrapper > div.product-tile-plp__flags-wrapper.js-product-tile-plp__flags-wrapper > div.product-tile-plp__flag.font--small",
+    "x": 32,
+    "y": 478,
+    "w": 89,
+    "h": 23,
+    "text": "Mix & Match"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 32,
+    "y": 962,
+    "w": 331,
+    "h": 34,
+    "text": "modern-fit blazer aus stretch-gewebe",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_654.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 32,
+    "y": 1004,
+    "w": 54,
+    "h": 18,
+    "text": "279,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 32,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "dunkelrosa",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 35,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "dunkelrosa",
+    "file": "hbeu50544622_654_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 62,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "braun",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_903.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 65,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "braun",
+    "file": "hbeu50544622_903_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 92,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "beige",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_928.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 95,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "beige",
+    "file": "hbeu50544622_928_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 381,
+    "y": 462,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit hose, dunkelrosa",
+    "href": "/de/modern-fit-hose/hbeu50538671_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 381,
+    "y": 462,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit hose, dunkelrosa",
+    "file": "hbeu50538671_654_350"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 711,
+    "y": 462,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit hose, dunkelrosa",
+    "file": "hbeu50538671_654_300"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 663,
+    "y": 474,
+    "w": 36,
+    "h": 36,
+    "text": "zur wunschliste hinzufügen: modern-fit hose"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 413,
+    "y": 1001,
+    "w": 267,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__gallery-wrapper > div.product-tile-plp__flags-wrapper.js-product-tile-plp__flags-wrapper > div.product-tile-plp__flag.font--small",
+    "x": 381,
+    "y": 478,
+    "w": 89,
+    "h": 23,
+    "text": "Mix & Match"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 381,
+    "y": 962,
+    "w": 331,
+    "h": 34,
+    "text": "modern-fit hose",
+    "href": "/de/modern-fit-hose/hbeu50538671_654.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 381,
+    "y": 1004,
+    "w": 48,
+    "h": 18,
+    "text": "119,95 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 381,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "dunkelrosa",
+    "href": "/de/modern-fit-hose/hbeu50538671_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 384,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "dunkelrosa",
+    "file": "hbeu50538671_654_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 411,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "dunkelbraun",
+    "href": "/de/modern-fit-hose/hbeu50538671_903.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 414,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "dunkelbraun",
+    "file": "hbeu50538671_903_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 441,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "beige",
+    "href": "/de/modern-fit-hose/hbeu50538671_928.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 444,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "beige",
+    "file": "hbeu50538671_928_SW"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.swatch-list__wrapper > div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > button#color-swatch-container-3be7045619399180a507e6c45c",
+    "x": 463,
+    "y": 1026,
+    "w": 40,
+    "h": 34,
+    "text": "+ 4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result-options__pagination-nav > nav.simplepagination > h3.simplepagination__title.mt--0",
+    "x": 416,
+    "y": 1117,
+    "w": 608,
+    "h": 20,
+    "level": 3,
+    "text": "du hast 2 von 2 produkten angesehen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.recommendations__outer > div.js-recommendationwrapper.recommendationwrapper > h3.container-headline--modified.container-headline--recommendation",
+    "x": 96,
+    "y": 1341,
+    "w": 1248,
+    "h": 32,
+    "level": 3,
+    "text": "beliebteste styles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.recommendation.widget-initialized > div.tiles-container.recommendations > button.js-slides__button--prev.productrail__button",
+    "x": 1248,
+    "y": 1333,
+    "w": 40,
+    "h": 40,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.recommendation.widget-initialized > div.tiles-container.recommendations > button.js-slides__button--next.productrail__button",
+    "x": 1304,
+    "y": 1333,
+    "w": 40,
+    "h": 40,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 96,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelblau",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_404.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 96,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelblau",
+    "file": "hbeu50576192_404_300"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 350,
+    "y": 1417,
+    "w": 34,
+    "h": 34,
+    "text": "zur wunschliste hinzufügen: zweiteiler aus schurwoll-mix"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 128,
+    "y": 1899,
+    "w": 236,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 96,
+    "y": 1860,
+    "w": 300,
+    "h": 34,
+    "text": "zweiteiler aus schurwoll-mix",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_404.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 96,
+    "y": 1901,
+    "w": 55,
+    "h": 18,
+    "text": "399,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 412,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, schwarz",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_001.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 412,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, schwarz",
+    "file": "hbeu50576192_001_300"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 666,
+    "y": 1417,
+    "w": 34,
+    "h": 34,
+    "text": "zur wunschliste hinzufügen: zweiteiler aus schurwoll-mix"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 444,
+    "y": 1899,
+    "w": 236,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 412,
+    "y": 1860,
+    "w": 300,
+    "h": 34,
+    "text": "zweiteiler aus schurwoll-mix",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_001.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 412,
+    "y": 1901,
+    "w": 55,
+    "h": 18,
+    "text": "399,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 728,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "slim-fit hose aus performance-stretch-gewebe, dunkelblau",
+    "href": "/de/slim-fit-hose-aus-performance-stretch-gewebe/hbeu50564460_404.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 728,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "slim-fit hose aus performance-stretch-gewebe, dunkelblau",
+    "file": "hbeu50564460_404_350"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 982,
+    "y": 1417,
+    "w": 34,
+    "h": 34,
+    "text": "zur wunschliste hinzufügen: slim-fit hose aus performance-stretch-gewebe"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 760,
+    "y": 1899,
+    "w": 236,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 728,
+    "y": 1860,
+    "w": 300,
+    "h": 34,
+    "text": "slim-fit hose aus performance-stretch-gewebe",
+    "href": "/de/slim-fit-hose-aus-performance-stretch-gewebe/hbeu50564460_404.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 728,
+    "y": 1901,
+    "w": 51,
+    "h": 18,
+    "text": "169,95 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__brand-and-flags > span.product-tile-plp__info-flag.font--copy4",
+    "x": 768,
+    "y": 1925,
+    "w": 88,
+    "h": 18,
+    "text": "| Mix & Match"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 1044,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "regular-fit zweiteiler aus italienischer schurwolle, dunkelblau",
+    "href": "/de/regular-fit-zweiteiler-aus-italienischer-schurwolle/hbeu50571940_404.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 1044,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "regular-fit zweiteiler aus italienischer schurwolle, dunkelb",
+    "file": "hbeu50571940_404_300"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 1298,
+    "y": 1417,
+    "w": 34,
+    "h": 34,
+    "text": "zur wunschliste hinzufügen: regular-fit zweiteiler aus italienischer schurwolle"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 1076,
+    "y": 1899,
+    "w": 236,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 1044,
+    "y": 1860,
+    "w": 300,
+    "h": 34,
+    "text": "regular-fit zweiteiler aus italienischer schurwolle",
+    "href": "/de/regular-fit-zweiteiler-aus-italienischer-schurwolle/hbeu50571940_404.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 1044,
+    "y": 1901,
+    "w": 56,
+    "h": 18,
+    "text": "499,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 1360,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelgrau",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 1360,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelgrau",
+    "file": "hbeu50576192_028_300"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+    "x": 1392,
+    "y": 1899,
+    "w": 236,
+    "h": 18,
+    "text": "(Wähle deine Größe)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 1360,
+    "y": 1860,
+    "w": 300,
+    "h": 34,
+    "text": "zweiteiler aus schurwoll-mix",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 1360,
+    "y": 1901,
+    "w": 55,
+    "h": 18,
+    "text": "399,00 €"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#wrapper > div#verbolia-linking > h2.similar-products-header",
+    "x": 96,
+    "y": 1982,
+    "w": 1248,
+    "h": 24,
+    "level": 2,
+    "text": "entdecke mehr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 96,
+    "y": 2022,
+    "w": 395,
+    "h": 24,
+    "text": "graue anzüge",
+    "href": "/de/v/graue-anzuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 96,
+    "y": 2050,
+    "w": 395,
+    "h": 24,
+    "text": "hellblauer anzug",
+    "href": "/de/v/hellblauer-anzug"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 96,
+    "y": 2078,
+    "w": 395,
+    "h": 24,
+    "text": "moderne anzüge",
+    "href": "/de/v/moderne-anzuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 96,
+    "y": 2106,
+    "w": 395,
+    "h": 24,
+    "text": "regular fit anzüge",
+    "href": "/de/v/regular-fit-anzuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 491,
+    "y": 2022,
+    "w": 432,
+    "h": 24,
+    "text": "anzüge mit muster",
+    "href": "/de/v/anzuge-mit-muster"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 491,
+    "y": 2050,
+    "w": 432,
+    "h": 24,
+    "text": "karierte anzüge",
+    "href": "/de/v/karierte-anzuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 491,
+    "y": 2078,
+    "w": 432,
+    "h": 24,
+    "text": "anzüge mit nadelstreifen",
+    "href": "/de/v/anzuge-mit-nadelstreifen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 491,
+    "y": 2106,
+    "w": 432,
+    "h": 24,
+    "text": "boss orange steppjacken",
+    "href": "/de/v/boss-orange-steppjacken"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 922,
+    "y": 2022,
+    "w": 422,
+    "h": 24,
+    "text": "black friday boss slips",
+    "href": "/de/v/black-friday-boss-slips"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 922,
+    "y": 2050,
+    "w": 422,
+    "h": 24,
+    "text": "boss caps zed",
+    "href": "/de/v/boss-caps-zed"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--large",
+    "x": 0,
+    "y": 2198,
+    "w": 1440,
+    "h": 286,
+    "text": "join hb experience",
+    "file": "261123_SAMZ_CAPESOUNIO26_JP1L6724_3840x5"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "span.dch-textbox-item__copy-content > p > b",
+    "x": 75,
+    "y": 2275,
+    "w": 112,
+    "h": 19,
+    "text": "HUGO BOSS XP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-textbox-item__copy.dch-core__font__copy > span.dch-textbox-item__copy-content > p",
+    "x": 75,
+    "y": 2297,
+    "w": 595,
+    "h": 48,
+    "text": "Entdecke exklusive Angebote, Vorteile und Styles nur für Member. Deine Treue wir"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-textbox-item.dch-core-color--inherit > div.dch-textbox-item__link-items > a.dch-links-item.dch-links-item--released",
+    "x": 75,
+    "y": 2369,
+    "w": 200,
+    "h": 40,
+    "text": "jetzt registrieren",
+    "href": "/de/registration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 56,
+    "y": 2548,
+    "w": 224,
+    "h": 78,
+    "text": "LOYALTY-PROGRAMM"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-content > a.dch-links-item.dch-links-item--unstyled-selector",
+    "x": 56,
+    "y": 2626,
+    "w": 224,
+    "h": 352,
+    "text": "registriere dich jetzt und werde teil unseres exklusiven hugo boss xp loyalty-pr",
+    "href": "/de/hugoboss-xp/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--large",
+    "x": 56,
+    "y": 2626,
+    "w": 224,
+    "h": 120,
+    "text": "sale",
+    "file": "260722_Loyalty_Program_1000x542"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-link > a.dch-links-item.dch-links-item--released",
+    "x": 56,
+    "y": 3060,
+    "w": 200,
+    "h": 18,
+    "text": "mehr entdecken",
+    "href": "/de/hugoboss-xp/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 296,
+    "y": 2548,
+    "w": 224,
+    "h": 78,
+    "text": "DIE HUGO BOSS APP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-content > a.dch-links-item.dch-links-item--unstyled-selector",
+    "x": 296,
+    "y": 2626,
+    "w": 224,
+    "h": 376,
+    "text": "tauche ein in die welt von hugo boss. lade die app herunter, logge dich ein, sho",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--large",
+    "x": 296,
+    "y": 2626,
+    "w": 224,
+    "h": 120,
+    "text": "boss podcast",
+    "file": "260806_HBME_120_WI26_BOSS_Couple_footer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-link > a.dch-links-item.dch-links-item--released",
+    "x": 296,
+    "y": 3060,
+    "w": 200,
+    "h": 18,
+    "text": "mehr entdecken",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 632,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "text": "Kontakt & FAQ"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > button.hb-liveperson-button-trigger",
+    "x": 632,
+    "y": 2628,
+    "w": 137,
+    "h": 20,
+    "text": "mit hugo chatten"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 632,
+    "y": 2668,
+    "w": 84,
+    "h": 40,
+    "text": "whatsapp*",
+    "href": "/+4915140261809"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 632,
+    "y": 2726,
+    "w": 84,
+    "h": 40,
+    "text": "faq & hilfe",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 632,
+    "y": 2784,
+    "w": 100,
+    "h": 40,
+    "text": "store locator",
+    "href": "/de/stores"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-link > a.dch-links-item.dch-links-item--released",
+    "x": 632,
+    "y": 3060,
+    "w": 219,
+    "h": 18,
+    "text": "faq & hilfe",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 899,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "text": "Services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 2628,
+    "w": 149,
+    "h": 40,
+    "text": "bestellung verfolgen",
+    "href": "/de/bestellstatus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 2686,
+    "w": 66,
+    "h": 40,
+    "text": "retouren",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 2744,
+    "w": 60,
+    "h": 40,
+    "text": "versand",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 2802,
+    "w": 115,
+    "h": 40,
+    "text": "unsere services",
+    "href": "/de/omnichannel-service/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 2860,
+    "w": 119,
+    "h": 40,
+    "text": "geschenkkarten",
+    "href": "/de/gift-card/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 2918,
+    "w": 164,
+    "h": 40,
+    "text": "hugo boss aktionen",
+    "href": "/de/sale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-link > a.dch-links-item.dch-links-item--released",
+    "x": 899,
+    "y": 3060,
+    "w": 219,
+    "h": 18,
+    "text": "omnichannel service",
+    "href": "/de/omnichannel-service/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 1165,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "text": "Das Unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 1165,
+    "y": 2628,
+    "w": 58,
+    "h": 40,
+    "text": "karriere",
+    "href": "/de/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 1165,
+    "y": 2686,
+    "w": 130,
+    "h": 40,
+    "text": "investor relations",
+    "href": "/de/investoren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 1165,
+    "y": 2744,
+    "w": 108,
+    "h": 40,
+    "text": "nachhaltigkeit",
+    "href": "/de/verantwortung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 1165,
+    "y": 2802,
+    "w": 47,
+    "h": 40,
+    "text": "presse",
+    "href": "/de/newsroom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content > div.dch-footer__item-copy > a.dch-links-item.dch-links-item--released",
+    "x": 1165,
+    "y": 2860,
+    "w": 138,
+    "h": 40,
+    "text": "bold for the planet",
+    "href": "/en/responsibility/we-vision-strategy/hugo-boss-foundation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__item-content-wrapper > div.dch-footer__item-link > a.dch-links-item.dch-links-item--released",
+    "x": 1165,
+    "y": 3060,
+    "w": 219,
+    "h": 18,
+    "text": "unternehmenswebseite",
+    "href": "/de"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-socialbar.widget > div.dch-socialbar__headline",
+    "x": 56,
+    "y": 3178,
+    "w": 93,
+    "h": 20,
+    "text": "FOLLOW US"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-socialbar__appstore-wrapper > div.dch-socialbar__appstore-item > a",
+    "x": 556,
+    "y": 3194,
+    "w": 120,
+    "h": 15,
+    "text": "appstore",
+    "href": "/dk/app/hugo-boss/id336828564"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-socialbar__appstore-wrapper > div.dch-socialbar__appstore-item > a",
+    "x": 692,
+    "y": 3194,
+    "w": 135,
+    "h": 15,
+    "text": "google play",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__change-country > span.dch-links-item__text",
+    "x": 1080,
+    "y": 3178,
+    "w": 162,
+    "h": 20,
+    "text": "Change country:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__change-country > a.dch-links-item.dch-links-item--readmore--white",
+    "x": 1241,
+    "y": 3168,
+    "w": 142,
+    "h": 40,
+    "text": "deutschland",
+    "href": "/de/herren-mix-match_pink/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 265,
+    "y": 3273,
+    "w": 99,
+    "h": 40,
+    "text": "widerruf erklären",
+    "href": "/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 404,
+    "y": 3273,
+    "w": 102,
+    "h": 40,
+    "text": "verbraucherrechte",
+    "href": "/de/consumer-rights/consumer-rights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 546,
+    "y": 3273,
+    "w": 40,
+    "h": 40,
+    "text": "faq",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 626,
+    "y": 3273,
+    "w": 60,
+    "h": 40,
+    "text": "impressum",
+    "href": "/de/about-hugo-boss/imprint/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 726,
+    "y": 3273,
+    "w": 69,
+    "h": 40,
+    "text": "datenschutz",
+    "href": "/de/privacy-statement/privacy-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 834,
+    "y": 3273,
+    "w": 139,
+    "h": 40,
+    "text": "barrierefreiheitserklärung",
+    "href": "/de/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 1014,
+    "y": 3273,
+    "w": 161,
+    "h": 40,
+    "text": "datenschutz hugo boss xp",
+    "href": "/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 245,
+    "y": 3319,
+    "w": 204,
+    "h": 40,
+    "text": "datenschutz hugo boss newsletter",
+    "href": "/de/privacy-statement-newsletter/privacy-statement-newsletter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 489,
+    "y": 3319,
+    "w": 228,
+    "h": 40,
+    "text": "agb & informationen zum widerrufsrecht",
+    "href": "/de/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 757,
+    "y": 3319,
+    "w": 117,
+    "h": 40,
+    "text": "agb hugo boss xp",
+    "href": "/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 914,
+    "y": 3319,
+    "w": 125,
+    "h": 40,
+    "text": "nutzungsbedingungen",
+    "href": "/de/header-and-footer/terms-of-use/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 1078,
+    "y": 3319,
+    "w": 117,
+    "h": 40,
+    "text": "cookie-einstellungen",
+    "href": "/de/herren-mix-match_pink/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 700,
+    "y": 3365,
+    "w": 40,
+    "h": 40,
+    "text": "app",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "section.dch-footer.clearfix > div.dch-footer__bottom.invert > p.dch-footer__copyright",
+    "x": 0,
+    "y": 3405,
+    "w": 1440,
+    "h": 80,
+    "text": "© 2026 HUGO BOSS All rights reserved."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.welcomeNotification__wrapper > div.welcomeNotification__flag > img.welcomeNotification__flag-icon",
+    "x": 1000,
+    "y": 134,
+    "w": 52,
+    "h": 52,
+    "text": "flag-us",
+    "file": "US"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.welcomeNotification__wrapper > div.welcomeNotification__info-text-and-link > div.welcomeNotification__info-text.font--label2",
+    "x": 1062,
+    "y": 134,
+    "w": 254,
+    "h": 40,
+    "text": "Want to visit our website for the United States?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#wrapper > div.js-notificationElement.notification > button.js-notificationClose.notification__button-close",
+    "x": 1370,
+    "y": 114,
+    "w": 30,
+    "h": 30,
+    "text": "schließen"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 13,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 7,
+    "offPage": 7,
+    "textNodes": 128,
+    "controls": 113,
+    "total": 13
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 7,
+     "clipper": "div.product-tile-plp__gallery",
+     "path": "div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4 > strong",
+     "text": "schnelleinkauf",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 6,
+     "clipper": "div.product-tile-plp__gallery",
+     "path": "div.product-tile-plp__gallery > div.js-size-not__available.product-tile-plp__quickshop > div.product-tile-plp__quickshop-size-header > div.font--copy4",
+     "text": "(wähle deine größe)",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "a.product-tile-plp__title-link.font--label2",
+     "path": "article.product-tile-plp.js-product-tile > div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+     "text": "slim-fit hose aus performance-stretch-gewebe",
+     "cutMin": 11,
+     "cutMax": 25
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "button.dy_service_window-btn.dy_service_window-btn--animate",
+     "path": "div#dy_service_window-106389590 > button.dy_service_window-btn.dy_service_window-btn--animate > div.dy_service_window-btn__text > span",
+     "text": "ask hugo",
+     "cutMin": 57,
+     "cutMax": 57
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.product-tile-plp__gallery",
+     "path": "div.product-tile-plp__gallery > div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.product-tile-plp__title",
+     "path": "article.product-tile-plp.js-product-tile > div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+     "text": "zweiteiler aus schurwoll-mix",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.product-tile-plp__title-link.font--label2",
+     "path": "article.product-tile-plp.js-product-tile > div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+     "text": "zweiteiler aus schurwoll-mix",
+     "cutMin": 106,
+     "cutMax": 106
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.productrail__items.slides__container",
+     "path": "div.product-tile-plp__price.js-product-tile-plp__price > div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+     "text": "399,00 €",
+     "cutMin": 0,
+     "cutMax": 0
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink",
+  "at": "2026-12-09T12:46:56.570Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3485,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-topbanner-host > section.hb-topbanner > button.hb-topbanner-play",
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 46,
+    "text": "pause"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-topbanner-text > p > a",
+    "x": 569,
+    "y": 18,
+    "w": 302,
+    "h": 10,
+    "text": "verlängerte rückgabefrist von bis zu 60 tagen",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-logo-wrap > p > a.hb-header-logo",
+    "x": 40,
+    "y": 75,
+    "w": 166,
+    "h": 64,
+    "text": "hugo boss",
+    "href": "/de/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hb-nav-item > p.hb-nav-link-wrap > a.hb-nav-link",
+    "x": 278,
+    "y": 75,
+    "w": 154,
+    "h": 64,
+    "text": "member sale",
+    "href": "/de/member-early-access/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hb-nav-item > p.hb-nav-link-wrap > a.hb-nav-link",
+    "x": 432,
+    "y": 75,
+    "w": 112,
+    "h": 64,
+    "text": "herren",
+    "href": "/de/herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hb-nav-item > p.hb-nav-link-wrap > a.hb-nav-link",
+    "x": 544,
+    "y": 75,
+    "w": 115,
+    "h": 64,
+    "text": "damen",
+    "href": "/de/damen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hb-nav-item > p.hb-nav-link-wrap > a.hb-nav-link",
+    "x": 659,
+    "y": 75,
+    "w": 111,
+    "h": 64,
+    "text": "kinder",
+    "href": "/de/kindermode-jungen-maedchen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hb-nav-item > p.hb-nav-link-wrap > a.hb-nav-link",
+    "x": 770,
+    "y": 75,
+    "w": 139,
+    "h": 64,
+    "text": "geschenke",
+    "href": "/de/geschenkideen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hb-nav-item > p.hb-nav-link-wrap > a.hb-nav-link",
+    "x": 909,
+    "y": 75,
+    "w": 136,
+    "h": 64,
+    "text": "entdecken",
+    "href": "/de/alle-marken/entdecken/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li > button.hb-header-icon-btn.hb-search-trigger",
+    "x": 1182,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li.is-desktop > a.hb-header-icon-btn",
+    "x": 1234,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "anmelden oder registrieren",
+    "href": "/de/account"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li.is-desktop > a.hb-header-icon-btn",
+    "x": 1286,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "wunschliste",
+    "href": "/de/wishlist"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li > a.hb-header-icon-btn",
+    "x": 1338,
+    "y": 75,
+    "w": 52,
+    "h": 64,
+    "text": "warenkorb & kasse",
+    "href": "/de/cart"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 32,
+    "y": 171,
+    "w": 33,
+    "h": 21,
+    "text": "shop",
+    "href": "/de/home/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 89,
+    "y": 171,
+    "w": 43,
+    "h": 21,
+    "text": "herren",
+    "href": "/de/herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 157,
+    "y": 171,
+    "w": 57,
+    "h": 21,
+    "text": "kleidung",
+    "href": "/de/herren-alle-kategorien/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 237,
+    "y": 171,
+    "w": 48,
+    "h": 21,
+    "text": "anzüge",
+    "href": "/de/herren-anzuege/"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-breadcrumbs > ul > li",
+    "x": 309,
+    "y": 171,
+    "w": 121,
+    "h": 21,
+    "label": "current",
+    "value": "baukasten-anzüge",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-breadcrumbs > ul > li",
+    "x": 309,
+    "y": 171,
+    "w": 121,
+    "h": 21,
+    "text": "Baukasten-Anzüge"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-results > div#plp-title > h1#baukasten-anzüge-für-herren-pink",
+    "x": 0,
+    "y": 216,
+    "w": 1440,
+    "h": 62,
+    "level": 1,
+    "text": "baukasten-anzüge für herren pink"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#plp-title > h1#baukasten-anzüge-für-herren-pink > em",
+    "x": 32,
+    "y": 248,
+    "w": 1376,
+    "h": 30,
+    "text": "Pink"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > strong > a",
+    "x": 32,
+    "y": 310,
+    "w": 122,
+    "h": 26,
+    "text": "baukasten-anzüge",
+    "href": "/de/herren-mix-match/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 178,
+    "y": 310,
+    "w": 108,
+    "h": 26,
+    "text": "business-anzüge",
+    "href": "/de/herren-business-anzuege/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 310,
+    "y": 310,
+    "w": 109,
+    "h": 26,
+    "text": "hochzeitsanzüge",
+    "href": "/de/herren-hochzeitsanzuege/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 443,
+    "y": 310,
+    "w": 62,
+    "h": 26,
+    "text": "smokings",
+    "href": "/de/herren-smokings/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 529,
+    "y": 310,
+    "w": 58,
+    "h": 26,
+    "text": "dreiteiler",
+    "href": "/de/herren-dreiteiler/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 611,
+    "y": 310,
+    "w": 68,
+    "h": 26,
+    "text": "boss one",
+    "href": "/de/alle-marken/herren/kleidung/anzuege/boss-one/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 702,
+    "y": 310,
+    "w": 136,
+    "h": 26,
+    "text": "performance-anzüge",
+    "href": "/de/herren-performance-anzuege/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 862,
+    "y": 310,
+    "w": 48,
+    "h": 26,
+    "text": "anzüge",
+    "href": "/de/herren-anzuege/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-filterbar > div.plp-filter-row > button.plp-filter-btn",
+    "x": 32,
+    "y": 356,
+    "w": 20,
+    "h": 20,
+    "text": "filtern & sortieren (1)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-filterbar > div.plp-filter-row > button.plp-filter-btn",
+    "x": 32,
+    "y": 356,
+    "w": 20,
+    "h": 20,
+    "label": "filtern & sortieren (1)",
+    "value": "filtern & sortieren (1)",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-filter-row > div.plp-filter-label > p",
+    "x": 60,
+    "y": 356,
+    "w": 188,
+    "h": 20,
+    "text": "Filtern & sortieren (1)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 32,
+    "y": 404,
+    "w": 79,
+    "h": 32,
+    "text": "pink",
+    "href": "/de/herren-mix-match/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-refinement-clear > p > a",
+    "x": 119,
+    "y": 404,
+    "w": 172,
+    "h": 34,
+    "text": "filter zurücksetzen",
+    "href": "/de/herren-mix-match/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-gallery-wrap > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 32,
+    "y": 461,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit blazer aus stretch-gewebe, dunkelrosa",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 32,
+    "y": 461,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit blazer aus stretch-gewebe, dunkelrosa",
+    "file": "media_130608fc5e82bad92d1b3478ebebf4c18b"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 363,
+    "y": 461,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit blazer aus stretch-gewebe, dunkelrosa",
+    "file": "media_14c013bd0325d67b114ebad459e60e1295"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-gallery-wrap > div.hb-tile-media > button.hb-tile-wish",
+    "x": 315,
+    "y": 473,
+    "w": 36,
+    "h": 36,
+    "text": "zur wunschliste hinzufügen: modern-fit blazer aus stretch-gewebe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 32,
+    "y": 962,
+    "w": 331,
+    "h": 34,
+    "text": "modern-fit blazer aus stretch-gewebe",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_654.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 32,
+    "y": 1003,
+    "w": 54,
+    "h": 18,
+    "text": "279,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > strong > a",
+    "x": 32,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "dunkelrosa",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 35,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "dunkelrosa",
+    "file": "media_10163ce45ca144de9f9b816d92a88f2dc1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 62,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "braun",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_903.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 65,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "braun",
+    "file": "media_1e9031761e99c88db0234eacf694d5a839"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 92,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "beige",
+    "href": "/de/modern-fit-blazer-aus-stretch-gewebe/hbeu50544622_928.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 95,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "beige",
+    "file": "media_1401d3b6d86a917ab415d29cbcc74cce1f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-gallery-wrap > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 381,
+    "y": 461,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit hose, dunkelrosa",
+    "href": "/de/modern-fit-hose/hbeu50538671_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 381,
+    "y": 461,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit hose, dunkelrosa",
+    "file": "media_1787607137c4b0edee4a9d8b002bc6a526"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 711,
+    "y": 461,
+    "w": 331,
+    "h": 501,
+    "text": "modern-fit hose, dunkelrosa",
+    "file": "media_12a0395a37af48543e326008d445200cee"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-gallery-wrap > div.hb-tile-media > button.hb-tile-wish",
+    "x": 664,
+    "y": 473,
+    "w": 36,
+    "h": 36,
+    "text": "zur wunschliste hinzufügen: modern-fit hose"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 381,
+    "y": 962,
+    "w": 331,
+    "h": 34,
+    "text": "modern-fit hose",
+    "href": "/de/modern-fit-hose/hbeu50538671_654.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 381,
+    "y": 1003,
+    "w": 48,
+    "h": 18,
+    "text": "119,95 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > strong > a",
+    "x": 381,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "dunkelrosa",
+    "href": "/de/modern-fit-hose/hbeu50538671_654.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 384,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "dunkelrosa",
+    "file": "media_137f61fb00311f9099021a2389e5b5a3ff"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 411,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "dunkelbraun",
+    "href": "/de/modern-fit-hose/hbeu50538671_903.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 414,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "dunkelbraun",
+    "file": "media_15a955044fec815069117fda4757c9f8c5"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 441,
+    "y": 1031,
+    "w": 22,
+    "h": 22,
+    "text": "beige",
+    "href": "/de/modern-fit-hose/hbeu50538671_928.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 444,
+    "y": 1034,
+    "w": 16,
+    "h": 16,
+    "text": "beige",
+    "file": "media_14b4b1e130193e33e8694c75b5b8ed2677"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-swatches > button.hb-tile-more",
+    "x": 463,
+    "y": 1026,
+    "w": 40,
+    "h": 34,
+    "text": "+ 4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.product-grid-container > div.default-content-wrapper.hb-pagination > h3#du-hast-2-von-2-produkten-angesehen",
+    "x": 416,
+    "y": 1117,
+    "w": 608,
+    "h": 20,
+    "level": 3,
+    "text": "du hast 2 von 2 produkten angesehen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.popular-styles-container > div.default-content-wrapper > h3#beliebteste-styles",
+    "x": 96,
+    "y": 1341,
+    "w": 1248,
+    "h": 32,
+    "level": 3,
+    "text": "beliebteste styles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.popular-styles-wrapper > div.popular-styles.block > button.hb-rail-btn.hb-rail-btn-prev",
+    "x": 1248,
+    "y": 1333,
+    "w": 40,
+    "h": 40,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.popular-styles-wrapper > div.popular-styles.block > button.hb-rail-btn.hb-rail-btn-next",
+    "x": 1304,
+    "y": 1333,
+    "w": 40,
+    "h": 40,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 96,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelblau",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_404.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 96,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelblau",
+    "file": "media_15de15b4b19b2e14e4b91cd03621b82da9"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "x": 351,
+    "y": 1418,
+    "w": 32,
+    "h": 32,
+    "text": "zur wunschliste hinzufügen: zweiteiler aus schurwoll-mix"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 96,
+    "y": 1859,
+    "w": 300,
+    "h": 34,
+    "text": "zweiteiler aus schurwoll-mix",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_404.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 96,
+    "y": 1901,
+    "w": 55,
+    "h": 18,
+    "text": "399,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 412,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, schwarz",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_001.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 412,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, schwarz",
+    "file": "media_1b3245c45007490f2c7ce71c678f866cd8"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "x": 667,
+    "y": 1418,
+    "w": 32,
+    "h": 32,
+    "text": "zur wunschliste hinzufügen: zweiteiler aus schurwoll-mix"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 412,
+    "y": 1859,
+    "w": 300,
+    "h": 34,
+    "text": "zweiteiler aus schurwoll-mix",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_001.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 412,
+    "y": 1901,
+    "w": 55,
+    "h": 18,
+    "text": "399,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 728,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "slim-fit hose aus performance-stretch-gewebe, dunkelblau",
+    "href": "/de/slim-fit-hose-aus-performance-stretch-gewebe/hbeu50564460_404.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 728,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "slim-fit hose aus performance-stretch-gewebe, dunkelblau",
+    "file": "media_1ba617cf99d8fb30876f84e665694d8422"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "x": 983,
+    "y": 1418,
+    "w": 32,
+    "h": 32,
+    "text": "zur wunschliste hinzufügen: slim-fit hose aus performance-stretch-gewebe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 728,
+    "y": 1859,
+    "w": 300,
+    "h": 34,
+    "text": "slim-fit hose aus performance-stretch-gewebe",
+    "href": "/de/slim-fit-hose-aus-performance-stretch-gewebe/hbeu50564460_404.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 728,
+    "y": 1901,
+    "w": 51,
+    "h": 18,
+    "text": "169,95 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-brand > p",
+    "x": 768,
+    "y": 1924,
+    "w": 88,
+    "h": 18,
+    "text": "| Mix & Match"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 1044,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "regular-fit zweiteiler aus italienischer schurwolle, dunkelblau",
+    "href": "/de/regular-fit-zweiteiler-aus-italienischer-schurwolle/hbeu50571940_404.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 1044,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "regular-fit zweiteiler aus italienischer schurwolle, dunkelb",
+    "file": "media_1318b283107968372b489b679759b40b35"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "x": 1299,
+    "y": 1418,
+    "w": 32,
+    "h": 32,
+    "text": "zur wunschliste hinzufügen: regular-fit zweiteiler aus italienischer schurwolle"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 1044,
+    "y": 1859,
+    "w": 300,
+    "h": 34,
+    "text": "regular-fit zweiteiler aus italienischer schurwolle",
+    "href": "/de/regular-fit-zweiteiler-aus-italienischer-schurwolle/hbeu50571940_404.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 1044,
+    "y": 1901,
+    "w": 56,
+    "h": 18,
+    "text": "499,00 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 1360,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelgrau",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 1360,
+    "y": 1405,
+    "w": 300,
+    "h": 455,
+    "text": "zweiteiler aus schurwoll-mix, dunkelgrau",
+    "file": "media_1915bbe23cbb1d119f0194b315a101134f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 1360,
+    "y": 1859,
+    "w": 300,
+    "h": 34,
+    "text": "zweiteiler aus schurwoll-mix",
+    "href": "/de/zweiteiler-aus-schurwoll-mix/hbeu50576192_028.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 1360,
+    "y": 1901,
+    "w": 55,
+    "h": 18,
+    "text": "399,00 €"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.discover-more-container > div.default-content-wrapper > h2#entdecke-mehr",
+    "x": 96,
+    "y": 1982,
+    "w": 1248,
+    "h": 24,
+    "level": 2,
+    "text": "entdecke mehr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 96,
+    "y": 2022,
+    "w": 437,
+    "h": 24,
+    "text": "graue anzüge",
+    "href": "/de/v/graue-anzuge/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 96,
+    "y": 2050,
+    "w": 437,
+    "h": 24,
+    "text": "hellblauer anzug",
+    "href": "/de/v/hellblauer-anzug/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 96,
+    "y": 2078,
+    "w": 437,
+    "h": 24,
+    "text": "moderne anzüge",
+    "href": "/de/v/moderne-anzuge/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 96,
+    "y": 2106,
+    "w": 437,
+    "h": 24,
+    "text": "regular fit anzüge",
+    "href": "/de/v/regular-fit-anzuge/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 533,
+    "y": 2022,
+    "w": 437,
+    "h": 24,
+    "text": "anzüge mit muster",
+    "href": "/de/v/anzuge-mit-muster/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 533,
+    "y": 2050,
+    "w": 437,
+    "h": 24,
+    "text": "karierte anzüge",
+    "href": "/de/v/karierte-anzuge/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 533,
+    "y": 2078,
+    "w": 437,
+    "h": 24,
+    "text": "anzüge mit nadelstreifen",
+    "href": "/de/v/anzuge-mit-nadelstreifen/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 533,
+    "y": 2106,
+    "w": 437,
+    "h": 24,
+    "text": "hosen von boss für herren",
+    "href": "/de/v/hosen-von-boss-fur-herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 970,
+    "y": 2022,
+    "w": 437,
+    "h": 24,
+    "text": "boss orange steppjacken",
+    "href": "/de/v/boss-orange-steppjacken/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 970,
+    "y": 2050,
+    "w": 437,
+    "h": 24,
+    "text": "boss caps zed",
+    "href": "/de/v/boss-caps-zed/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 2198,
+    "w": 1440,
+    "h": 286,
+    "text": "join hb experience",
+    "file": "media_102b361886cb7bbcb2af1969da74f6d983"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-copy > p.hb-footer-teaser-lead > strong",
+    "x": 75,
+    "y": 2275,
+    "w": 112,
+    "h": 19,
+    "text": "HUGO BOSS XP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-box.l_fadeInUpHint > div.hb-footer-teaser-copy > p",
+    "x": 75,
+    "y": 2297,
+    "w": 595,
+    "h": 48,
+    "text": "Entdecke exklusive Angebote, Vorteile und Styles nur für Member. Deine Treue wir"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-links > p > a.hb-footer-teaser-cta",
+    "x": 75,
+    "y": 2369,
+    "w": 200,
+    "h": 40,
+    "text": "jetzt registrieren",
+    "href": "/de/registration"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 56,
+    "y": 2548,
+    "w": 224,
+    "h": 78,
+    "text": "loyalty-programm"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 56,
+    "y": 2548,
+    "w": 224,
+    "h": 78,
+    "label": "trigger",
+    "value": "loyalty-programm",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col > div#hb-footer-col-0 > a.hb-footer-col-teaser",
+    "x": 56,
+    "y": 2626,
+    "w": 224,
+    "h": 352,
+    "text": "registriere dich jetzt und werde teil unseres exklusiven hugo boss xp loyalty-pr",
+    "href": "/de/hugoboss-xp/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 56,
+    "y": 2626,
+    "w": 224,
+    "h": 120,
+    "text": "sale",
+    "file": "media_1cb0cfed3317c0b902940e4616e9b7d719"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col-more > p > a",
+    "x": 56,
+    "y": 3060,
+    "w": 200,
+    "h": 18,
+    "text": "mehr entdecken",
+    "href": "/de/hugoboss-xp/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 296,
+    "y": 2548,
+    "w": 224,
+    "h": 78,
+    "text": "die hugo boss app"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 296,
+    "y": 2548,
+    "w": 224,
+    "h": 78,
+    "label": "trigger",
+    "value": "die hugo boss app",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col > div#hb-footer-col-1 > a.hb-footer-col-teaser",
+    "x": 296,
+    "y": 2626,
+    "w": 224,
+    "h": 376,
+    "text": "tauche ein in die welt von hugo boss. lade die app herunter, logge dich ein, sho",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 296,
+    "y": 2626,
+    "w": 224,
+    "h": 120,
+    "text": "boss podcast",
+    "file": "media_172610ba00bff03c0c321a2c5805798229"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col-more > p > a",
+    "x": 296,
+    "y": 3060,
+    "w": 200,
+    "h": 18,
+    "text": "mehr entdecken",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 632,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "text": "kontakt & faq"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 632,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "label": "trigger",
+    "value": "kontakt & faq",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.hb-footer-col-text > span",
+    "x": 632,
+    "y": 2628,
+    "w": 137,
+    "h": 20,
+    "text": "Mit HUGO chatten"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 632,
+    "y": 2668,
+    "w": 84,
+    "h": 40,
+    "text": "whatsapp*",
+    "href": "/+4915140261809"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 632,
+    "y": 2726,
+    "w": 84,
+    "h": 40,
+    "text": "faq & hilfe",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 632,
+    "y": 2784,
+    "w": 100,
+    "h": 40,
+    "text": "store locator",
+    "href": "/de/stores"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col-more > p > a",
+    "x": 632,
+    "y": 3060,
+    "w": 219,
+    "h": 18,
+    "text": "faq & hilfe",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 899,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "text": "services"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 899,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "label": "trigger",
+    "value": "services",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 899,
+    "y": 2628,
+    "w": 149,
+    "h": 40,
+    "text": "bestellung verfolgen",
+    "href": "/de/bestellstatus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 899,
+    "y": 2686,
+    "w": 66,
+    "h": 40,
+    "text": "retouren",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 899,
+    "y": 2744,
+    "w": 60,
+    "h": 40,
+    "text": "versand",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 899,
+    "y": 2802,
+    "w": 115,
+    "h": 40,
+    "text": "unsere services",
+    "href": "/de/omnichannel-service/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 899,
+    "y": 2860,
+    "w": 119,
+    "h": 40,
+    "text": "geschenkkarten",
+    "href": "/de/gift-card/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 899,
+    "y": 2918,
+    "w": 190,
+    "h": 40,
+    "text": "hugo boss black friday",
+    "href": "/de/black-friday-event/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col-more > p > a",
+    "x": 899,
+    "y": 3060,
+    "w": 219,
+    "h": 18,
+    "text": "omnichannel service",
+    "href": "/de/omnichannel-service/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 1165,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "text": "das unternehmen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 1165,
+    "y": 2548,
+    "w": 219,
+    "h": 78,
+    "label": "trigger",
+    "value": "das unternehmen",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 1165,
+    "y": 2628,
+    "w": 58,
+    "h": 40,
+    "text": "karriere",
+    "href": "/de/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 1165,
+    "y": 2686,
+    "w": 130,
+    "h": 40,
+    "text": "investor relations",
+    "href": "/de/investoren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 1165,
+    "y": 2744,
+    "w": 108,
+    "h": 40,
+    "text": "nachhaltigkeit",
+    "href": "/de/verantwortung"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 1165,
+    "y": 2802,
+    "w": 47,
+    "h": 40,
+    "text": "presse",
+    "href": "/de/newsroom"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-footer-col-list > li > a",
+    "x": 1165,
+    "y": 2860,
+    "w": 138,
+    "h": 40,
+    "text": "bold for the planet",
+    "href": "/en/responsibility/we-vision-strategy/hugo-boss-foundation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-col-more > p > a",
+    "x": 1165,
+    "y": 3060,
+    "w": 219,
+    "h": 18,
+    "text": "unternehmenswebseite",
+    "href": "/de"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-social > div.hb-social-head > p",
+    "x": 56,
+    "y": 3177,
+    "w": 93,
+    "h": 20,
+    "text": "FOLLOW US"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 173,
+    "y": 3175,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/boss/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 213,
+    "y": 3175,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/hugoboss"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 253,
+    "y": 3175,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/hugoboss/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 293,
+    "y": 3175,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/c/boss"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-apps > li > a.hb-social-app",
+    "x": 556,
+    "y": 3166,
+    "w": 120,
+    "h": 43,
+    "text": "appstore",
+    "href": "/dk/app/hugo-boss/id336828564"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-apps > li > a.hb-social-app",
+    "x": 692,
+    "y": 3166,
+    "w": 135,
+    "h": 43,
+    "text": "google play",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-country > div.hb-country-label > p",
+    "x": 1080,
+    "y": 3177,
+    "w": 162,
+    "h": 20,
+    "text": "Change country:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-country-link > p > a",
+    "x": 1241,
+    "y": 3167,
+    "w": 142,
+    "h": 40,
+    "text": "deutschland",
+    "href": "/de/herren-mix-match-pink"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 265,
+    "y": 3273,
+    "w": 99,
+    "h": 40,
+    "text": "widerruf erklären",
+    "href": "/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 404,
+    "y": 3273,
+    "w": 102,
+    "h": 40,
+    "text": "verbraucherrechte",
+    "href": "/de/consumer-rights/consumer-rights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 546,
+    "y": 3273,
+    "w": 40,
+    "h": 40,
+    "text": "faq",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 626,
+    "y": 3273,
+    "w": 60,
+    "h": 40,
+    "text": "impressum",
+    "href": "/de/about-hugo-boss/imprint/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 726,
+    "y": 3273,
+    "w": 69,
+    "h": 40,
+    "text": "datenschutz",
+    "href": "/de/privacy-statement/privacy-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 834,
+    "y": 3273,
+    "w": 139,
+    "h": 40,
+    "text": "barrierefreiheitserklärung",
+    "href": "/de/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1014,
+    "y": 3273,
+    "w": 161,
+    "h": 40,
+    "text": "datenschutz hugo boss xp",
+    "href": "/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 245,
+    "y": 3319,
+    "w": 204,
+    "h": 40,
+    "text": "datenschutz hugo boss newsletter",
+    "href": "/de/privacy-statement-newsletter/privacy-statement-newsletter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 489,
+    "y": 3319,
+    "w": 228,
+    "h": 40,
+    "text": "agb & informationen zum widerrufsrecht",
+    "href": "/de/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 757,
+    "y": 3319,
+    "w": 117,
+    "h": 40,
+    "text": "agb hugo boss xp",
+    "href": "/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 914,
+    "y": 3319,
+    "w": 125,
+    "h": 40,
+    "text": "nutzungsbedingungen",
+    "href": "/de/header-and-footer/terms-of-use/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1078,
+    "y": 3319,
+    "w": 117,
+    "h": 40,
+    "text": "cookie-einstellungen",
+    "href": "/de/herren-mix-match-pink"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 700,
+    "y": 3365,
+    "w": 40,
+    "h": 40,
+    "text": "app",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-bottom > div.hb-copyright > p",
+    "x": 0,
+    "y": 3405,
+    "w": 1440,
+    "h": 80,
+    "text": "© 2026 HUGO BOSS All rights reserved."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 5,
+    "offPage": 1,
+    "textNodes": 104,
+    "controls": 117,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "a",
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "slim-fit hose aus performance-stretch-gewebe",
+     "cutMin": 11,
+     "cutMax": 106
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.hb-tile-media",
+     "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+     "text": "",
+     "cutMin": 220,
+     "cutMax": 220
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.hb-rail-viewport",
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "zweiteiler aus schurwoll-mix",
+     "cutMin": 220,
+     "cutMax": 220
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 11,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "slim-fit hose aus performance-stretch-gewebe",
+     "clipper": "a",
+     "rect": {
+      "l": 728,
+      "t": 1874,
+      "r": 1039,
+      "b": 1892,
+      "w": 311,
+      "h": 18
+     },
+     "clip": {
+      "l": 728,
+      "t": 1859,
+      "r": 1028,
+      "b": 1893,
+      "w": 300,
+      "h": 34
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 25,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "regular-fit zweiteiler aus italienischer schurwolle",
+     "clipper": "a",
+     "rect": {
+      "l": 1044,
+      "t": 1874,
+      "r": 1369,
+      "b": 1892,
+      "w": 325,
+      "h": 18
+     },
+     "clip": {
+      "l": 1044,
+      "t": 1859,
+      "r": 1344,
+      "b": 1893,
+      "w": 300,
+      "h": 34
+     },
+     "lines": 2
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 220,
+     "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+     "text": "",
+     "clipper": "div.hb-tile-media",
+     "rect": {
+      "l": 1360,
+      "t": 1405,
+      "r": 1660,
+      "b": 1859,
+      "w": 300,
+      "h": 455
+     },
+     "clip": {
+      "l": 1360,
+      "t": 1405,
+      "r": 1660,
+      "b": 1860,
+      "w": 300,
+      "h": 455
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 220,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "zweiteiler aus schurwoll-mix",
+     "clipper": "div.hb-rail-viewport",
+     "rect": {
+      "l": 1360,
+      "t": 1859,
+      "r": 1660,
+      "b": 1893,
+      "w": 300,
+      "h": 34
+     },
+     "clip": {
+      "l": 96,
+      "t": 1405,
+      "r": 1440,
+      "b": 1942,
+      "w": 1344,
+      "h": 537
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 106,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "zweiteiler aus schurwoll-mix",
+     "clipper": "a",
+     "rect": {
+      "l": 1360,
+      "t": 1874,
+      "r": 1546,
+      "b": 1892,
+      "w": 186,
+      "h": 18
+     },
+     "clip": {
+      "l": 1360,
+      "t": 1859,
+      "r": 1660,
+      "b": 1893,
+      "w": 300,
+      "h": 34
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 1,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "baukasten-anzüge für herren pink",
+   "variable": false,
+   "origin": {
+    "link": 20,
+    "button": 5,
+    "text": 5,
+    "image": 8
+   },
+   "eds": {
+    "link": 20,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 8,
+    "imageHidden": 2
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "du hast 2 von 2 produkten angesehen",
+   "variable": true,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "beliebteste styles",
+   "variable": true,
+   "origin": {
+    "link": 10,
+    "button": 4,
+    "text": 6,
+    "image": 5
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "entdecke mehr",
+   "variable": true,
+   "origin": {
+    "link": 10,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"schließen\" in band \"(top)\" (origin y 114) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "schließen"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"ask hugo\" in band \"baukasten-anzüge für herren pink\" (origin y 828) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "ask hugo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hosen von boss für herren\" served in band \"entdecke mehr\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "hosen von boss für herren"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 2,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 3,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 581,
+    "y": 13,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 312,
+    "y": 98,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 466,
+    "y": 98,
+    "w": 44,
+    "h": 18
+   },
+   {
+    "x": 578,
+    "y": 98,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 693,
+    "y": 98,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 804,
+    "y": 98,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 943,
+    "y": 98,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 1375,
+    "y": 841,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 32,
+    "y": 170,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 75,
+    "y": 170,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 89,
+    "y": 170,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 170,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 156,
+    "y": 170,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 222,
+    "y": 170,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 236,
+    "y": 170,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 294,
+    "y": 170,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 308,
+    "y": 170,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 212,
+    "w": 530,
+    "h": 39
+   },
+   {
+    "x": 32,
+    "y": 258,
+    "w": 30,
+    "h": 20
+   },
+   {
+    "x": 32,
+    "y": 309,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 178,
+    "y": 309,
+    "w": 108,
+    "h": 18
+   },
+   {
+    "x": 310,
+    "y": 309,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 443,
+    "y": 309,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 309,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 611,
+    "y": 309,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 702,
+    "y": 309,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 862,
+    "y": 309,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": 356,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 67,
+    "y": 411,
+    "w": 27,
+    "h": 18
+   },
+   {
+    "x": 127,
+    "y": 411,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 42,
+    "y": 482,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 32,
+    "y": 977,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 1003,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 391,
+    "y": 482,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 381,
+    "y": 977,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 381,
+    "y": 1003,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 1032,
+    "w": 12,
+    "h": 18
+   },
+   {
+    "x": 485,
+    "y": 1032,
+    "w": 8,
+    "h": 18
+   },
+   {
+    "x": 584,
+    "y": 1117,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 96,
+    "y": 1337,
+    "w": 317,
+    "h": 39
+   },
+   {
+    "x": 96,
+    "y": 1875,
+    "w": 186,
+    "h": 18
+   },
+   {
+    "x": 96,
+    "y": 1900,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 412,
+    "y": 1875,
+    "w": 186,
+    "h": 18
+   },
+   {
+    "x": 412,
+    "y": 1900,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 728,
+    "y": 1875,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 728,
+    "y": 1875,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 728,
+    "y": 1900,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 768,
+    "y": 1924,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 1875,
+    "w": 325,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 1875,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 1900,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 1360,
+    "y": 1875,
+    "w": 186,
+    "h": 18
+   },
+   {
+    "x": 1360,
+    "y": 1900,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 96,
+    "y": 1979,
+    "w": 164,
+    "h": 25
+   },
+   {
+    "x": 96,
+    "y": 2026,
+    "w": 78,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2054,
+    "w": 94,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2082,
+    "w": 94,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2110,
+    "w": 104,
+    "h": 15
+   },
+   {
+    "x": 491,
+    "y": 2026,
+    "w": 103,
+    "h": 15
+   },
+   {
+    "x": 491,
+    "y": 2054,
+    "w": 88,
+    "h": 15
+   },
+   {
+    "x": 491,
+    "y": 2082,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 491,
+    "y": 2110,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 922,
+    "y": 2026,
+    "w": 132,
+    "h": 15
+   },
+   {
+    "x": 922,
+    "y": 2054,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 75,
+    "y": 2275,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 2299,
+    "w": 554,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 2323,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "x": 103,
+    "y": 2369,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2549,
+    "w": 110,
+    "h": 29
+   },
+   {
+    "x": 56,
+    "y": 2580,
+    "w": 142,
+    "h": 29
+   },
+   {
+    "x": 56,
+    "y": 2772,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2796,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2820,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2844,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2868,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2892,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2916,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2940,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 3060,
+    "w": 127,
+    "h": 18
+   },
+   {
+    "x": 296,
+    "y": 2549,
+    "w": 186,
+    "h": 29
+   },
+   {
+    "x": 296,
+    "y": 2580,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 296,
+    "y": 2772,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2796,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2820,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2844,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2868,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2892,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2916,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2940,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2964,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 317,
+    "y": 3060,
+    "w": 127,
+    "h": 18
+   },
+   {
+    "x": 632,
+    "y": 2549,
+    "w": 188,
+    "h": 29
+   },
+   {
+    "x": 632,
+    "y": 2628,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 632,
+    "y": 2668,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 632,
+    "y": 2726,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 632,
+    "y": 2784,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 653,
+    "y": 3060,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 899,
+    "y": 2549,
+    "w": 113,
+    "h": 29
+   },
+   {
+    "x": 899,
+    "y": 2628,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2686,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2744,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2802,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2860,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2918,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 920,
+    "y": 3060,
+    "w": 167,
+    "h": 18
+   },
+   {
+    "x": 1165,
+    "y": 2549,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 1165,
+    "y": 2580,
+    "w": 183,
+    "h": 29
+   },
+   {
+    "x": 1165,
+    "y": 2628,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2686,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2744,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2802,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2860,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 1186,
+    "y": 3060,
+    "w": 184,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 3178,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 1080,
+    "y": 3178,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 1241,
+    "y": 3176,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 265,
+    "y": 3273,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 404,
+    "y": 3273,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 554,
+    "y": 3273,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 626,
+    "y": 3273,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 726,
+    "y": 3273,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 834,
+    "y": 3273,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 1014,
+    "y": 3273,
+    "w": 161,
+    "h": 15
+   },
+   {
+    "x": 245,
+    "y": 3319,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 489,
+    "y": 3319,
+    "w": 228,
+    "h": 15
+   },
+   {
+    "x": 757,
+    "y": 3319,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 914,
+    "y": 3319,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 1078,
+    "y": 3319,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 709,
+    "y": 3365,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 3437,
+    "w": 219,
+    "h": 15
+   },
+   {
+    "x": 1062,
+    "y": 134,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 1062,
+    "y": 154,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1213,
+    "y": 183,
+    "w": 147,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 569,
+    "y": 14,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 312,
+    "y": 98,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 466,
+    "y": 98,
+    "w": 44,
+    "h": 18
+   },
+   {
+    "x": 578,
+    "y": 98,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 693,
+    "y": 98,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 804,
+    "y": 98,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 943,
+    "y": 98,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 170,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 89,
+    "y": 170,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 157,
+    "y": 170,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 237,
+    "y": 170,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 309,
+    "y": 170,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 212,
+    "w": 530,
+    "h": 39
+   },
+   {
+    "x": 32,
+    "y": 258,
+    "w": 30,
+    "h": 20
+   },
+   {
+    "x": 32,
+    "y": 309,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 178,
+    "y": 309,
+    "w": 108,
+    "h": 18
+   },
+   {
+    "x": 310,
+    "y": 309,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 443,
+    "y": 309,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 309,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 611,
+    "y": 309,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 702,
+    "y": 309,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 862,
+    "y": 309,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": 356,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 67,
+    "y": 410,
+    "w": 27,
+    "h": 18
+   },
+   {
+    "x": 127,
+    "y": 411,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 977,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 1002,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 381,
+    "y": 977,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 381,
+    "y": 1002,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 1032,
+    "w": 8,
+    "h": 18
+   },
+   {
+    "x": 485,
+    "y": 1032,
+    "w": 8,
+    "h": 18
+   },
+   {
+    "x": 584,
+    "y": 1117,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 96,
+    "y": 1337,
+    "w": 317,
+    "h": 39
+   },
+   {
+    "x": 96,
+    "y": 1874,
+    "w": 186,
+    "h": 18
+   },
+   {
+    "x": 96,
+    "y": 1900,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 412,
+    "y": 1874,
+    "w": 186,
+    "h": 18
+   },
+   {
+    "x": 412,
+    "y": 1900,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 728,
+    "y": 1874,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 728,
+    "y": 1874,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 728,
+    "y": 1900,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 768,
+    "y": 1923,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 1874,
+    "w": 325,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 1874,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 1044,
+    "y": 1900,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 1360,
+    "y": 1874,
+    "w": 186,
+    "h": 18
+   },
+   {
+    "x": 1360,
+    "y": 1900,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 96,
+    "y": 1979,
+    "w": 164,
+    "h": 25
+   },
+   {
+    "x": 96,
+    "y": 2026,
+    "w": 78,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2054,
+    "w": 94,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2082,
+    "w": 94,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2110,
+    "w": 104,
+    "h": 15
+   },
+   {
+    "x": 533,
+    "y": 2026,
+    "w": 103,
+    "h": 15
+   },
+   {
+    "x": 533,
+    "y": 2054,
+    "w": 88,
+    "h": 15
+   },
+   {
+    "x": 533,
+    "y": 2082,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 533,
+    "y": 2110,
+    "w": 145,
+    "h": 15
+   },
+   {
+    "x": 970,
+    "y": 2026,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 970,
+    "y": 2054,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 75,
+    "y": 2275,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 2299,
+    "w": 554,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 2323,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "x": 103,
+    "y": 2371,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2549,
+    "w": 110,
+    "h": 29
+   },
+   {
+    "x": 56,
+    "y": 2580,
+    "w": 142,
+    "h": 29
+   },
+   {
+    "x": 56,
+    "y": 2772,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2796,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2820,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2844,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2868,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2892,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2916,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 56,
+    "y": 2940,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 3060,
+    "w": 127,
+    "h": 18
+   },
+   {
+    "x": 296,
+    "y": 2549,
+    "w": 186,
+    "h": 29
+   },
+   {
+    "x": 296,
+    "y": 2580,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 296,
+    "y": 2772,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2796,
+    "w": 198,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2820,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2844,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2868,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2892,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2916,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2940,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 296,
+    "y": 2964,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 317,
+    "y": 3060,
+    "w": 127,
+    "h": 18
+   },
+   {
+    "x": 632,
+    "y": 2549,
+    "w": 188,
+    "h": 29
+   },
+   {
+    "x": 632,
+    "y": 2628,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 632,
+    "y": 2668,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 632,
+    "y": 2726,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 632,
+    "y": 2784,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 653,
+    "y": 3060,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 899,
+    "y": 2549,
+    "w": 113,
+    "h": 29
+   },
+   {
+    "x": 899,
+    "y": 2628,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2686,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2744,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2802,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2860,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 899,
+    "y": 2918,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 920,
+    "y": 3060,
+    "w": 167,
+    "h": 18
+   },
+   {
+    "x": 1165,
+    "y": 2549,
+    "w": 47,
+    "h": 29
+   },
+   {
+    "x": 1165,
+    "y": 2580,
+    "w": 183,
+    "h": 29
+   },
+   {
+    "x": 1165,
+    "y": 2628,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2686,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2744,
+    "w": 108,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2802,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 1165,
+    "y": 2860,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 1186,
+    "y": 3060,
+    "w": 184,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 3177,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 1080,
+    "y": 3177,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 1241,
+    "y": 3177,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 265,
+    "y": 3273,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 404,
+    "y": 3273,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 554,
+    "y": 3273,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 626,
+    "y": 3273,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 726,
+    "y": 3273,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 834,
+    "y": 3273,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 1014,
+    "y": 3273,
+    "w": 161,
+    "h": 15
+   },
+   {
+    "x": 245,
+    "y": 3319,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 489,
+    "y": 3319,
+    "w": 228,
+    "h": 15
+   },
+   {
+    "x": 757,
+    "y": 3319,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 914,
+    "y": 3319,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 1078,
+    "y": 3319,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 709,
+    "y": 3365,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 3437,
+    "w": 219,
+    "h": 15
+   }
+  ]
+ }
+}

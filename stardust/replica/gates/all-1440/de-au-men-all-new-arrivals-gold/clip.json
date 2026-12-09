@@ -1,0 +1,67 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold",
+ "at": "2026-12-09T11:09:48.390Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 22,
+  "offPage": 1,
+  "textNodes": 231,
+  "controls": 377,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 20,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "lange wasserabweisende steppjacke mit verdecktem verschluss",
+   "cutMin": 10,
+   "cutMax": 167
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile-media",
+   "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+   "text": "",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail-viewport",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit hemd aus stretch-baumwolle",
+   "cutMin": 220,
+   "cutMax": 220
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 105,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 24,
+   "offPage": 5,
+   "textNodes": 351,
+   "controls": 373,
+   "total": 105
+  }
+ }
+}

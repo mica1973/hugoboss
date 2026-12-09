@@ -1,0 +1,446 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-09T10:31:54.346Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.hugoboss.com",
+    "eds": "https://main--72329309--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "de-herren-anzuege-blau",
+      "de-au-men-all-new-arrivals-beige",
+      "de-herren-alle-kategorien-gelb",
+      "de-herren-alle-neuheiten-natur"
+    ]
+  },
+  "totals": {
+    "pages": 4,
+    "pass": 3,
+    "pixelOnlyPass": 4,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 4,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "path": "/de/au-men-all-new-arrivals-beige",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.34,
+      "textPct": 20.36,
+      "heightDelta": 79,
+      "originH": 11482,
+      "edsH": 11403,
+      "alignedPct": 1.6,
+      "alignedUsed": true,
+      "totalShift": 79,
+      "steps": [
+        {
+          "y": 650,
+          "shift": -47,
+          "cumulative": -47
+        },
+        {
+          "y": 841,
+          "shift": -32,
+          "cumulative": -79
+        }
+      ],
+      "offsetBound": 115,
+      "offsetTolerance": 574,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-beige",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:22%",
+        "1500-2000:38.1%",
+        "2000-2500:26.5%",
+        "2500-3000:27.5%",
+        "3000-3500:24.1%",
+        "3500-4000:19.5%",
+        "4000-4500:28.4%",
+        "4500-5000:24.5%",
+        "5000-5500:20.4%",
+        "5500-6000:22.8%",
+        "6000-6500:23.9%",
+        "6500-7000:20.9%",
+        "7000-7500:22.2%",
+        "7500-8000:22.6%",
+        "8000-8500:22.4%",
+        "9000-9500:21.6%",
+        "10000-10500:21.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gelb",
+      "path": "/de/herren-alle-kategorien-gelb",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.44,
+      "textPct": 10.33,
+      "heightDelta": 157,
+      "originH": 12257,
+      "edsH": 12100,
+      "alignedPct": 2.45,
+      "alignedUsed": true,
+      "totalShift": 157,
+      "steps": [
+        {
+          "y": 9975,
+          "shift": -37,
+          "cumulative": -37
+        },
+        {
+          "y": 10218,
+          "shift": -24,
+          "cumulative": -61
+        },
+        {
+          "y": 10362,
+          "shift": -24,
+          "cumulative": -85
+        },
+        {
+          "y": 10493,
+          "shift": -24,
+          "cumulative": -109
+        },
+        {
+          "y": 10661,
+          "shift": -48,
+          "cumulative": -157
+        }
+      ],
+      "offsetBound": 123,
+      "offsetTolerance": 612,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 157px total, largest step 48px (strict bound 123px, tolerance 612px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-herren-alle-kategorien-gelb",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "11000-11500:30.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-natur",
+      "path": "/de/herren-alle-neuheiten-natur",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.07,
+      "textPct": 23.19,
+      "heightDelta": 79,
+      "originH": 4652,
+      "edsH": 4573,
+      "alignedPct": 2.8,
+      "alignedUsed": true,
+      "totalShift": 81,
+      "steps": [
+        {
+          "y": 650,
+          "shift": -47,
+          "cumulative": -47
+        },
+        {
+          "y": 883,
+          "shift": -33,
+          "cumulative": -80
+        },
+        {
+          "y": 2117,
+          "shift": 1,
+          "cumulative": -79
+        }
+      ],
+      "offsetBound": 47,
+      "offsetTolerance": 232,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 81px total, largest step 47px (strict bound 47px, tolerance 232px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-natur",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:17.8%",
+        "1500-2000:29.9%",
+        "2000-2500:15.8%",
+        "2500-3000:23%",
+        "3500-4000:22.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-herren-anzuege-blau",
+      "path": "/de/herren-anzuege-blau",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.6,
+      "textPct": 6.86,
+      "heightDelta": 0,
+      "originH": 11018,
+      "edsH": 11018,
+      "alignedPct": 1.59,
+      "alignedUsed": true,
+      "totalShift": 10,
+      "steps": [
+        {
+          "y": 3832,
+          "shift": 4,
+          "cumulative": 4
+        },
+        {
+          "y": 4221,
+          "shift": -5,
+          "cumulative": -1
+        },
+        {
+          "y": 8466,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 110,
+      "offsetTolerance": 550,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 76,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/all-1440/de-herren-anzuege-blau",
+      "noiseFloor": 0.01,
+      "variableRows": 76,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-gruen/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-gruen/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3949,
+    "mode": "overlap"
+  },
+  "heightDelta": 77,
+  "differingPixels": 820566,
+  "pct": 14.43,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-gruen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.53,
+  "textBoxes": 135,
+  "textPixels": 330985,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 29.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 21.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 21
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14.4
+    },
+    {
+      "y0": 3500,
+      "y1": 3949,
+      "pct": 5.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 10.24,
+    "differingPixels": 593443,
+    "compared": {
+      "width": 1440,
+      "height": 4026,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 650,
+        "shift": -47,
+        "cumulative": -47
+      },
+      {
+        "y": 2496,
+        "shift": -30,
+        "cumulative": -77
+      }
+    ],
+    "maxOffset": 77,
+    "totalShift": 77,
+    "insertedRows": 0,
+    "deletedRows": 77,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.1,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.2,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 26.4,
+        "unaligned": 29.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 9.8,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 22.8,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.4,
+        "unaligned": 21
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": null
+      },
+      {
+        "y0": 4000,
+        "y1": 4026,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-herren-alle-neuheiten-gruen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 77,
+    "pass": false
+  },
+  "reason": "pixel aligned 10.24% (unaligned 14.43%) > 10%"
+}

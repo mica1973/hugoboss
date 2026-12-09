@@ -1,0 +1,8 @@
+measure  http://localhost:8791/de-herren-anzuege-grau-proposed.html
+  widths 1440 · 1 selector(s) · 1 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   5980
+  html
+       x     0  y      0  w  1440  h  5980  vis  "MEMBER EARLY ACCESS: bis zu 30 % Vortei…"
+      display: block

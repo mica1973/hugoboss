@@ -1,0 +1,144 @@
+/* category-teaser-slider — the source's .dch-denim-fit slider (has-long-cta, few-slides; all
+   captured instances: /de/herren-alle-neuheiten*, /de/au-men-all-new-arrivals*). Values from
+   denim_fit_guide.css + dch-allStyles.min.css: row inset by the fullbleed--gap padding, slides
+   sized as the swiper's loading state (2 / 3 / 3.5 / 4.5 / 5 per view), the label a centered,
+   underlined 700 text link (dch-links-item--button-bordered: no border, icon hidden). At 1440 the
+   5 teasers fill the row (228 x 405 images, 24px gaps); arrows show only while it scrolls. */
+
+.category-teaser-slider-container .default-content-wrapper h2 {
+  padding: 0 26.6667px;
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 41px;
+  text-transform: uppercase;
+}
+
+.category-teaser-slider {
+  --cts-inset: 26.6667px;
+  --cts-gap: 8px;
+  --cts-per-view: 2;
+
+  position: relative;
+  margin-bottom: 32px;
+  padding: 1px var(--cts-inset) 36px;
+}
+
+.category-teaser-slider .cts-track {
+  display: flex;
+  gap: var(--cts-gap);
+  padding-top: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.category-teaser-slider.is-scrollable .cts-track {
+  padding-top: 0;
+}
+
+.category-teaser-slider .cts-track::-webkit-scrollbar {
+  display: none;
+}
+
+.category-teaser-slider .cts-item {
+  flex: 0 0 calc((100% - (var(--cts-per-view) - 1) * var(--cts-gap)) / var(--cts-per-view));
+  max-width: calc((100% - (var(--cts-per-view) - 1) * var(--cts-gap)) / var(--cts-per-view));
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+.category-teaser-slider .cts-media {
+  display: block;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.category-teaser-slider .cts-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 228 / 405;
+  object-fit: cover;
+}
+
+.category-teaser-slider .cts-link {
+  display: grid;
+  justify-items: center;
+}
+
+.category-teaser-slider .cts-link a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  max-width: 12ch;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.category-teaser-slider .cts-link svg {
+  display: none;
+}
+
+.category-teaser-slider .cts-arrows {
+  display: none;
+}
+
+.category-teaser-slider.is-scrollable .cts-arrows {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.category-teaser-slider .cts-arrow {
+  width: 40px;
+  height: 40px;
+}
+
+.category-teaser-slider .cts-arrow svg {
+  width: 6px;
+  height: 12px;
+  margin: auto;
+}
+
+.category-teaser-slider .cts-arrow-prev svg {
+  transform: scaleX(-1);
+}
+
+.category-teaser-slider .cts-arrow[disabled] svg {
+  fill: #808080;
+}
+
+@media (width >= 47rem) {
+  .category-teaser-slider {
+    --cts-inset: calc(29.375px + 3.125%);
+    --cts-gap: 16px;
+    --cts-per-view: 3;
+  }
+}
+
+@media (width >= 64rem) {
+  .category-teaser-slider {
+    --cts-inset: calc(40px + 3.125%);
+    --cts-per-view: 3.5;
+  }
+}
+
+@media (width >= 80rem) {
+  .category-teaser-slider {
+    --cts-inset: calc(50px + 3.125%);
+    --cts-gap: 24px;
+    --cts-per-view: 4.5;
+  }
+}
+
+@media (width >= 90rem) {
+  .category-teaser-slider {
+    --cts-inset: calc(56.25px + 3.125%);
+    --cts-per-view: 5;
+  }
+}
