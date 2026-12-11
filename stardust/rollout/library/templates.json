@@ -1,0 +1,20 @@
+{
+  "total": 3,
+  "limit": 3,
+  "offset": 0,
+  "data": [
+    {
+      "key": "De herren anzuege grau",
+      "value": "https://content.da.live/aemcoder/72329309/library/templates/de-herren-anzuege-grau"
+    },
+    {
+      "key": "Listing",
+      "value": "https://content.da.live/aemcoder/72329309/library/templates/listing"
+    },
+    {
+      "key": "Us home",
+      "value": "https://content.da.live/aemcoder/72329309/library/templates/us-home"
+    }
+  ],
+  ":type": "sheet"
+}

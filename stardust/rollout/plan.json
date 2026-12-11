@@ -1,0 +1,1054 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-09T04:20:13.745Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-09T04:20:13.745Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "de-au-men-all-new-arrivals-beige",
+    "de-au-men-all-new-arrivals-blau",
+    "de-au-men-all-new-arrivals-braun",
+    "de-au-men-all-new-arrivals-gelb",
+    "de-au-men-all-new-arrivals-gold",
+    "de-au-men-all-new-arrivals-grau",
+    "de-au-men-all-new-arrivals-gruen",
+    "de-au-men-all-new-arrivals-lila",
+    "de-au-men-all-new-arrivals-natur",
+    "de-au-men-all-new-arrivals-pink",
+    "de-au-men-all-new-arrivals-rot",
+    "de-au-men-all-new-arrivals-schwarz",
+    "de-au-men-all-new-arrivals-silber",
+    "de-au-men-all-new-arrivals-weiss",
+    "de-herren-alle-kategorien-beige",
+    "de-herren-alle-kategorien-blau",
+    "de-herren-alle-kategorien-braun",
+    "de-herren-alle-kategorien-button-down-kragen",
+    "de-herren-alle-kategorien-cutaway-kragen",
+    "de-herren-alle-kategorien-gelb",
+    "de-herren-alle-kategorien-gemustert",
+    "de-herren-alle-kategorien-gold",
+    "de-herren-alle-kategorien-grau",
+    "de-herren-alle-kategorien-gruen",
+    "de-herren-alle-kategorien-hemdkragen",
+    "de-herren-alle-kategorien-kapuzenkragen",
+    "de-herren-alle-kategorien-kentkragen",
+    "de-herren-alle-kategorien-klappenkragen",
+    "de-herren-alle-kategorien-kragenlos",
+    "de-herren-alle-kategorien-lila",
+    "de-herren-alle-kategorien-natur",
+    "de-herren-alle-kategorien-orange",
+    "de-herren-alle-kategorien-pink",
+    "de-herren-alle-kategorien-rot",
+    "de-herren-alle-kategorien-schwarz",
+    "de-herren-alle-kategorien-silber",
+    "de-herren-alle-kategorien-spitzkragen",
+    "de-herren-alle-kategorien-stehkragen",
+    "de-herren-alle-kategorien-weiss",
+    "de-herren-alle-neuheiten-beige",
+    "de-herren-alle-neuheiten-blau",
+    "de-herren-alle-neuheiten-braun",
+    "de-herren-alle-neuheiten-gemustert",
+    "de-herren-alle-neuheiten-grau",
+    "de-herren-alle-neuheiten-gruen",
+    "de-herren-alle-neuheiten-natur",
+    "de-herren-alle-neuheiten-orange",
+    "de-herren-alle-neuheiten-rot",
+    "de-herren-alle-neuheiten-schwarz",
+    "de-herren-alle-neuheiten-silber",
+    "de-herren-alle-neuheiten-weiss",
+    "de-herren-anzuege-beige",
+    "de-herren-anzuege-blau",
+    "de-herren-anzuege-braun",
+    "de-herren-anzuege-gruen",
+    "de-herren-anzuege-rot",
+    "de-herren-anzuege-schwarz",
+    "de-herren-anzuege-weiss",
+    "de-herren-capsule-wardrobe-beige",
+    "de-herren-capsule-wardrobe-blau",
+    "de-herren-capsule-wardrobe-braun",
+    "de-herren-capsule-wardrobe-cutaway-kragen",
+    "de-herren-capsule-wardrobe-grau",
+    "de-herren-capsule-wardrobe-gruen",
+    "de-herren-capsule-wardrobe-kentkragen",
+    "de-herren-capsule-wardrobe-kragenlos",
+    "de-herren-capsule-wardrobe-natur",
+    "de-herren-capsule-wardrobe-rot",
+    "de-herren-capsule-wardrobe-schwarz",
+    "de-herren-capsule-wardrobe-silber",
+    "de-herren-capsule-wardrobe-stehkragen",
+    "de-herren-capsule-wardrobe-weiss",
+    "de-herren-casual-looks-fur-jeden-tag-beige",
+    "de-herren-casual-looks-fur-jeden-tag-blau",
+    "de-herren-casual-looks-fur-jeden-tag-braun",
+    "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+    "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+    "de-herren-casual-looks-fur-jeden-tag-gold",
+    "de-herren-casual-looks-fur-jeden-tag-grau",
+    "de-herren-casual-looks-fur-jeden-tag-gruen",
+    "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+    "de-herren-casual-looks-fur-jeden-tag-natur",
+    "de-herren-casual-looks-fur-jeden-tag-orange",
+    "de-herren-casual-looks-fur-jeden-tag-pink",
+    "de-herren-casual-looks-fur-jeden-tag-rot",
+    "de-herren-casual-looks-fur-jeden-tag-schwarz",
+    "de-herren-casual-looks-fur-jeden-tag-silber",
+    "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+    "de-herren-casual-looks-fur-jeden-tag-weiss",
+    "de-herren-mix-match-beige",
+    "de-herren-mix-match-blau",
+    "de-herren-mix-match-braun",
+    "de-herren-mix-match-grau",
+    "de-herren-mix-match-gruen",
+    "de-herren-mix-match-natur",
+    "de-herren-mix-match-pink",
+    "de-herren-mix-match-schwarz",
+    "de-herren-mix-match-weiss",
+    "de-herren-anzuege-grau",
+    "us-home"
+  ],
+  "steps": [
+    {
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "path": "/de/au-men-all-new-arrivals_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-blau",
+      "path": "/de/au-men-all-new-arrivals_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-braun",
+      "path": "/de/au-men-all-new-arrivals_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gelb",
+      "path": "/de/au-men-all-new-arrivals_gelb/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "path": "/de/au-men-all-new-arrivals_gold/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-grau",
+      "path": "/de/au-men-all-new-arrivals_grau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gruen",
+      "path": "/de/au-men-all-new-arrivals_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-lila",
+      "path": "/de/au-men-all-new-arrivals_lila/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-natur",
+      "path": "/de/au-men-all-new-arrivals_natur/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-pink",
+      "path": "/de/au-men-all-new-arrivals_pink/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-rot",
+      "path": "/de/au-men-all-new-arrivals_rot/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-schwarz",
+      "path": "/de/au-men-all-new-arrivals_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-silber",
+      "path": "/de/au-men-all-new-arrivals_silber/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-weiss",
+      "path": "/de/au-men-all-new-arrivals_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-beige",
+      "path": "/de/herren-alle-kategorien_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-blau",
+      "path": "/de/herren-alle-kategorien_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-braun",
+      "path": "/de/herren-alle-kategorien_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-button-down-kragen",
+      "path": "/de/herren-alle-kategorien_button-down-kragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-cutaway-kragen",
+      "path": "/de/herren-alle-kategorien_cutaway-kragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gelb",
+      "path": "/de/herren-alle-kategorien_gelb/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gemustert",
+      "path": "/de/herren-alle-kategorien_gemustert/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gold",
+      "path": "/de/herren-alle-kategorien_gold/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-grau",
+      "path": "/de/herren-alle-kategorien_grau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gruen",
+      "path": "/de/herren-alle-kategorien_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-hemdkragen",
+      "path": "/de/herren-alle-kategorien_hemdkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kapuzenkragen",
+      "path": "/de/herren-alle-kategorien_kapuzenkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kentkragen",
+      "path": "/de/herren-alle-kategorien_kentkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-klappenkragen",
+      "path": "/de/herren-alle-kategorien_klappenkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kragenlos",
+      "path": "/de/herren-alle-kategorien_kragenlos/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-lila",
+      "path": "/de/herren-alle-kategorien_lila/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-natur",
+      "path": "/de/herren-alle-kategorien_natur/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-orange",
+      "path": "/de/herren-alle-kategorien_orange/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-pink",
+      "path": "/de/herren-alle-kategorien_pink/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-rot",
+      "path": "/de/herren-alle-kategorien_rot/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-schwarz",
+      "path": "/de/herren-alle-kategorien_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-silber",
+      "path": "/de/herren-alle-kategorien_silber/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-spitzkragen",
+      "path": "/de/herren-alle-kategorien_spitzkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-stehkragen",
+      "path": "/de/herren-alle-kategorien_stehkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-kategorien-weiss",
+      "path": "/de/herren-alle-kategorien_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-beige",
+      "path": "/de/herren-alle-neuheiten_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-blau",
+      "path": "/de/herren-alle-neuheiten_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-braun",
+      "path": "/de/herren-alle-neuheiten_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gemustert",
+      "path": "/de/herren-alle-neuheiten_gemustert/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-grau",
+      "path": "/de/herren-alle-neuheiten_grau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gruen",
+      "path": "/de/herren-alle-neuheiten_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-natur",
+      "path": "/de/herren-alle-neuheiten_natur/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-orange",
+      "path": "/de/herren-alle-neuheiten_orange/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-rot",
+      "path": "/de/herren-alle-neuheiten_rot/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-schwarz",
+      "path": "/de/herren-alle-neuheiten_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-silber",
+      "path": "/de/herren-alle-neuheiten_silber/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-weiss",
+      "path": "/de/herren-alle-neuheiten_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-beige",
+      "path": "/de/herren-anzuege_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-blau",
+      "path": "/de/herren-anzuege_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-braun",
+      "path": "/de/herren-anzuege_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-gruen",
+      "path": "/de/herren-anzuege_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-rot",
+      "path": "/de/herren-anzuege_rot/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-schwarz",
+      "path": "/de/herren-anzuege_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-weiss",
+      "path": "/de/herren-anzuege_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-beige",
+      "path": "/de/herren-capsule-wardrobe_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-blau",
+      "path": "/de/herren-capsule-wardrobe_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-braun",
+      "path": "/de/herren-capsule-wardrobe_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+      "path": "/de/herren-capsule-wardrobe_cutaway-kragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-grau",
+      "path": "/de/herren-capsule-wardrobe_grau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-gruen",
+      "path": "/de/herren-capsule-wardrobe_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kentkragen",
+      "path": "/de/herren-capsule-wardrobe_kentkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "path": "/de/herren-capsule-wardrobe_kragenlos/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-natur",
+      "path": "/de/herren-capsule-wardrobe_natur/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-rot",
+      "path": "/de/herren-capsule-wardrobe_rot/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-schwarz",
+      "path": "/de/herren-capsule-wardrobe_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-silber",
+      "path": "/de/herren-capsule-wardrobe_silber/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-stehkragen",
+      "path": "/de/herren-capsule-wardrobe_stehkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-weiss",
+      "path": "/de/herren-capsule-wardrobe_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_gold/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_grau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_kentkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_natur/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_orange/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_pink/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_rot/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_silber/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_spitzkragen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+      "path": "/de/herren-casual-looks-fur-jeden-tag_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-beige",
+      "path": "/de/herren-mix-match_beige/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-blau",
+      "path": "/de/herren-mix-match_blau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-braun",
+      "path": "/de/herren-mix-match_braun/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-grau",
+      "path": "/de/herren-mix-match_grau/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-gruen",
+      "path": "/de/herren-mix-match_gruen/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-natur",
+      "path": "/de/herren-mix-match_natur/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-pink",
+      "path": "/de/herren-mix-match_pink/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-schwarz",
+      "path": "/de/herren-mix-match_schwarz/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-mix-match-weiss",
+      "path": "/de/herren-mix-match_weiss/",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-herren-anzuege-grau",
+      "path": "/de/herren-anzuege_grau",
+      "templateId": "de-herren-anzuege-grau",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "plp-header",
+          "edsBlockName": "plp-header"
+        },
+        {
+          "id": "category-teaser-slider",
+          "edsBlockName": "category-teaser-slider"
+        },
+        {
+          "id": "product-grid",
+          "edsBlockName": "product-grid"
+        },
+        {
+          "id": "popular-styles",
+          "edsBlockName": "popular-styles"
+        },
+        {
+          "id": "discover-more",
+          "edsBlockName": "discover-more"
+        },
+        {
+          "id": "seo-text",
+          "edsBlockName": "seo-text"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "us-home",
+      "path": "/us/home",
+      "templateId": "us-home",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "home-hero",
+          "edsBlockName": "home-hero"
+        },
+        {
+          "id": "top-categories",
+          "edsBlockName": "top-categories"
+        },
+        {
+          "id": "highlights",
+          "edsBlockName": "highlights"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

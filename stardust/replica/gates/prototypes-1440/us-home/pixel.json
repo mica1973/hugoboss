@@ -1,0 +1,327 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/us-home/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/us-home/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6654,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 172454,
+  "pct": 2.14,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/us-home/diff.png",
+  "masks": [
+    {
+      "yA": 1232,
+      "h": 576,
+      "yB": 1232
+    },
+    {
+      "yA": 4232,
+      "h": 36,
+      "yB": 4232
+    },
+    {
+      "yA": 4312,
+      "h": 136,
+      "yB": 4312
+    },
+    {
+      "yA": 4492,
+      "h": 316,
+      "yB": 4492
+    }
+  ],
+  "maskedRows": 1064,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.1
+    },
+    {
+      "y0": 6500,
+      "y1": 6654,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.56,
+    "differingPixels": 45323,
+    "compared": {
+      "width": 1440,
+      "height": 5588,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2277,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.8,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.9,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.8,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 6500,
+        "y1": 6655,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/us-home/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.27%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/us-home-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/us-home-proposed.html",
+      "source": "https://www.hugoboss.com/us/home",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "ae1681296a57ecb7",
+      "options": "085583add8d3066a",
+      "reference": "6e650d744ad4b78b",
+      "archetype": "2307db0a6ea93ccc",
+      "captures": "b4c032b8d93f983e",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "021b2aae7ead9be7",
+      "page content": "27fd62718480b899"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 20,
+          "textNodes": 117,
+          "controls": 95,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.hb-stories--invert",
+            "path": "div.hb-stories__wrapper > ul.hb-stories__track > li.hb-stories__item > a.hb-story",
+            "text": "men's jackets & coats",
+            "cutMin": 110,
+            "cutMax": 110
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.l_fadeInUpHint",
+            "path": "li.hb-stories__item.l_fadeInUpHint > div.hb-story.hb-story--video > span.hb-story__media > button.hb-story__toggle.hb-video-toggle",
+            "text": "play",
+            "cutMin": 110,
+            "cutMax": 110
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.l_fadeInUpHint",
+            "path": "ul.hb-stories__track > li.hb-stories__item.l_fadeInUpHint > div.hb-story.hb-story--video > a.hb-story__hit",
+            "text": "discover more",
+            "cutMin": 110,
+            "cutMax": 110
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.hb-stories.l_fadeInUpHint",
+            "path": "li.hb-stories__item.l_fadeInUpHint > div.hb-story.hb-story--video > div.hb-story__content > div.hb-story__copy",
+            "text": "seasonal wardrobe essentials",
+            "cutMin": 67,
+            "cutMax": 67
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 34,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-09T04:14:14.230Z"
+  }
+}

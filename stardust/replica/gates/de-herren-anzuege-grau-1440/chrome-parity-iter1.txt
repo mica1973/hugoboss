@@ -1,0 +1,15 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.hugoboss.com/de/herren-anzuege_grau/ (live side from cache stardust/replica/gates/de-herren-anzuege-grau-1440/chrome-live.json, probed 2026-12-09T02:02:34.346Z — delete the file to re-probe)
+  build: http://localhost:8791/de-herren-anzuege-grau-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 5/5 icons
+  region live:  header.main-header__wrapper.js-main-header — outermost <header>, box 0,75 1440×64; selector #wrapper > header
+  region build: header.hb-header — outermost <header>, box 0,75 1440×64; selector body > header
+  advisory     REST STATE: 1 live / 0 build text(s) inside panels not shown at rest left out (live: opacity:0 1; build: none) — --strict-names counts them
+
+■ footer: ✓ parity — 47 paired of 47/47 texts, 15/15 icons
+  region live:  footer#footer.footer__homepage[role=contentinfo] — [role=contentinfo] landmark, box 0,4693 1440×1287; selector #footer
+  region build: footer#footer.hb-footer — outermost <footer>, box 0,4693 1440×1287; selector #footer
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

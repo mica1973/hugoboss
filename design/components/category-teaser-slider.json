@@ -1,0 +1,58 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "category-teaser-slider",
+  "title": "Category teaser slider",
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".category-teaser-slider-container .default-content-wrapper h2",
+      "description": "Optional default-content head"
+    },
+    {
+      "part": "track",
+      "selector": ".cts-track",
+      "description": "Horizontal scroll track"
+    },
+    {
+      "part": "teaser",
+      "selector": ".cts-item",
+      "repeats": true,
+      "description": "Portrait image + bordered link button"
+    },
+    {
+      "part": "arrows",
+      "selector": ".cts-arrows",
+      "description": "Shown only when the track overflows"
+    }
+  ],
+  "properties": [
+    {
+      "name": "teasers",
+      "type": "list",
+      "part": "teaser",
+      "required": true,
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "labels",
+      "type": "list",
+      "description": "UI strings: previous | next",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

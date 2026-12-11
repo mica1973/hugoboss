@@ -1,0 +1,3816 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-09T14:26:00.210Z",
+  "width": 360,
+  "variable": [
+   "#verbolia-linking",
+   ".recommendationwrapper.more-products-content--visible",
+   ".simplepagination"
+  ],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_rot/",
+  "at": "2026-12-09T14:26:00.075Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3156,
+  "root": null,
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "p > b > a.dch-links-item.dch-links-item--released",
+    "x": 56,
+    "y": 7,
+    "w": 248,
+    "h": 30,
+    "text": "verlängerte rückgabefrist von bis zu 60 tagen",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "section#0EE48AB998CAD3D3D8C84DB834411B04 > div.dch-topbanner__button-wrapper > button.dch-topbanner__play_button",
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 39,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.main-header__inner > div.main-header__logo-wrapper > a.main-header__logo-link.js-main-header__logo-link",
+    "x": 16,
+    "y": 62,
+    "w": 166,
+    "h": 56,
+    "text": "",
+    "href": "/de/home"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item.header-icon-nav__item--search > button.header-icon-nav__button",
+    "x": 200,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "text": "suchen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.header-icon-nav__list > li.header-icon-nav__item > a.header-icon-nav__button.js--current-cart",
+    "x": 244,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "text": "warenkorb & kasse",
+    "href": "/de/cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.main-header__inner > div.main-header__burger-wrapper > button.main-header__burger.js-main-header__burger",
+    "x": 288,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "text": "menü"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.dy_unit.dy_smart_object_3225358 > div#dy_service_window-106389590 > button.dy_service_window-btn.dy_service_window-btn--animate",
+    "x": 298,
+    "y": 822,
+    "w": 50,
+    "h": 50,
+    "text": "ask hugo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 16,
+    "y": 134,
+    "w": 33,
+    "h": 21,
+    "text": "shop",
+    "href": "/de/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 73,
+    "y": 134,
+    "w": 43,
+    "h": 21,
+    "text": "herren",
+    "href": "/de/herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > a.breadcrumb__content-item",
+    "x": 140,
+    "y": 134,
+    "w": 57,
+    "h": 21,
+    "text": "kleidung",
+    "href": "/de/herren-alle-kategorien/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "li.breadcrumb__item > span.breadcrumb__content-item > span.breadcrumb__title.breadcrumb__title--no-underline",
+    "x": 220,
+    "y": 134,
+    "w": 131,
+    "h": 21,
+    "text": "Wardrobe Essentials"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#primary > div.search-result.js-search-result-container > h1.js-search-result-options__headline.search-result-options__headline",
+    "x": 0,
+    "y": 171,
+    "w": 360,
+    "h": 76,
+    "level": 1,
+    "text": "wardrobe essentials für herren rot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result.js-search-result-container > h1.js-search-result-options__headline.search-result-options__headline > span.search-result-options__headline-filter-text.font--copy2",
+    "x": 16,
+    "y": 219,
+    "w": 328,
+    "h": 28,
+    "text": "Rot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item.secondary-nav__item--active",
+    "x": 16,
+    "y": 278,
+    "w": 133,
+    "h": 26,
+    "text": "wardrobe essentials",
+    "href": "/de/herren-capsule-wardrobe/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 173,
+    "y": 278,
+    "w": 99,
+    "h": 26,
+    "text": "online specials",
+    "href": "/de/herren-casual-looks-fur-jeden-tag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-fade-out-slider.fade-out-slider > nav.secondary-nav.font--copy2 > a.secondary-nav__item",
+    "x": 296,
+    "y": 278,
+    "w": 48,
+    "h": 26,
+    "text": "anzüge",
+    "href": "/de/herren-anzuege/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result-options__container.js-search-result-options__container > div.search-result-options__filter-control.search-result-options__filter-control--is-hidden > button.js-open-refinements-button.search-result-options__filter-button",
+    "x": 16,
+    "y": 325,
+    "w": 191,
+    "h": 18,
+    "text": "filtern & sortieren (1)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 10,
+    "y": 379,
+    "w": 165,
+    "h": 250,
+    "text": "pallas poloshirt aus baumwolle, rot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_617.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 10,
+    "y": 379,
+    "w": 165,
+    "h": 250,
+    "text": "pallas poloshirt aus baumwolle, rot",
+    "file": "hbeu50553564_617_350"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--m > img.product-tile__container-image",
+    "x": 175,
+    "y": 379,
+    "w": 165,
+    "h": 250,
+    "text": "pallas poloshirt aus baumwolle, rot",
+    "file": "hbeu50553564_617_340"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 137,
+    "y": 387,
+    "w": 30,
+    "h": 30,
+    "text": "zur wunschliste hinzufügen: pallas poloshirt aus baumwolle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__gallery-wrapper > div.product-tile-plp__flags-wrapper.js-product-tile-plp__flags-wrapper > div.product-tile-plp__flag.font--small",
+    "x": 10,
+    "y": 387,
+    "w": 91,
+    "h": 21,
+    "text": "Größere Größen"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__gallery-wrapper > div.product-tile-plp__buttons > button#plpQuickshopButton-hbeu50553564_617",
+    "x": 135,
+    "y": 589,
+    "w": 32,
+    "h": 32,
+    "text": "schnelleinkauf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 10,
+    "y": 629,
+    "w": 165,
+    "h": 27,
+    "text": "pallas poloshirt aus baumwolle",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_617.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 10,
+    "y": 664,
+    "w": 45,
+    "h": 15,
+    "text": "109,95 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 10,
+    "y": 689,
+    "w": 22,
+    "h": 22,
+    "text": "rot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_617.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 13,
+    "y": 692,
+    "w": 16,
+    "h": 16,
+    "text": "rot",
+    "file": "hbeu50553564_617_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 40,
+    "y": 689,
+    "w": 22,
+    "h": 22,
+    "text": "rot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_641.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 43,
+    "y": 692,
+    "w": 16,
+    "h": 16,
+    "text": "rot",
+    "file": "hbeu50553564_641_SW"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button",
+    "x": 70,
+    "y": 689,
+    "w": 22,
+    "h": 22,
+    "text": "hellrot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_649.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-swatch-list__colors.swatch-list__colors > a.js-product-swatch.js-swatch-list__button > img.swatch-list__image",
+    "x": 73,
+    "y": 692,
+    "w": 16,
+    "h": 16,
+    "text": "hellrot",
+    "file": "hbeu50553564_649_SW"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.swatch-list__wrapper > div.js-swatch-list__colors-wrapper.swatch-list__colors-wrapper > button#color-swatch-container-80d6ef30ffe021388cd8ffc2a7",
+    "x": 92,
+    "y": 685,
+    "w": 40,
+    "h": 34,
+    "text": "+ 55"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.search-result-options__pagination-nav > nav.simplepagination > h3.simplepagination__title.mt--0",
+    "x": 16,
+    "y": 743,
+    "w": 328,
+    "h": 20,
+    "level": 3,
+    "text": "du hast 1 von 1 produkten angesehen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.recommendations__outer > div.js-recommendationwrapper.recommendationwrapper > h3.container-headline--modified.container-headline--recommendation",
+    "x": 0,
+    "y": 895,
+    "w": 360,
+    "h": 48,
+    "level": 3,
+    "text": "beliebteste styles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.recommendation.widget-initialized > div.tiles-container.recommendations > button.js-slides__button--prev.productrail__button",
+    "x": 248,
+    "y": 903,
+    "w": 40,
+    "h": 40,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.recommendation.widget-initialized > div.tiles-container.recommendations > button.js-slides__button--next.productrail__button",
+    "x": 304,
+    "y": 903,
+    "w": 40,
+    "h": 40,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 16,
+    "y": 967,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-black, schwarz",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--s > img.product-tile__container-image",
+    "x": 16,
+    "y": 967,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-b",
+    "file": "hbeu50495920_003_350"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 134,
+    "y": 975,
+    "w": 30,
+    "h": 30,
+    "text": "zur wunschliste hinzufügen: maine regular-fit jeans aus bequemem stretch-denim i"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 16,
+    "y": 1203,
+    "w": 156,
+    "h": 27,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-black",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 16,
+    "y": 1238,
+    "w": 40,
+    "h": 15,
+    "text": "99,95 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__brand-and-flags > span.product-tile-plp__info-flag.font--copy4",
+    "x": 54,
+    "y": 1259,
+    "w": 87,
+    "h": 15,
+    "text": "| Online Special"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > a.js-product-tile__product-image.js-product-tile__search-link",
+    "x": 188,
+    "y": 967,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in blau, blau",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile__image-container.js-product-tile-image-container > picture.product-tile__picture.product-tile__picture--s > img.product-tile__container-image",
+    "x": 188,
+    "y": 967,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in blau, ",
+    "file": "hbeu50501843_427_100"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.js-product-tile__product-image-container > div.slides.js-product-tile-swiper > button.toggle.js-wishlist-toggle",
+    "x": 306,
+    "y": 975,
+    "w": 30,
+    "h": 30,
+    "text": "zur wunschliste hinzufügen: maine regular-fit jeans aus bequemem stretch-denim i"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+    "x": 188,
+    "y": 1203,
+    "w": 156,
+    "h": 27,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in blau",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pricing > div.pricing__header > div.pricing__main-price.font--copy4",
+    "x": 188,
+    "y": 1238,
+    "w": 42,
+    "h": 15,
+    "text": "119,95 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.product-tile-plp__info-wrapper > div.product-tile-plp__brand-and-flags > span.product-tile-plp__info-flag.font--copy4",
+    "x": 226,
+    "y": 1259,
+    "w": 96,
+    "h": 15,
+    "text": "| Größere Größen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#wrapper > div#verbolia-linking > h2.similar-products-header",
+    "x": 16,
+    "y": 1314,
+    "w": 328,
+    "h": 24,
+    "level": 2,
+    "text": "entdecke mehr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1354,
+    "w": 328,
+    "h": 24,
+    "text": "sneakers für herren",
+    "href": "/de/v/sneakers-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1382,
+    "w": 328,
+    "h": 24,
+    "text": "jogginghosen für herren",
+    "href": "/de/v/jogginghosen-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1410,
+    "w": 328,
+    "h": 24,
+    "text": "schuhe für herren",
+    "href": "/de/v/schuhe-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1438,
+    "w": 328,
+    "h": 24,
+    "text": "armband herren",
+    "href": "/de/v/armband-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1466,
+    "w": 328,
+    "h": 24,
+    "text": "leinenhemden für herren",
+    "href": "/de/v/leinenhemden-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1494,
+    "w": 328,
+    "h": 24,
+    "text": "armbänder für herren",
+    "href": "/de/v/armbander-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1522,
+    "w": 328,
+    "h": 24,
+    "text": "herren lederarmbänder",
+    "href": "/de/v/herren-lederarmbander"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1550,
+    "w": 328,
+    "h": 24,
+    "text": "jeansjacken für herren im winter",
+    "href": "/de/v/jeansjacken-fur-herren-im-winter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1578,
+    "w": 328,
+    "h": 24,
+    "text": "herren herbstschuhe",
+    "href": "/de/v/herren-herbstschuhe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verbolia-linking > div.similar-products-list > a.similar-products-item",
+    "x": 16,
+    "y": 1606,
+    "w": 328,
+    "h": 24,
+    "text": "badeshorts dunkelblau herren",
+    "href": "/de/v/badeshorts-dunkelblau-herren"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-image-item.dch-image-item--landscape > picture.dch-image-item__picture > img.dch-image-item__picture.dch-image-item__fallback--small",
+    "x": 0,
+    "y": 1698,
+    "w": 360,
+    "h": 152,
+    "text": "boss_global",
+    "file": "261123_SAMZ_CAPESOUNIO26_JP1L6724_1504x6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "span.dch-textbox-item__copy-content > p > b",
+    "x": 128,
+    "y": 1877,
+    "w": 104,
+    "h": 18,
+    "text": "HUGO BOSS XP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-textbox-item__copy.dch-core__font__copy > span.dch-textbox-item__copy-content > p",
+    "x": 25,
+    "y": 1897,
+    "w": 310,
+    "h": 44,
+    "text": "Entdecke exklusive Angebote, Vorteile und Styles nur für Member. Deine Treue wir"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-textbox-item.dch-core-color--inherit > div.dch-textbox-item__link-items > a.dch-links-item.dch-links-item--released",
+    "x": 25,
+    "y": 1961,
+    "w": 310,
+    "h": 40,
+    "text": "jetzt registrieren",
+    "href": "/de/registration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 2026,
+    "w": 328,
+    "h": 65,
+    "text": "LOYALTY-PROGRAMM"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 2091,
+    "w": 328,
+    "h": 65,
+    "text": "DIE HUGO BOSS APP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 2156,
+    "w": 328,
+    "h": 65,
+    "text": "Kontakt & FAQ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 2221,
+    "w": 328,
+    "h": 65,
+    "text": "Services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__items.dch-footer__items-new > div.dch-footer__item > div.dch-footer__item-headline",
+    "x": 16,
+    "y": 2286,
+    "w": 328,
+    "h": 65,
+    "text": "Das Unternehmen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-socialbar.widget > div.dch-socialbar__headline",
+    "x": 16,
+    "y": 2415,
+    "w": 328,
+    "h": 20,
+    "text": "FOLLOW US"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-socialbar__appstore-wrapper > div.dch-socialbar__appstore-item > a",
+    "x": 45,
+    "y": 2527,
+    "w": 120,
+    "h": 15,
+    "text": "appstore",
+    "href": "/dk/app/hugo-boss/id336828564"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-socialbar__appstore-wrapper > div.dch-socialbar__appstore-item > a",
+    "x": 181,
+    "y": 2527,
+    "w": 135,
+    "h": 15,
+    "text": "google play",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__change-country > span.dch-links-item__text",
+    "x": 0,
+    "y": 2566,
+    "w": 360,
+    "h": 20,
+    "text": "Change country:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__change-country > a.dch-links-item.dch-links-item--readmore--white",
+    "x": 109,
+    "y": 2594,
+    "w": 142,
+    "h": 40,
+    "text": "deutschland",
+    "href": "/de/herren-capsule-wardrobe_rot/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 20,
+    "y": 2714,
+    "w": 99,
+    "h": 40,
+    "text": "widerruf erklären",
+    "href": "/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 158,
+    "y": 2714,
+    "w": 102,
+    "h": 40,
+    "text": "verbraucherrechte",
+    "href": "/de/consumer-rights/consumer-rights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 300,
+    "y": 2714,
+    "w": 40,
+    "h": 40,
+    "text": "faq",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 96,
+    "y": 2760,
+    "w": 60,
+    "h": 40,
+    "text": "impressum",
+    "href": "/de/about-hugo-boss/imprint/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 196,
+    "y": 2760,
+    "w": 69,
+    "h": 40,
+    "text": "datenschutz",
+    "href": "/de/privacy-statement/privacy-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 110,
+    "y": 2806,
+    "w": 139,
+    "h": 40,
+    "text": "barrierefreiheitserklärung",
+    "href": "/de/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 99,
+    "y": 2852,
+    "w": 161,
+    "h": 40,
+    "text": "datenschutz hugo boss xp",
+    "href": "/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 78,
+    "y": 2898,
+    "w": 204,
+    "h": 40,
+    "text": "datenschutz hugo boss newsletter",
+    "href": "/de/privacy-statement-newsletter/privacy-statement-newsletter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 66,
+    "y": 2944,
+    "w": 228,
+    "h": 40,
+    "text": "agb & informationen zum widerrufsrecht",
+    "href": "/de/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 39,
+    "y": 2990,
+    "w": 117,
+    "h": 40,
+    "text": "agb hugo boss xp",
+    "href": "/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 196,
+    "y": 2990,
+    "w": 125,
+    "h": 40,
+    "text": "nutzungsbedingungen",
+    "href": "/de/header-and-footer/terms-of-use/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 82,
+    "y": 3036,
+    "w": 117,
+    "h": 40,
+    "text": "cookie-einstellungen",
+    "href": "/de/herren-capsule-wardrobe_rot/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.dch-footer__bottom.invert > div.dch-footer__links > a.dch-links-item.dch-links-item--released",
+    "x": 238,
+    "y": 3036,
+    "w": 40,
+    "h": 40,
+    "text": "app",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "section.dch-footer.clearfix > div.dch-footer__bottom.invert > p.dch-footer__copyright",
+    "x": 0,
+    "y": 3076,
+    "w": 360,
+    "h": 80,
+    "text": "© 2026 HUGO BOSS All rights reserved."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.welcomeNotification__wrapper > div.welcomeNotification__flag > img.welcomeNotification__flag-icon",
+    "x": 29,
+    "y": 126,
+    "w": 50,
+    "h": 50,
+    "text": "flag-us",
+    "file": "US"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.welcomeNotification__wrapper > div.welcomeNotification__info-text-and-link > div.welcomeNotification__info-text.font--label2",
+    "x": 89,
+    "y": 126,
+    "w": 194,
+    "h": 30,
+    "text": "Want to visit our website for the United States?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#wrapper > div.js-notificationElement.notification > button.js-notificationClose.notification__button-close",
+    "x": 321,
+    "y": 106,
+    "w": 30,
+    "h": 30,
+    "text": "schließen"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 5,
+    "offPage": 42,
+    "textNodes": 87,
+    "controls": 81,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "a.product-tile-plp__title-link.font--label2",
+     "path": "article.product-tile-plp.js-product-tile > div.product-tile-plp__info-wrapper > div.product-tile-plp__title > a.product-tile-plp__title-link.font--label2",
+     "text": "pallas poloshirt aus baumwolle",
+     "cutMin": 9,
+     "cutMax": 230
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "button.dy_service_window-btn.dy_service_window-btn--animate",
+     "path": "div#dy_service_window-106389590 > button.dy_service_window-btn.dy_service_window-btn--animate > div.dy_service_window-btn__text > span",
+     "text": "ask hugo",
+     "cutMin": 41,
+     "cutMax": 41
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.js-fade-out-slider.fade-out-slider",
+     "path": "ol.breadcrumb__list.font--copy2 > li.breadcrumb__item > span.breadcrumb__content-item > span.breadcrumb__title.breadcrumb__title--no-underline",
+     "text": "wardrobe essentials",
+     "cutMin": 7,
+     "cutMax": 7
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot",
+  "at": "2026-12-09T14:25:54.907Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3155,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-topbanner-host > section.hb-topbanner > button.hb-topbanner-play",
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 39,
+    "text": "pause"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-topbanner-text > p > a",
+    "x": 56,
+    "y": 5,
+    "w": 248,
+    "h": 36,
+    "text": "verlängerte rückgabefrist von bis zu 60 tagen",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-logo-wrap > p > a.hb-header-logo",
+    "x": 16,
+    "y": 62,
+    "w": 166,
+    "h": 56,
+    "text": "hugo boss",
+    "href": "/de/home"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li > button.hb-header-icon-btn.hb-search-trigger",
+    "x": 200,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-header-icon-list > li > a.hb-header-icon-btn",
+    "x": 244,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "text": "warenkorb & kasse",
+    "href": "/de/cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-bar > div.hb-header-burger-wrap > button.hb-header-burger",
+    "x": 288,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "text": "menü"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-header-bar > div.hb-header-burger-wrap > button.hb-header-burger",
+    "x": 288,
+    "y": 62,
+    "w": 44,
+    "h": 56,
+    "label": "menü",
+    "value": "menü",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 134,
+    "w": 33,
+    "h": 21,
+    "text": "shop",
+    "href": "/de/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 73,
+    "y": 134,
+    "w": 43,
+    "h": 21,
+    "text": "herren",
+    "href": "/de/herren/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 141,
+    "y": 134,
+    "w": 57,
+    "h": 21,
+    "text": "kleidung",
+    "href": "/de/herren-alle-kategorien/"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-breadcrumbs > ul > li",
+    "x": 221,
+    "y": 134,
+    "w": 131,
+    "h": 21,
+    "label": "current",
+    "value": "wardrobe essentials",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-breadcrumbs > ul > li",
+    "x": 221,
+    "y": 134,
+    "w": 131,
+    "h": 21,
+    "text": "Wardrobe Essentials"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-results > div#plp-title > h1#wardrobe-essentials-für-herren-rot",
+    "x": 0,
+    "y": 171,
+    "w": 360,
+    "h": 76,
+    "level": 1,
+    "text": "wardrobe essentials für herren rot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#plp-title > h1#wardrobe-essentials-für-herren-rot > em",
+    "x": 16,
+    "y": 219,
+    "w": 328,
+    "h": 28,
+    "text": "Rot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > strong > a",
+    "x": 16,
+    "y": 278,
+    "w": 133,
+    "h": 26,
+    "text": "wardrobe essentials",
+    "href": "/de/herren-capsule-wardrobe/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 173,
+    "y": 278,
+    "w": 99,
+    "h": 26,
+    "text": "online specials",
+    "href": "/de/herren-casual-looks-fur-jeden-tag/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 296,
+    "y": 278,
+    "w": 48,
+    "h": 26,
+    "text": "anzüge",
+    "href": "/de/herren-anzuege/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-filterbar > div.plp-filter-row > button.plp-filter-btn",
+    "x": 16,
+    "y": 324,
+    "w": 18,
+    "h": 18,
+    "text": "filtern & sortieren (1)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-filterbar > div.plp-filter-row > button.plp-filter-btn",
+    "x": 16,
+    "y": 324,
+    "w": 18,
+    "h": 18,
+    "label": "filtern & sortieren (1)",
+    "value": "filtern & sortieren (1)",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-filter-row > div.plp-filter-label > p",
+    "x": 42,
+    "y": 324,
+    "w": 165,
+    "h": 18,
+    "text": "Filtern & sortieren (1)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-gallery-wrap > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 10,
+    "y": 378,
+    "w": 165,
+    "h": 250,
+    "text": "pallas poloshirt aus baumwolle, rot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_617.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 10,
+    "y": 378,
+    "w": 165,
+    "h": 250,
+    "text": "pallas poloshirt aus baumwolle, rot",
+    "file": "media_16d24b2acd9ecc95c649d09425512f56b2"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 175,
+    "y": 378,
+    "w": 165,
+    "h": 250,
+    "text": "pallas poloshirt aus baumwolle, rot",
+    "file": "media_15243787d66a6d81c3477b3f4fa7246507"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-gallery-wrap > div.hb-tile-media > button.hb-tile-wish",
+    "x": 137,
+    "y": 386,
+    "w": 30,
+    "h": 30,
+    "text": "zur wunschliste hinzufügen: pallas poloshirt aus baumwolle"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-media > div.hb-tile-buttons > button.hb-tile-quick",
+    "x": 135,
+    "y": 588,
+    "w": 32,
+    "h": 32,
+    "text": "schnelleinkauf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 10,
+    "y": 628,
+    "w": 165,
+    "h": 27,
+    "text": "pallas poloshirt aus baumwolle",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_617.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 10,
+    "y": 663,
+    "w": 45,
+    "h": 15,
+    "text": "109,95 €"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > strong > a",
+    "x": 10,
+    "y": 688,
+    "w": 22,
+    "h": 22,
+    "text": "rot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_617.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 13,
+    "y": 691,
+    "w": 16,
+    "h": 16,
+    "text": "rot",
+    "file": "media_1d3bd8df28396e99afe95ffd2d9ba38bd0"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 688,
+    "w": 22,
+    "h": 22,
+    "text": "rot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_641.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 43,
+    "y": 691,
+    "w": 16,
+    "h": 16,
+    "text": "rot",
+    "file": "media_1f82ee6997fe820b596ff6f5d531b9bf47"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 70,
+    "y": 688,
+    "w": 22,
+    "h": 22,
+    "text": "hellrot",
+    "href": "/de/pallas-poloshirt-aus-baumwolle/hbeu50553564_649.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 73,
+    "y": 691,
+    "w": 16,
+    "h": 16,
+    "text": "hellrot",
+    "file": "media_173198c68ae6b465484ba224282879e167"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-swatches > button.hb-tile-more",
+    "x": 92,
+    "y": 685,
+    "w": 40,
+    "h": 34,
+    "text": "+ 55"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.product-grid-container > div.default-content-wrapper.hb-pagination > h3#du-hast-1-von-1-produkten-angesehen",
+    "x": 16,
+    "y": 742,
+    "w": 328,
+    "h": 20,
+    "level": 3,
+    "text": "du hast 1 von 1 produkten angesehen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.popular-styles-container > div.default-content-wrapper > h3#beliebteste-styles",
+    "x": 0,
+    "y": 894,
+    "w": 360,
+    "h": 48,
+    "level": 3,
+    "text": "beliebteste styles"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.popular-styles-wrapper > div.popular-styles.block > button.hb-rail-btn.hb-rail-btn-prev",
+    "x": 248,
+    "y": 902,
+    "w": 40,
+    "h": 40,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.popular-styles-wrapper > div.popular-styles.block > button.hb-rail-btn.hb-rail-btn-next",
+    "x": 304,
+    "y": 902,
+    "w": 40,
+    "h": 40,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 16,
+    "y": 966,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-black, schwarz",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 16,
+    "y": 966,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-b",
+    "file": "media_19f84189fec7c68bfbad65d3dcebdbba4d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "x": 134,
+    "y": 974,
+    "w": 30,
+    "h": 30,
+    "text": "zur wunschliste hinzufügen: maine regular-fit jeans aus bequemem stretch-denim i"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 16,
+    "y": 1202,
+    "w": 156,
+    "h": 27,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-black",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-stay-black/hbeu50495920_003.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 16,
+    "y": 1237,
+    "w": 40,
+    "h": 15,
+    "text": "99,95 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-brand > p",
+    "x": 54,
+    "y": 1258,
+    "w": 87,
+    "h": 15,
+    "text": "| Online Special"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "x": 188,
+    "y": 966,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in blau, blau",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-slide > picture > img",
+    "x": 188,
+    "y": 966,
+    "w": 156,
+    "h": 236,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in blau, ",
+    "file": "media_1c75054a5e0110c8cbc11d207b5a43097d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "x": 306,
+    "y": 974,
+    "w": 30,
+    "h": 30,
+    "text": "zur wunschliste hinzufügen: maine regular-fit jeans aus bequemem stretch-denim i"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-title > p > a",
+    "x": 188,
+    "y": 1202,
+    "w": 156,
+    "h": 27,
+    "text": "maine regular-fit jeans aus bequemem stretch-denim in blau",
+    "href": "/de/maine-regular-fit-jeans-aus-bequemem-stretch-denim-in-blau/hbeu50501843_427.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-price > p",
+    "x": 188,
+    "y": 1237,
+    "w": 42,
+    "h": 15,
+    "text": "119,95 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hb-tile-info > div.hb-tile-brand > p",
+    "x": 226,
+    "y": 1258,
+    "w": 96,
+    "h": 15,
+    "text": "| Größere Größen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.discover-more-container > div.default-content-wrapper > h2#entdecke-mehr",
+    "x": 16,
+    "y": 1313,
+    "w": 328,
+    "h": 24,
+    "level": 2,
+    "text": "entdecke mehr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1353,
+    "w": 328,
+    "h": 24,
+    "text": "jogginghosen für herren",
+    "href": "/de/v/jogginghosen-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1381,
+    "w": 328,
+    "h": 24,
+    "text": "schuhe für herren",
+    "href": "/de/v/schuhe-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1409,
+    "w": 328,
+    "h": 24,
+    "text": "sneakers für herren",
+    "href": "/de/v/sneakers-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1437,
+    "w": 328,
+    "h": 24,
+    "text": "armband herren",
+    "href": "/de/v/armband-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1465,
+    "w": 328,
+    "h": 24,
+    "text": "leinenhemden für herren",
+    "href": "/de/v/leinenhemden-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1493,
+    "w": 328,
+    "h": 24,
+    "text": "armbänder für herren",
+    "href": "/de/v/armbander-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1521,
+    "w": 328,
+    "h": 24,
+    "text": "herren lederarmbänder",
+    "href": "/de/v/herren-lederarmbander"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1549,
+    "w": 328,
+    "h": 24,
+    "text": "italienische pullover für herren",
+    "href": "/de/v/italienische-pullover-fur-herren"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1577,
+    "w": 328,
+    "h": 24,
+    "text": "jeansjacken für herren im winter",
+    "href": "/de/v/jeansjacken-fur-herren-im-winter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": true,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 1605,
+    "w": 328,
+    "h": 24,
+    "text": "hosen von boss für herren",
+    "href": "/de/v/hosen-von-boss-fur-herren"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 1697,
+    "w": 360,
+    "h": 152,
+    "text": "boss_global",
+    "file": "media_1bfcde683c80adbba0e380daa40e3d4f41"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-copy > p.hb-footer-teaser-lead > strong",
+    "x": 128,
+    "y": 1876,
+    "w": 104,
+    "h": 18,
+    "text": "HUGO BOSS XP"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-box.l_fadeInUpHint > div.hb-footer-teaser-copy > p",
+    "x": 25,
+    "y": 1896,
+    "w": 310,
+    "h": 44,
+    "text": "Entdecke exklusive Angebote, Vorteile und Styles nur für Member. Deine Treue wir"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-teaser-links > p > a.hb-footer-teaser-cta",
+    "x": 25,
+    "y": 1960,
+    "w": 310,
+    "h": 40,
+    "text": "jetzt registrieren",
+    "href": "/de/registration"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2025,
+    "w": 328,
+    "h": 65,
+    "text": "loyalty-programm"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2025,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "loyalty-programm",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2090,
+    "w": 328,
+    "h": 65,
+    "text": "die hugo boss app"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-teasers > div.hb-footer-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2090,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "die hugo boss app",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2155,
+    "w": 328,
+    "h": 65,
+    "text": "kontakt & faq"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2155,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "kontakt & faq",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2220,
+    "w": 328,
+    "h": 65,
+    "text": "services"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2220,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "services",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2285,
+    "w": 328,
+    "h": 65,
+    "text": "das unternehmen"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-info-group.hb-footer-info-group-lists > div.hb-footer-col.hb-footer-col-list-col > div.hb-footer-col-head",
+    "x": 16,
+    "y": 2285,
+    "w": 328,
+    "h": 65,
+    "label": "trigger",
+    "value": "das unternehmen",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-social > div.hb-social-head > p",
+    "x": 16,
+    "y": 2414,
+    "w": 328,
+    "h": 20,
+    "text": "FOLLOW US"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 108,
+    "y": 2450,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/boss/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 148,
+    "y": 2450,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/hugoboss"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 188,
+    "y": 2450,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/hugoboss/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-links > li > a.hb-social-link",
+    "x": 228,
+    "y": 2450,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "href": "/c/boss"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-apps > li > a.hb-social-app",
+    "x": 45,
+    "y": 2498,
+    "w": 120,
+    "h": 43,
+    "text": "appstore",
+    "href": "/dk/app/hugo-boss/id336828564"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hb-social-apps > li > a.hb-social-app",
+    "x": 181,
+    "y": 2498,
+    "w": 135,
+    "h": 43,
+    "text": "google play",
+    "href": "/store/apps/details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-country > div.hb-country-label > p",
+    "x": 0,
+    "y": 2565,
+    "w": 360,
+    "h": 20,
+    "text": "Change country:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-country-link > p > a",
+    "x": 109,
+    "y": 2593,
+    "w": 142,
+    "h": 40,
+    "text": "deutschland",
+    "href": "/de/herren-capsule-wardrobe-rot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 2713,
+    "w": 99,
+    "h": 40,
+    "text": "widerruf erklären",
+    "href": "/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 158,
+    "y": 2713,
+    "w": 102,
+    "h": 40,
+    "text": "verbraucherrechte",
+    "href": "/de/consumer-rights/consumer-rights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 300,
+    "y": 2713,
+    "w": 40,
+    "h": 40,
+    "text": "faq",
+    "href": "/de/faq-help/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 96,
+    "y": 2759,
+    "w": 60,
+    "h": 40,
+    "text": "impressum",
+    "href": "/de/about-hugo-boss/imprint/about-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 2759,
+    "w": 69,
+    "h": 40,
+    "text": "datenschutz",
+    "href": "/de/privacy-statement/privacy-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 110,
+    "y": 2805,
+    "w": 139,
+    "h": 40,
+    "text": "barrierefreiheitserklärung",
+    "href": "/de/about-hugo-boss/accessibility-statement/accessibility-statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 99,
+    "y": 2851,
+    "w": 161,
+    "h": 40,
+    "text": "datenschutz hugo boss xp",
+    "href": "/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 78,
+    "y": 2897,
+    "w": 204,
+    "h": 40,
+    "text": "datenschutz hugo boss newsletter",
+    "href": "/de/privacy-statement-newsletter/privacy-statement-newsletter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 66,
+    "y": 2943,
+    "w": 228,
+    "h": 40,
+    "text": "agb & informationen zum widerrufsrecht",
+    "href": "/de/about-hugo-boss/terms-and-conditions/terms-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 39,
+    "y": 2989,
+    "w": 117,
+    "h": 40,
+    "text": "agb hugo boss xp",
+    "href": "/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 2989,
+    "w": 125,
+    "h": 40,
+    "text": "nutzungsbedingungen",
+    "href": "/de/header-and-footer/terms-of-use/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 82,
+    "y": 3035,
+    "w": 117,
+    "h": 40,
+    "text": "cookie-einstellungen",
+    "href": "/de/herren-capsule-wardrobe-rot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 238,
+    "y": 3035,
+    "w": 40,
+    "h": 40,
+    "text": "app",
+    "href": "/de/app/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hb-footer-bottom > div.hb-copyright > p",
+    "x": 0,
+    "y": 3075,
+    "w": 360,
+    "h": 80,
+    "text": "© 2026 HUGO BOSS All rights reserved."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 4,
+    "offPage": 49,
+    "textNodes": 85,
+    "controls": 92,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "a",
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "pallas poloshirt aus baumwolle",
+     "cutMin": 9,
+     "cutMax": 230
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.plp-breadcrumbs",
+     "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+     "text": "wardrobe essentials",
+     "cutMin": 8,
+     "cutMax": 8
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+     "text": "wardrobe essentials",
+     "clipper": "div.plp-breadcrumbs",
+     "rect": {
+      "l": 221,
+      "t": 133,
+      "r": 352,
+      "b": 151,
+      "w": 131,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 134,
+      "r": 344,
+      "b": 155,
+      "w": 328,
+      "h": 21
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 9,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "pallas poloshirt aus baumwolle",
+     "clipper": "a",
+     "rect": {
+      "l": 10,
+      "t": 640,
+      "r": 184,
+      "b": 655,
+      "w": 174,
+      "h": 15
+     },
+     "clip": {
+      "l": 10,
+      "t": 628,
+      "r": 175,
+      "b": 655,
+      "w": 165,
+      "h": 27
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 230,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-b",
+     "clipper": "a",
+     "rect": {
+      "l": 16,
+      "t": 1214,
+      "r": 402,
+      "b": 1229,
+      "w": 386,
+      "h": 15
+     },
+     "clip": {
+      "l": 16,
+      "t": 1202,
+      "r": 172,
+      "b": 1229,
+      "w": 156,
+      "h": 27
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 195,
+     "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+     "text": "maine regular-fit jeans aus bequemem stretch-denim in blau",
+     "clipper": "a",
+     "rect": {
+      "l": 188,
+      "t": 1214,
+      "r": 539,
+      "b": 1229,
+      "w": 351,
+      "h": 15
+     },
+     "clip": {
+      "l": 188,
+      "t": 1202,
+      "r": 344,
+      "b": 1229,
+      "w": 156,
+      "h": 27
+     },
+     "lines": 2
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 1,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "wardrobe essentials für herren rot",
+   "variable": false,
+   "origin": {
+    "link": 8,
+    "button": 4,
+    "text": 3,
+    "image": 4
+   },
+   "eds": {
+    "link": 8,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "du hast 1 von 1 produkten angesehen",
+   "variable": true,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "beliebteste styles",
+   "variable": true,
+   "origin": {
+    "link": 4,
+    "button": 4,
+    "text": 4,
+    "image": 2
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "entdecke mehr",
+   "variable": true,
+   "origin": {
+    "link": 10,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"schließen\" in band \"(top)\" (origin y 106) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "schließen"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"ask hugo\" in band \"du hast 1 von 1 produkten angesehen\" (origin y 822) not on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "ask hugo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"italienische pullover für herren\" served in band \"entdecke mehr\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "italienische pullover für herren"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hosen von boss für herren\" served in band \"entdecke mehr\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "hosen von boss für herren"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 2,
+  "missingButtons": 2,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 4,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 78,
+    "y": 7,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 154,
+    "y": 22,
+    "w": 52,
+    "h": 15
+   },
+   {
+    "x": 312,
+    "y": 839,
+    "w": 75,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 133,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 59,
+    "y": 133,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 73,
+    "y": 133,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 126,
+    "y": 133,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 140,
+    "y": 133,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 206,
+    "y": 133,
+    "w": 4,
+    "h": 18
+   },
+   {
+    "x": 220,
+    "y": 133,
+    "w": 131,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 168,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 192,
+    "w": 146,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 228,
+    "w": 22,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 277,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 173,
+    "y": 277,
+    "w": 99,
+    "h": 18
+   },
+   {
+    "x": 296,
+    "y": 277,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 42,
+    "y": 324,
+    "w": 165,
+    "h": 18
+   },
+   {
+    "x": 18,
+    "y": 390,
+    "w": 75,
+    "h": 13
+   },
+   {
+    "x": 10,
+    "y": 641,
+    "w": 174,
+    "h": 15
+   },
+   {
+    "x": 10,
+    "y": 641,
+    "w": 144,
+    "h": 15
+   },
+   {
+    "x": 10,
+    "y": 664,
+    "w": 45,
+    "h": 15
+   },
+   {
+    "x": 100,
+    "y": 692,
+    "w": 10,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 692,
+    "w": 13,
+    "h": 15
+   },
+   {
+    "x": 44,
+    "y": 743,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 892,
+    "w": 148,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 916,
+    "w": 84,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1215,
+    "w": 386,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1215,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1238,
+    "w": 40,
+    "h": 15
+   },
+   {
+    "x": 54,
+    "y": 1259,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 188,
+    "y": 1215,
+    "w": 351,
+    "h": 15
+   },
+   {
+    "x": 188,
+    "y": 1215,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 188,
+    "y": 1238,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 226,
+    "y": 1259,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1311,
+    "w": 164,
+    "h": 25
+   },
+   {
+    "x": 16,
+    "y": 1358,
+    "w": 108,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1386,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1414,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1442,
+    "w": 90,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1470,
+    "w": 140,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1498,
+    "w": 121,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1526,
+    "w": 133,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1554,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1582,
+    "w": 116,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1610,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 128,
+    "y": 1877,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 27,
+    "y": 1899,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1921,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 116,
+    "y": 1961,
+    "w": 128,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2048,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2113,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2178,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2243,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2308,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 2415,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 104,
+    "y": 2566,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 2602,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 2714,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 158,
+    "y": 2714,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 308,
+    "y": 2714,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2760,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 196,
+    "y": 2760,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 2806,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 99,
+    "y": 2852,
+    "w": 161,
+    "h": 15
+   },
+   {
+    "x": 78,
+    "y": 2898,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 2944,
+    "w": 228,
+    "h": 15
+   },
+   {
+    "x": 39,
+    "y": 2990,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 196,
+    "y": 2990,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 82,
+    "y": 3036,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 247,
+    "y": 3036,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 70,
+    "y": 3108,
+    "w": 219,
+    "h": 15
+   },
+   {
+    "x": 104,
+    "y": 126,
+    "w": 177,
+    "h": 15
+   },
+   {
+    "x": 104,
+    "y": 141,
+    "w": 80,
+    "h": 15
+   },
+   {
+    "x": 185,
+    "y": 166,
+    "w": 126,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 78,
+    "y": 6,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 154,
+    "y": 24,
+    "w": 52,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 133,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 73,
+    "y": 133,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 141,
+    "y": 133,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 221,
+    "y": 133,
+    "w": 131,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 168,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 192,
+    "w": 146,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 228,
+    "w": 22,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 277,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 173,
+    "y": 277,
+    "w": 99,
+    "h": 18
+   },
+   {
+    "x": 296,
+    "y": 277,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 42,
+    "y": 323,
+    "w": 165,
+    "h": 18
+   },
+   {
+    "x": 10,
+    "y": 640,
+    "w": 174,
+    "h": 15
+   },
+   {
+    "x": 10,
+    "y": 640,
+    "w": 144,
+    "h": 15
+   },
+   {
+    "x": 10,
+    "y": 663,
+    "w": 45,
+    "h": 15
+   },
+   {
+    "x": 100,
+    "y": 692,
+    "w": 7,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 692,
+    "w": 13,
+    "h": 15
+   },
+   {
+    "x": 44,
+    "y": 742,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 891,
+    "w": 148,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 915,
+    "w": 84,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1214,
+    "w": 386,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1214,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1237,
+    "w": 40,
+    "h": 15
+   },
+   {
+    "x": 54,
+    "y": 1258,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 188,
+    "y": 1214,
+    "w": 351,
+    "h": 15
+   },
+   {
+    "x": 188,
+    "y": 1214,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 188,
+    "y": 1237,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 226,
+    "y": 1258,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1310,
+    "w": 164,
+    "h": 25
+   },
+   {
+    "x": 16,
+    "y": 1357,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1385,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1413,
+    "w": 108,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1441,
+    "w": 90,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1469,
+    "w": 140,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1497,
+    "w": 121,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1525,
+    "w": 133,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1553,
+    "w": 167,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1581,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 1609,
+    "w": 145,
+    "h": 15
+   },
+   {
+    "x": 128,
+    "y": 1876,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 27,
+    "y": 1898,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1920,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 116,
+    "y": 1963,
+    "w": 128,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2047,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2112,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2177,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2242,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2307,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 2414,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 104,
+    "y": 2565,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 2603,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 2713,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 158,
+    "y": 2713,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 308,
+    "y": 2713,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 96,
+    "y": 2759,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 196,
+    "y": 2759,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 2805,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 99,
+    "y": 2851,
+    "w": 161,
+    "h": 15
+   },
+   {
+    "x": 78,
+    "y": 2897,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 2943,
+    "w": 228,
+    "h": 15
+   },
+   {
+    "x": 39,
+    "y": 2989,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 196,
+    "y": 2989,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 82,
+    "y": 3035,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 247,
+    "y": 3035,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 70,
+    "y": 3107,
+    "w": 219,
+    "h": 15
+   }
+  ]
+ }
+}

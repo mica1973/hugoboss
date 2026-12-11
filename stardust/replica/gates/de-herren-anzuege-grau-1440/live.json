@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+  "width": 1440,
+  "at": "2026-12-09T01:47:03.698Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-09T01:47:03.698Z",
+    "height": 5980
+  }
+}

@@ -1,0 +1,93 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T12:45:10.872Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 2,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [
+   "#verbolia-linking=.discover-more-container",
+   ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+   ".simplepagination=.hb-pagination"
+  ],
+  "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 14,
+   "offPage": 1,
+   "textNodes": 210,
+   "controls": 351,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 12,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "regular-fit sakko aus einem gemusterten woll-mix",
+    "cutMin": 3,
+    "cutMax": 106
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "text": "",
+    "cutMin": 220,
+    "cutMax": 220
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail-viewport",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "zweiteiler aus schurwoll-mix",
+    "cutMin": 220,
+    "cutMax": 220
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 105,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 16,
+   "offPage": 7,
+   "textNodes": 373,
+   "controls": 347,
+   "total": 105
+  },
+  "source": "content-presence"
+ }
+}

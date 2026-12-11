@@ -1,0 +1,77 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "popular-styles",
+  "title": "Popular styles rail",
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".popular-styles-container .default-content-wrapper h3",
+      "description": "Default-content head, styled in place"
+    },
+    {
+      "part": "buttons",
+      "selector": ".hb-rail-btn",
+      "description": "Previous / next, black circles above the track"
+    },
+    {
+      "part": "track",
+      "selector": ".hb-rail-track",
+      "description": "Scroll container running to the viewport edge"
+    },
+    {
+      "part": "tile",
+      "selector": ".hb-rail-item",
+      "repeats": true,
+      "description": "156px / 300px at 1280px+; brand logo line instead of swatches"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tiles",
+      "type": "list",
+      "part": "tile",
+      "required": true,
+      "of": [
+        {
+          "name": "images",
+          "type": "list",
+          "of": [
+            {
+              "name": "image",
+              "type": "image"
+            }
+          ]
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "price",
+          "type": "text"
+        },
+        {
+          "name": "vat",
+          "type": "text"
+        },
+        {
+          "name": "brand",
+          "type": "text",
+          "description": "<em>brand</em> (logo) + flag text"
+        }
+      ]
+    },
+    {
+      "name": "labels",
+      "type": "list",
+      "description": "UI strings: previous | next | wishlist",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

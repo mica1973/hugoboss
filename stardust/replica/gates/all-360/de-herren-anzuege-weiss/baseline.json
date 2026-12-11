@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:22:43.068Z",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_weiss/",
+  "width": 360,
+  "vh": 900,
+  "height": 3132,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 14,
+    "chains": 12,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3132,
+    "pct": 0.09,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3132,
+    3132
+  ],
+  "noiseFloor": 0.09,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1412,
+      "h": 56,
+      "pct": 3.2
+    },
+    {
+      "y": 1492,
+      "h": 36,
+      "pct": 4
+    },
+    {
+      "y": 1572,
+      "h": 36,
+      "pct": 4
+    }
+  ],
+  "variableShare": 4.09,
+  "maskArg": "1412:56,1492:36,1572:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:23:09.458Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

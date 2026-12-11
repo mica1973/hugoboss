@@ -1,0 +1,4738 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-09T04:19:59.785Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-09T16:08:29.546Z",
+  "pages": [
+    {
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "path": "/de/au-men-all-new-arrivals-beige",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d2be68c81e8c62f90b4cd2ee0a01f1ef1faf3093b9b1bd55b8be490b4d8a53f8",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-beige",
+        "deployedAt": "2026-12-09T05:54:14.671Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-blau",
+      "path": "/de/au-men-all-new-arrivals-blau",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:52f4feba8538afc66173e8aadc21f508b5de0e500c8cfa6e6d82bfa2c3792371",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-blau",
+        "deployedAt": "2026-12-09T05:54:14.534Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-braun",
+      "path": "/de/au-men-all-new-arrivals-braun",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:580860df9a9be82f23c189946913f62ed1fe4cd21a223edee6f2bde1b4ac0728",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-braun",
+        "deployedAt": "2026-12-09T05:54:14.627Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gelb",
+      "path": "/de/au-men-all-new-arrivals-gelb",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:288e53f1ea4abb942e10ccf3868899324bfdc23fb16d3ea8b1f2212e618d4a7a",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-gelb.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gelb/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gelb",
+        "deployedAt": "2026-12-09T05:54:14.979Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "path": "/de/au-men-all-new-arrivals-gold",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4643ca52d3a3b934c53ab869893908f087f69c6cf1b4bf7e7c566da9f26ac6e7",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-gold.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gold/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gold",
+        "deployedAt": "2026-12-09T05:54:15.025Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-grau",
+      "path": "/de/au-men-all-new-arrivals-grau",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:714a21a252dd9c219871facb5853aff220fd6389e7944d49696c69ef3ca67b3b",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-grau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_grau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-grau",
+        "deployedAt": "2026-12-09T05:54:14.761Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gruen",
+      "path": "/de/au-men-all-new-arrivals-gruen",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cd1c9526f3f126de749caff459c2cc685af035a654f1ef9bdf44db1231dd42d0",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-gruen",
+        "deployedAt": "2026-12-09T05:54:14.805Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-lila",
+      "path": "/de/au-men-all-new-arrivals-lila",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4157ef90c3a41ddd171b9728aa75f972b7cbdf7e36a814196029699820f6482c",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-lila.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_lila/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-lila",
+        "deployedAt": "2026-12-09T05:54:15.071Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-natur",
+      "path": "/de/au-men-all-new-arrivals-natur",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c00032fc90d21b8b79f769a32801b56844ef37270572f3af7647857666a21d1e",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-natur.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_natur/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-natur",
+        "deployedAt": "2026-12-09T05:54:14.717Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-pink",
+      "path": "/de/au-men-all-new-arrivals-pink",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b17aae4355755e568c00d192d0a548dc8848069dbd3c449725b9031be2ef80f3",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-pink.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_pink/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-pink",
+        "deployedAt": "2026-12-09T05:54:14.848Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-rot",
+      "path": "/de/au-men-all-new-arrivals-rot",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:df2b6b8703009612ffeb63e3042fe6ec5fc5be61161f0957e215e9261a78716e",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-rot.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_rot/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-rot",
+        "deployedAt": "2026-12-09T05:54:14.890Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-schwarz",
+      "path": "/de/au-men-all-new-arrivals-schwarz",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d33c9915884bf8a7de5a83a9551469b96968eadfb65b019a8f27b29a8ce91bc0",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-schwarz",
+        "deployedAt": "2026-12-09T05:54:14.486Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-silber",
+      "path": "/de/au-men-all-new-arrivals-silber",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2720b98175b4262e26a185b13e79a682c1f929203ef1dd48d98e6f0821689a3d",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-silber.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_silber/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-silber",
+        "deployedAt": "2026-12-09T05:54:14.936Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-weiss",
+      "path": "/de/au-men-all-new-arrivals-weiss",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:14dd114c628315c0cc5317354e2e54d0eb7b13c14aa306705169da2dae283e4c",
+        "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/au-men-all-new-arrivals_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/au-men-all-new-arrivals-weiss",
+        "deployedAt": "2026-12-09T05:54:14.582Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.48,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-beige",
+      "path": "/de/herren-alle-kategorien-beige",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:87d78aaeb962b3062b4feeade4420be05456f51efdd3b3d70487261e8d767980",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-beige",
+        "deployedAt": "2026-12-09T05:54:15.350Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-blau",
+      "path": "/de/herren-alle-kategorien-blau",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e6ac3cbcc98738b547814d52d0adc0b2bd79eb45c22d2f8142fe9146e9376203",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-blau",
+        "deployedAt": "2026-12-09T05:54:15.114Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-braun",
+      "path": "/de/herren-alle-kategorien-braun",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c138ba1dadf5baa238f91fe7919e64f0be913d45d61778010d078f1f2b5e42d7",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-braun",
+        "deployedAt": "2026-12-09T05:54:15.255Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-button-down-kragen",
+      "path": "/de/herren-alle-kategorien-button-down-kragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9be0eabaf1e77c52dfe6e56c83ef975b66eedd6997fc73ac79eb042c33753d02",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-button-down-kragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_button-down-kragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-button-down-kragen",
+        "deployedAt": "2026-12-09T05:59:38.912Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-cutaway-kragen",
+      "path": "/de/herren-alle-kategorien-cutaway-kragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:eaeb255f9a013ef13e4429f49ccfa1b90751cab1a33104d17ef413cff1b10d5c",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-cutaway-kragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_cutaway-kragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-cutaway-kragen",
+        "deployedAt": "2026-12-09T05:59:38.822Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gelb",
+      "path": "/de/herren-alle-kategorien-gelb",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ceeb9a02a4c87f275a84798b0beb612afd451c39408d466218999dcf7b72fd48",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gelb.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_gelb/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gelb",
+        "deployedAt": "2026-12-09T05:59:38.589Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gemustert",
+      "path": "/de/herren-alle-kategorien-gemustert",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c42a9ceab29ae289da80e3d996729b99ebb8ca1ff10397fb4739a54baf5dcb7d",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gemustert.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_gemustert/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gemustert",
+        "deployedAt": "2026-12-09T05:59:38.730Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gold",
+      "path": "/de/herren-alle-kategorien-gold",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:01cb6db3d708dfcb45be97d24084b36855e6b08789948ac6a6126c141d22630d",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gold.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_gold/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gold",
+        "deployedAt": "2026-12-09T05:59:38.636Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-grau",
+      "path": "/de/herren-alle-kategorien-grau",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:81edb500211dcf024e042e7dd319115d7b6329367615ffa395edefba1cde84f1",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-grau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_grau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-grau",
+        "deployedAt": "2026-12-09T05:54:15.304Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gruen",
+      "path": "/de/herren-alle-kategorien-gruen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:65c6a603be6d973a952f70d4e6617e2d371856ff52008fac63a12ec573f2aaf2",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-gruen",
+        "deployedAt": "2026-12-09T05:59:38.300Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-hemdkragen",
+      "path": "/de/herren-alle-kategorien-hemdkragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f3bcc75c928e316d94ec29b1dea13f303cfdbdbe5610a4226513079cde3e6a46",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-hemdkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_hemdkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-hemdkragen",
+        "deployedAt": "2026-12-09T05:59:39.061Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.12,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kapuzenkragen",
+      "path": "/de/herren-alle-kategorien-kapuzenkragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1f63a9ba3ee742f3ebf810c1ab9f4bdcac21da9df0a83b7df715a68f7f6d6dda",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-kapuzenkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_kapuzenkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kapuzenkragen",
+        "deployedAt": "2026-12-09T05:59:39.009Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kentkragen",
+      "path": "/de/herren-alle-kategorien-kentkragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c662c1094d9dfa4e95b843c44961014137826812bcef557f8288b176bc322dd1",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-kentkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_kentkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kentkragen",
+        "deployedAt": "2026-12-09T05:59:38.779Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-klappenkragen",
+      "path": "/de/herren-alle-kategorien-klappenkragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:96b8033e1b75b18356acc20ee2f10bcde02f5b608e271e3a28880a1f00cdd4b7",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-klappenkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_klappenkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-klappenkragen",
+        "deployedAt": "2026-12-09T05:59:39.107Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kragenlos",
+      "path": "/de/herren-alle-kategorien-kragenlos",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ee296e80817923ee2fb80f933602e421df79fe65816cfadd4528e4524e019537",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-kragenlos.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_kragenlos/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-kragenlos",
+        "deployedAt": "2026-12-09T05:59:39.153Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-lila",
+      "path": "/de/herren-alle-kategorien-lila",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:90baed01a626bbc34ff6221f3ce01f9b913273bfdc4d1911886ea356890de051",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-lila.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_lila/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-lila",
+        "deployedAt": "2026-12-09T05:59:38.685Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-natur",
+      "path": "/de/herren-alle-kategorien-natur",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:95ed12b46f5613d8bb9f973c9b4ae270c2e3998a18c7ae256e7cfa32e36498b7",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-natur.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_natur/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-natur",
+        "deployedAt": "2026-12-09T05:59:38.346Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-orange",
+      "path": "/de/herren-alle-kategorien-orange",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:825afc020c4ddad98bcf3291ae3bc6b08e8d42c52a93def508d0cf3eaa74f59b",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-orange.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_orange/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-orange",
+        "deployedAt": "2026-12-09T05:59:38.483Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-pink",
+      "path": "/de/herren-alle-kategorien-pink",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:56f244c7174a33b21558531a30046c1f0bbc9f616a5ecdf8d6da4486f1428836",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-pink.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_pink/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-pink",
+        "deployedAt": "2026-12-09T05:59:38.437Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-rot",
+      "path": "/de/herren-alle-kategorien-rot",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:306ea7af99551ceeb14091016fa4f260aad9f3ca76f0ac6fdb413f7833b8ddce",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-rot.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_rot/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-rot",
+        "deployedAt": "2026-12-09T05:59:38.391Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-schwarz",
+      "path": "/de/herren-alle-kategorien-schwarz",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:feef50dee5fdf65ac7b722a70ca931946236ff9655a0fabad09177e8a850096a",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-schwarz",
+        "deployedAt": "2026-12-09T05:54:15.157Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-silber",
+      "path": "/de/herren-alle-kategorien-silber",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3597ec803167ef7a113f77ac4fd40acf654f85ed37c64d210cbc2f0aa45971a7",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-silber.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_silber/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber",
+        "deployedAt": "2026-12-09T05:59:38.540Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-spitzkragen",
+      "path": "/de/herren-alle-kategorien-spitzkragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:17c13912c13bdad580b79e969c10fe732c4bd636a49676c056a21ec54026eca0",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-spitzkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_spitzkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-spitzkragen",
+        "deployedAt": "2026-12-09T05:59:38.958Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-stehkragen",
+      "path": "/de/herren-alle-kategorien-stehkragen",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:62dfd3f6abbd60307adf63f93f35c84a137d1739a9ab092998160de1ce1c7e7a",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-stehkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_stehkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-stehkragen",
+        "deployedAt": "2026-12-09T05:59:38.871Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-kategorien-weiss",
+      "path": "/de/herren-alle-kategorien-weiss",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bde7e3ba5b1a35c4de87bd9dbd5a166ac9c1cfd28b2db27f53a198fc22c1db71",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-kategorien_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-weiss",
+        "deployedAt": "2026-12-09T05:54:15.209Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.11,
+          "heightDelta": 50,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-beige",
+      "path": "/de/herren-alle-neuheiten-beige",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5fd2216e90205486c25fe3d9e1eb13d5a7b16bc43a11d6c74d5fcaf61bb974db",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-beige",
+        "deployedAt": "2026-12-09T05:54:14.210Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 25.85,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-blau",
+      "path": "/de/herren-alle-neuheiten-blau",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a3d93669e102ed82b563d2bac22f713fc767a89bbac690999f8da8bca79cb86c",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-blau",
+        "deployedAt": "2026-12-09T05:54:13.967Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.04,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-braun",
+      "path": "/de/herren-alle-neuheiten-braun",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9a957e88204aca946a78e66f673ccd4f4efc04a27c9f1cc116fa032f1cdab56d",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-braun",
+        "deployedAt": "2026-12-09T05:54:14.015Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.31,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gemustert",
+      "path": "/de/herren-alle-neuheiten-gemustert",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dfca06aea18a30bc0cfe8fcd961b1062c8a6981d0035d289d479185dfcad4df5",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-gemustert.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_gemustert/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gemustert",
+        "deployedAt": "2026-12-09T05:54:14.345Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 22.12,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-grau",
+      "path": "/de/herren-alle-neuheiten-grau",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:18bc21e27a014ece518f48671db643c6db7b6437d9d15d913fff335c2c253294",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-grau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_grau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-grau",
+        "deployedAt": "2026-12-09T05:54:14.065Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.7,
+          "heightDelta": 95,
+          "clipped": 3,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel aligned 12.1% (unaligned 36.7%) > 10%",
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gruen",
+      "path": "/de/herren-alle-neuheiten-gruen",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7368ede9916552d22b9cbbbd3b26fa486e16d7f919a3d3365a522f5b0a992724",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-gruen",
+        "deployedAt": "2026-12-09T05:54:14.257Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.56,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel aligned 10.82% (unaligned 23.56%) > 10%",
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-natur",
+      "path": "/de/herren-alle-neuheiten-natur",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d5bf46d6ec03fe6ba1bc75faadafe31ae16f8b35109f3b88e1b866f8a086e773",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-natur.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_natur/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur",
+        "deployedAt": "2026-12-09T05:54:14.165Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 28.89,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-orange",
+      "path": "/de/herren-alle-neuheiten-orange",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8ed28bd263023bbb252d62ef7b1693d08afa2c057c04616d95e86abf0c77df25",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-orange.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_orange/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-orange",
+        "deployedAt": "2026-12-09T05:54:14.393Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.37,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-rot",
+      "path": "/de/herren-alle-neuheiten-rot",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:487f5a01268f737578470b138d79b31cfab021eff5072af23f2ca6a55c1e5d58",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-rot.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_rot/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-rot",
+        "deployedAt": "2026-12-09T05:54:14.300Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 22.83,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-schwarz",
+      "path": "/de/herren-alle-neuheiten-schwarz",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:eca8deea31f3aebd014c71d0fed2e79b885c8cb10d83eb792be9cdb414843241",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-schwarz",
+        "deployedAt": "2026-12-09T05:54:13.921Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 35.27,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-silber",
+      "path": "/de/herren-alle-neuheiten-silber",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f294329a3a0b9a8fe4f1e3b496adbe0edfa0ab93e048e3da0579bd3ea4f8e1a7",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-silber.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_silber/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-silber",
+        "deployedAt": "2026-12-09T05:54:14.441Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.73,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-weiss",
+      "path": "/de/herren-alle-neuheiten-weiss",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a5e678bf2ed090332083b6fdb98298c60a9d6b5e6f0dea45915929ea99d69646",
+        "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-alle-neuheiten_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-weiss",
+        "deployedAt": "2026-12-09T05:54:14.116Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 31.52,
+          "heightDelta": 95,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-beige",
+      "path": "/de/herren-anzuege-beige",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f6ad877ae1e2ae6e1732a517c2dcb9241310a0d2b7ffd56e92c6bef04d936d2e",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige",
+        "deployedAt": "2026-12-09T06:01:46.192Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.61,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-blau",
+      "path": "/de/herren-anzuege-blau",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:592c44e9a484cc28dddf61b2585806d52315ef64387257923108d6f5a37c4511",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau",
+        "deployedAt": "2026-12-09T06:01:46.035Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-braun",
+      "path": "/de/herren-anzuege-braun",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7a6e80ab71e4527cfdc4e39e5f779366e85dc01581206fc6a4f43a3ad4ff7b64",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun",
+        "deployedAt": "2026-12-09T06:01:46.090Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.12,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-grau",
+      "path": "/de/herren-anzuege-grau",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual",
+      "templateId": "de-herren-anzuege-grau",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/herren-anzuege_grau/index.html",
+        "metaJson": "stardust/migrated/de/herren-anzuege_grau/_meta.json",
+        "sourceHash": "sha256:a380b1b55b8e030cc2bf417ab0389c92782abf3889d2ba59910c5daa30cf69cb",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_grau/"
+      },
+      "blocks": [
+        "plp-header",
+        "category-teaser-slider",
+        "product-grid",
+        "popular-styles",
+        "discover-more",
+        "seo-text"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau",
+        "deployedAt": "2026-12-09T05:26:03.213Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.22,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-gruen",
+      "path": "/de/herren-anzuege-gruen",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1402ed31a9fff5acd8df35cf84eddd88b9a5af41f97a7029e5ec526039a51d4e",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-gruen",
+        "deployedAt": "2026-12-09T06:01:46.138Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.89,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-rot",
+      "path": "/de/herren-anzuege-rot",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1d425f62a8aace3b49e7d79c58a7e6f7f5ce6ddf6a656bb00d9e2606b579aa3d",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-rot.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_rot/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-rot",
+        "deployedAt": "2026-12-09T06:01:46.312Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.46,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-schwarz",
+      "path": "/de/herren-anzuege-schwarz",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bece778aa41d106afd741866f6dcd9393f5fa209490b29845a0cdd96daef3c48",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz",
+        "deployedAt": "2026-12-09T06:01:46.258Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.38,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-anzuege-weiss",
+      "path": "/de/herren-anzuege-weiss",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8d3562746d03516c28f95c8391c093ceabd5c92e76d3a650484f6e61f787abc3",
+        "currentStatePath": "stardust/current/pages/de-herren-anzuege-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-anzuege_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-weiss",
+        "deployedAt": "2026-12-09T06:01:46.376Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.29,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-beige",
+      "path": "/de/herren-capsule-wardrobe-beige",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:903f2aa591ed0be67e13150e734cf8ad64d58745f9a13ca818dbac738d9ae5e1",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-beige",
+        "deployedAt": "2026-12-09T05:59:39.379Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.12,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-blau",
+      "path": "/de/herren-capsule-wardrobe-blau",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9759c1fe02142f3163eb84371572436e7442e3d57b70e9762fe7988cc62ca4e6",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-blau",
+        "deployedAt": "2026-12-09T05:59:39.245Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.77,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-braun",
+      "path": "/de/herren-capsule-wardrobe-braun",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7956c0605bb1c7630440f12160018c86b958946641fcec831c9764e1b9708a9e",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-braun",
+        "deployedAt": "2026-12-09T05:59:39.424Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+      "path": "/de/herren-capsule-wardrobe-cutaway-kragen",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:39f3cff1c77da34aa9ac7fe158a9858b3323d04db3cea034af3fd09c85ae0a70",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-cutaway-kragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen",
+        "deployedAt": "2026-12-09T05:59:39.693Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.16,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-grau",
+      "path": "/de/herren-capsule-wardrobe-grau",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:99635e1e989b31ac130618dd6912c22ddc47249daaf62ad92998093aff467762",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-grau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_grau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau",
+        "deployedAt": "2026-12-09T05:59:39.333Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.21,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-gruen",
+      "path": "/de/herren-capsule-wardrobe-gruen",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9ead72b29bf96568ce988ccfd6ed20d47b41933609da34c1e8a4f694681df23b",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-gruen",
+        "deployedAt": "2026-12-09T05:59:39.472Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.1,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kentkragen",
+      "path": "/de/herren-capsule-wardrobe-kentkragen",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:49ddae6b343dd676e3f9f4be2384f759c6b0eff57fe723ca069d405cf6b1ed77",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-kentkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_kentkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen",
+        "deployedAt": "2026-12-09T05:59:39.648Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.53,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "path": "/de/herren-capsule-wardrobe-kragenlos",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7c42304d408032f9c871c427c3ab608a6a258869bfb6311774d258d62ad5be2e",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-kragenlos.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_kragenlos/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kragenlos",
+        "deployedAt": "2026-12-09T06:01:44.997Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.44,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-natur",
+      "path": "/de/herren-capsule-wardrobe-natur",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bec0983a336150011831791cc224c861b4f56eb084ff41ec3aa38dba3d51ed05",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-natur.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_natur/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-natur",
+        "deployedAt": "2026-12-09T05:59:39.520Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.12,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-rot",
+      "path": "/de/herren-capsule-wardrobe-rot",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:78a3ab01d19ae807fee113183467c4a785670c35f96296e79eba386228673b1b",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-rot.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_rot/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-rot",
+        "deployedAt": "2026-12-09T05:59:39.565Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.28,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-schwarz",
+      "path": "/de/herren-capsule-wardrobe-schwarz",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:52f39afae6e79fde49f051f75f6d17ce8779b8d7a3a0b49b7d4ff519cb60febe",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-schwarz",
+        "deployedAt": "2026-12-09T05:59:39.197Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.4,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-silber",
+      "path": "/de/herren-capsule-wardrobe-silber",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b9dba90358f9dfeb65e290f2f263b885e21e448f70ba9b98db2c32d184f444b6",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-silber.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_silber/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-silber",
+        "deployedAt": "2026-12-09T05:59:39.608Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.28,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-stehkragen",
+      "path": "/de/herren-capsule-wardrobe-stehkragen",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4a519e6c86ae0cc8d96b01292a455f7511696155797a4c3ee4d805c0213a57e7",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-stehkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_stehkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-stehkragen",
+        "deployedAt": "2026-12-09T05:59:39.734Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.97,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-weiss",
+      "path": "/de/herren-capsule-wardrobe-weiss",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0d06b1b9a0a52e84054cd149ef13b0390cb94ad6585568bd9b5458ece494c476",
+        "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-capsule-wardrobe_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-weiss",
+        "deployedAt": "2026-12-09T05:59:39.287Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.63,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-beige",
+      "title": "Online Specials | Beige | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:30e091129722e9440127490e27a13daa3f7c0e8cc603e534143331c0691a1475",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-beige",
+        "deployedAt": "2026-12-09T06:01:45.234Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.44,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-blau",
+      "title": "Online Specials | Blau | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:12e577861d50d19824c66b75cb18ec9f1ec1ff9494ccdf4b6e99cbba584c151f",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-blau",
+        "deployedAt": "2026-12-09T06:01:45.038Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.23,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel aligned 13.66% (unaligned 14.23%) > 10%"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-braun",
+      "title": "Online Specials | Braun | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9f4ec4015215e76d5593e7e21ac2a25897d0d1ddefd27025e4cadb8c8b7c30f7",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-braun",
+        "deployedAt": "2026-12-09T06:01:45.357Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.13,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel 13.13% > 10%"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "title": "Online Specials | Button-Down-Kragen | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1c8c61376a4cec6158f00dbd959e9f7c45ae078ddc19ce90915c48a90e3246b5",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-button-down-kragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "deployedAt": "2026-12-09T06:01:45.787Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.8,
+          "heightDelta": 1,
+          "clipped": 4,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel 11.8% > 10%"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "title": "Online Specials | Cutaway-Kragen | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d6d1ea484b71cf6d007a54e69c2e92bbc4401dc46a7c2d220e4390c7755aed1d",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-cutaway-kragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "deployedAt": "2026-12-09T06:01:45.906Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.75,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-gold",
+      "title": "Online Specials | Gold | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ebf856542e95aa34d04a25f2b2f36206965a8d58fb62846b3cc90685976b1c41",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-gold.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gold/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gold",
+        "deployedAt": "2026-12-09T06:01:45.626Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.56,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-grau",
+      "title": "Online Specials | Grau | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5faa01c3279ace08f3f054d31f11050a4a1a559f68027217c80a9fc5960390df",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-grau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_grau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-grau",
+        "deployedAt": "2026-12-09T06:01:45.126Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.05,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel 14.05% > 10%"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-gruen",
+      "title": "Online Specials | Grün | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:777a32a4233690ab103543ab6a96d6281d6ed9294474a03656a2f4e7ccf4a65f",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-gruen",
+        "deployedAt": "2026-12-09T06:01:45.166Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.29,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel 15.29% > 10%"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+      "title": "Online Specials | Kentkragen | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:95fb7918e4ff89b3d561b8230f75c6a411276ee138df8b698f3b86a8eda7c7e2",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-kentkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_kentkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+        "deployedAt": "2026-12-09T06:01:45.841Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.55,
+          "heightDelta": 29,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-natur",
+      "title": "Online Specials | Natur | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f1c947c072b00b27ea952915f18164b367fc87b4746b27abf09fe980675c2fdf",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-natur.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_natur/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-natur",
+        "deployedAt": "2026-12-09T06:01:45.496Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.56,
+          "heightDelta": 29,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-orange",
+      "title": "Online Specials | Orange | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1628b1020e4a8a7826d4931c07d7e2dbdf97aaee31f78386691101b1a60b2fc1",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-orange.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_orange/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-orange",
+        "deployedAt": "2026-12-09T06:01:45.690Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.27,
+          "heightDelta": 29,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-pink",
+      "title": "Online Specials | Pink | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cda359a9911b7be53734dd960b368d4af7d46424f8b56746477e8ac281e698c8",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-pink.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_pink/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-pink",
+        "deployedAt": "2026-12-09T06:01:45.737Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.05,
+          "heightDelta": 29,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-rot",
+      "title": "Online Specials | Rot | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:577436e6738b438e9b3753a78ec43407b38e7cd567768f076d6a718fa081dd37",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-rot.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_rot/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-rot",
+        "deployedAt": "2026-12-09T06:01:45.558Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.13,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+      "title": "Online Specials | Schwarz | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a1babcf85b7182fe72e48671611bd3f4e7d8e4d2b174eecbf47b7642c6cfd017",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz",
+        "deployedAt": "2026-12-09T06:01:45.086Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.28,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination",
+              ".search-result-items=.product-grid"
+            ]
+          },
+          "reasons": [
+            "pixel 12.28% > 10%",
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "catalogue-drift",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-silber",
+      "title": "Online Specials | Silber | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:73c35202b90f175776e694f6285e4fa4e0eb4a38c4055ad383e13571746c0de7",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-silber.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_silber/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-silber",
+        "deployedAt": "2026-12-09T06:01:45.418Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.16,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "title": "Online Specials | Spitzkragen | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e0a20f700043e3703d2e69729463ff7796663188b69d453c88fb6684ce28a565",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-spitzkragen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_spitzkragen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "deployedAt": "2026-12-09T06:01:45.968Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.36,
+          "heightDelta": 29,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-weiss",
+      "title": "Online Specials | Weiß | HUGO BOSS",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ff985b7012c020f38e58c2df022c407fa22917f37da0173e3133463d4f7ba508",
+        "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-weiss",
+        "deployedAt": "2026-12-09T06:01:45.293Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.16,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-beige",
+      "path": "/de/herren-mix-match-beige",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:30703a517a4a29078e4738dbc28b5595f3c4dbc6673d247db5751175fee8c83c",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-beige.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_beige/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige",
+        "deployedAt": "2026-12-09T06:01:46.648Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.85,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-blau",
+      "path": "/de/herren-mix-match-blau",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:955d50543430bb349c2370ecba5c9736787174622208ed26bfc78d6e1419c2df",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-blau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_blau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-blau",
+        "deployedAt": "2026-12-09T06:01:46.447Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.88,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-braun",
+      "path": "/de/herren-mix-match-braun",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dfc745b31b9903c7eb93b5f82ff97421079c939e0a9b593707cc619442f0a978",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-braun.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_braun/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-braun",
+        "deployedAt": "2026-12-09T06:01:46.598Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.34,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-grau",
+      "path": "/de/herren-mix-match-grau",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d9c655848cfb13a93dbe5832a92d04f955c9f1a7aeabe732089abdc6e6a6c2ce",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-grau.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_grau/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-grau",
+        "deployedAt": "2026-12-09T06:01:46.761Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.96,
+          "heightDelta": 1,
+          "clipped": 3,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-gruen",
+      "path": "/de/herren-mix-match-gruen",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:41b39322b2638097b0f5cc147dc33d6f9f705f0b9868948e19536419d9932cfc",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-gruen.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_gruen/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-gruen",
+        "deployedAt": "2026-12-09T06:01:46.860Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.96,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-natur",
+      "path": "/de/herren-mix-match-natur",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:17da87d1a7a747ffcddac08cee2b4e7847d0c524e9edc3d4e757462427c0d01d",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-natur.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_natur/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-natur",
+        "deployedAt": "2026-12-09T06:01:46.992Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.91,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-pink",
+      "path": "/de/herren-mix-match-pink",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:78810ec29b24d9a1b5a0848dd5f5b573dbe0d195d5e0d4df1466e1c4d0fcb929",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-pink.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_pink/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-pink",
+        "deployedAt": "2026-12-09T06:01:47.083Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.34,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-schwarz",
+      "path": "/de/herren-mix-match-schwarz",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d66eb96c9556ec43518857dfb66ba2e8433b1a9d5cbbf3effbe0f217c863c256",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-schwarz.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_schwarz/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-schwarz",
+        "deployedAt": "2026-12-09T06:01:46.527Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.79,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "session-variable",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "de-herren-mix-match-weiss",
+      "path": "/de/herren-mix-match-weiss",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1a72c342d21f9331a68416b8dd54bf6a7caabad273df1662371867cdf2838f25",
+        "currentStatePath": "stardust/current/pages/de-herren-mix-match-weiss.json",
+        "sourceUrl": "https://www.hugoboss.com/de/herren-mix-match_weiss/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-weiss",
+        "deployedAt": "2026-12-09T06:01:46.923Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.85,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": [
+              "#verbolia-linking=.discover-more-container",
+              ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+              ".simplepagination=.hb-pagination"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    },
+    {
+      "slug": "us-home",
+      "path": "/us/home",
+      "title": "HUGO BOSS Official Online Shop | Menswear &amp; Womenswear",
+      "templateId": "us-home",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/home/index.html",
+        "metaJson": "stardust/migrated/us/home/_meta.json",
+        "sourceHash": "sha256:6518d7f2b72e551d9cd6f935d48562d0e7e2926af81e43b2fac2fd0b72187d0e",
+        "sourceUrl": "https://www.hugoboss.com/us/home"
+      },
+      "blocks": [
+        "home-hero",
+        "top-categories",
+        "highlights"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--72329309--aemcoder.aem.page/us/home",
+        "deployedAt": "2026-12-09T05:23:29.130Z",
+        "verifiedAt": "2026-12-09T16:08:29.546Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.91,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-09T15:59:23.043Z"
+        }
+      }
+    }
+  ]
+}

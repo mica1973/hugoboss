@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_pink/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-au-men-all-new-arrivals-pink",
+    "capturedAt": "2026-12-09T13:26:09.082Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-au-men-all-new-arrivals-pink/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T13:26:57.922Z"
+}

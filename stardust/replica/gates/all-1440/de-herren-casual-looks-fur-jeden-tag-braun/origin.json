@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-braun",
+    "capturedAt": "2026-12-09T12:35:15.518Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 3.16,
+    "variableRows": 1836,
+    "maskArg": "2352:1836"
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-casual-looks-fur-jeden-tag-braun/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:35:57.257Z"
+}

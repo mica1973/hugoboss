@@ -1,0 +1,252 @@
+/*
+ * highlights — the campaign stories rail (uppercase head, white labels, a video tile that plays
+ * on its toggle), lifted from stardust/prototypes/us-home.css.
+ */
+
+.highlights {
+  --story-space: 18px;
+  --story-spv: 1.3;
+  --story-pad: 18px;
+
+  position: relative;
+  background: transparent;
+  width: 100%;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.highlights .rail-head {
+  position: relative;
+  top: 45px;
+  display: flow-root;
+  padding: 0 130px 3px var(--story-pad);
+  color: #000;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 40px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.highlights .rail-head :is(h1, h2, h3, h4, h5, h6, p) {
+  display: block;
+  margin: 0;
+  font: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.highlights .rail-wrapper {
+  position: relative;
+  top: -10px;
+  padding: 80px 0 20px;
+}
+
+.highlights .rail-buttons {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 2;
+  display: flex;
+  gap: 16px;
+}
+
+.highlights .rail-arrow {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.highlights .rail-arrow-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 10px 8px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #000;
+}
+
+.highlights .rail-arrow:disabled {
+  cursor: default;
+}
+
+.highlights .rail-arrow:disabled .rail-arrow-icon {
+  background: #c7c7c7;
+}
+
+.highlights .rail-arrow:not(:disabled):hover .rail-arrow-icon {
+  background: #6f6f6f;
+}
+
+.highlights .rail-arrow svg {
+  width: 6px;
+  height: 12px;
+  fill: #fff;
+}
+
+.highlights .rail-arrow-prev svg {
+  transform: rotate(180deg);
+}
+
+.highlights .rail-track {
+  display: flex;
+  gap: var(--story-space);
+  margin: 0;
+  padding: 0 0 0 var(--story-pad);
+  list-style: none;
+  transition: transform 0.3s ease;
+}
+
+.highlights .rail-item {
+  position: relative;
+  flex: 0 0 min(350px, calc((100% + var(--story-pad) - (var(--story-spv) - 1) * var(--story-space)) / var(--story-spv)));
+  max-width: 350px;
+}
+
+.highlights .rail-story {
+  position: relative;
+  display: block;
+  aspect-ratio: 350 / 585;
+  color: #fff;
+}
+
+.highlights .rail-media,
+.highlights .rail-pic,
+.highlights .rail-pic picture,
+.highlights .rail-pic img,
+.highlights .rail-video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.highlights .rail-video {
+  z-index: 1;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.highlights .rail-toggle {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 4;
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.highlights .rail-play {
+  position: absolute;
+  inset: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.highlights .rail-play svg {
+  width: 40px;
+  height: 40px;
+}
+
+.highlights .rail-toggle .is-play,
+.highlights .rail-toggle.is-paused .is-pause {
+  display: none;
+}
+
+.highlights .rail-toggle.is-paused .is-play {
+  display: block;
+}
+
+.highlights .rail-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  padding: 32px;
+  text-align: left;
+  pointer-events: none;
+}
+
+.highlights .rail-hit {
+  z-index: 3;
+  pointer-events: auto;
+}
+
+.highlights .rail-copy {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.highlights .rail-copy :is(p, h3) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+@media (width >= 376px) {
+  .highlights {
+    --story-spv: 1.7;
+  }
+}
+
+@media (width >= 600px) {
+  .highlights {
+    --story-spv: 2.2;
+  }
+}
+
+@media (width >= 768px) {
+  .highlights {
+    --story-spv: 2.6;
+  }
+}
+
+@media (width >= 1024px) {
+  .highlights {
+    --story-spv: 2.8;
+  }
+}
+
+@media (width >= 1280px) {
+  .highlights {
+    --story-spv: 3.5;
+    --story-pad: 96px;
+  }
+
+  .highlights .rail-head {
+    font-size: 54px;
+    line-height: 71px;
+  }
+
+  .highlights .rail-buttons {
+    top: 1px;
+  }
+}
+
+@media (width >= 1680px) {
+  .highlights {
+    --story-spv: 4;
+  }
+}
+
+.highlights .rail-story.is-video {
+  cursor: pointer;
+}

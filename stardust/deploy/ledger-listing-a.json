@@ -1,0 +1,290 @@
+{
+  "/de/au-men-all-new-arrivals-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:16.098Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:16.098Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:24.330Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-gelb": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:24.443Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-gold": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:32.114Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:32.521Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:39.670Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-lila": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:40.448Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:47.992Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:48.517Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:56.057Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:27:56.105Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:04.159Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:04.170Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:10.446Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:11.725Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:18.650Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:19.312Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:27.065Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:27.088Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:34.039Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:34.542Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:40.261Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-gemustert": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:27:15.206Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:27:20.472Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:27:28.045Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:42.253Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-orange": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:27:39.499Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:27:44.529Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T07:28:47.587Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:27:57.030Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:28:01.764Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

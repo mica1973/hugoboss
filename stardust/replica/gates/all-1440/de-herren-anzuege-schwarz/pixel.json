@@ -1,0 +1,285 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-herren-anzuege-schwarz/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-herren-anzuege-schwarz/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4109,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 53954,
+  "pct": 0.91,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-herren-anzuege-schwarz/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 4.56,
+  "textBoxes": 158,
+  "textPixels": 423125,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4109,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.82,
+    "differingPixels": 48318,
+    "compared": {
+      "width": 1440,
+      "height": 4110,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2029,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2528,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.9,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.1,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4109,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-herren-anzuege-schwarz/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 41,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-schwarz",
+      "source": "https://www.hugoboss.com/de/herren-anzuege_schwarz/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "05f1b6f6df1c2584",
+      "reference": "276674382e0dff62",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "adb2ab796c8a1901",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "a196bda3a77f78e1",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "a849402e45e800ac",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 2,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 1,
+          "textNodes": 123,
+          "controls": 145,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 5,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-b",
+            "cutMin": 47,
+            "cutMax": 300
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-tile-media",
+            "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+            "text": "",
+            "cutMin": 220,
+            "cutMax": 220
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hb-rail-viewport",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+            "cutMin": 220,
+            "cutMax": 220
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+            "text": "| online special",
+            "cutMin": 61,
+            "cutMax": 61
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 23,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 10,
+          "offPage": 7,
+          "textNodes": 154,
+          "controls": 141,
+          "total": 23
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T12:17:46.619Z"
+  }
+}

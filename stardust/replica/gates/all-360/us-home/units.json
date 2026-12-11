@@ -1,0 +1,1437 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-09T08:10:39.581Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.hugoboss.com/us/home",
+  "at": "2026-12-09T08:10:18.593Z",
+  "docH": 6279
+ },
+ "eds": {
+  "url": "https://main--72329309--aemcoder.aem.page/us/home",
+  "at": "2026-12-09T08:10:39.526Z",
+  "docH": 6279
+ },
+ "results": [
+  {
+   "sel": ".dch-stories-teaser-row__item-container=.hb-stories__item, .rail-item",
+   "family": null,
+   "required": true,
+   "originMatches": 18,
+   "edsMatches": 18,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.dch-stories-teaser-row__wrapper.swiper > div#swiper-wrapper-1347c661920a10e82 > div.dch-stories-teaser-row__item-container.swiper-slide"
+     },
+     "eds": {
+      "path": "div.rail-wrapper > ul.rail-track > li.rail-item"
+     },
+     "rows": [
+      {
+       "key": "link:men's polos",
+       "role": "link",
+       "text": "men's polos",
+       "edsText": "men's polos",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "a.rail-story",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:shop men's jackets by hugo boss",
+       "role": "image",
+       "text": "shop men's jackets by hugo boss",
+       "edsText": "shop men's jackets by hugo boss",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 560,
+       "w": 273,
+       "h": 456
+      },
+      "eds": {
+       "x": 18,
+       "y": 560,
+       "w": 273,
+       "h": 456
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.dch-stories-teaser-row__wrapper.swiper > div#swiper-wrapper-1347c661920a10e82 > div.dch-stories-teaser-row__item-container.swiper-slide"
+     },
+     "eds": {
+      "path": "div.rail-wrapper > ul.rail-track > li.rail-item"
+     },
+     "rows": [
+      {
+       "key": "link:men's shirts",
+       "role": "link",
+       "text": "men's shirts",
+       "edsText": "men's shirts",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "a.rail-story",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:shop men's shirts by hugo boss",
+       "role": "image",
+       "text": "shop men's shirts by hugo boss",
+       "edsText": "shop men's shirts by hugo boss",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 309,
+       "y": 560,
+       "w": 273,
+       "h": 456
+      },
+      "eds": {
+       "x": 309,
+       "y": 560,
+       "w": 273,
+       "h": 456
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.dch-stories-teaser-row__wrapper.swiper > div#swiper-wrapper-d0dba45710686eca10 > div.dch-stories-teaser-row__item-container.swiper-slide"
+     },
+     "eds": {
+      "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_fadeInUpHint"
+     },
+     "rows": [
+      {
+       "key": "link:boss 12 days of gifting",
+       "role": "link",
+       "text": "boss 12 days of gifting",
+       "edsText": "boss 12 days of gifting",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "a.rail-story",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:gift inspiration by hugo boss",
+       "role": "image",
+       "text": "gift inspiration by hugo boss",
+       "edsText": "gift inspiration by hugo boss",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 18,
+       "y": 3927,
+       "w": 273,
+       "h": 456
+      },
+      "eds": {
+       "x": 18,
+       "y": 3927,
+       "w": 273,
+       "h": 456
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.dch-stories-teaser-row__wrapper.swiper > div#swiper-wrapper-d0dba45710686eca10 > div.dch-stories-teaser-row__item-container.swiper-slide"
+     },
+     "eds": {
+      "path": "div.rail-wrapper > ul.rail-track > li.rail-item.l_fadeInUpHint"
+     },
+     "rows": [
+      {
+       "key": "link:boss x steiff",
+       "role": "link",
+       "text": "boss x steiff",
+       "edsText": "boss x steiff",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "a.rail-story",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:boss x steiff collection for men and wom",
+       "role": "image",
+       "text": "boss x steiff collection for men and women",
+       "edsText": "boss x steiff collection for men and women",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 456,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 309,
+       "y": 3927,
+       "w": 273,
+       "h": 456
+      },
+      "eds": {
+       "x": 309,
+       "y": 3927,
+       "w": 273,
+       "h": 456
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".dch-fullbleed-grid-teaser__item-container=.hb-gridteaser__cell, .home-hero-cell",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.dch-fullbleed-grid-teaser__main-container > div.dch-fullbleed-grid-teaser__items-container.fullbleed-mode > div.dch-fullbleed-grid-teaser__item-container"
+     },
+     "eds": {
+      "path": "div.home-hero.grid > div.home-hero-items > div.home-hero-cell.l_fadeInUpHint"
+     },
+     "rows": [
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:shop gift for men",
+       "role": "image",
+       "text": "shop gift for men",
+       "edsText": "shop gift for men",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "text:gifts for him",
+       "role": "text",
+       "text": "gifts for him",
+       "edsText": "gifts for him",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 146,
+        "w": 324,
+        "h": 16
+       },
+       "eds": {
+        "x": 18,
+        "y": 146,
+        "w": 324,
+        "h": 16,
+        "sel": "h3#gifts-for-him",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/800",
+        "eds": "16/16/800"
+       }
+      },
+      {
+       "key": "text:signature pieces, chosen to make an impr",
+       "role": "text",
+       "text": "signature pieces, chosen to make an impression.",
+       "edsText": "signature pieces, chosen to make an impression.",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 190,
+        "w": 272,
+        "h": 44
+       },
+       "eds": {
+        "x": 18,
+        "y": 190,
+        "w": 272,
+        "h": 44,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 276,
+        "w": 64,
+        "h": 40
+       },
+       "eds": {
+        "x": 18,
+        "y": 276,
+        "w": 64,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      },
+      {
+       "key": "link:discover more",
+       "role": "link",
+       "text": "discover more",
+       "edsText": "discover more",
+       "byPosition": false,
+       "origin": {
+        "x": 106,
+        "y": 276,
+        "w": 93,
+        "h": 40
+       },
+       "eds": {
+        "x": 106,
+        "y": 276,
+        "w": 93,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1622,
+       "w": 360,
+       "h": 348
+      },
+      "eds": {
+       "x": 0,
+       "y": 1622,
+       "w": 360,
+       "h": 348
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.dch-fullbleed-grid-teaser__main-container > div.dch-fullbleed-grid-teaser__items-container.fullbleed-mode > div.dch-fullbleed-grid-teaser__item-container"
+     },
+     "eds": {
+      "path": "div.home-hero.grid > div.home-hero-items > div.home-hero-cell.l_fadeInUpHint"
+     },
+     "rows": [
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:shop gifts for women",
+       "role": "image",
+       "text": "shop gifts for women",
+       "edsText": "shop gifts for women",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "text:gifts for her",
+       "role": "text",
+       "text": "gifts for her",
+       "edsText": "gifts for her",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 170,
+        "w": 324,
+        "h": 16
+       },
+       "eds": {
+        "x": 18,
+        "y": 170,
+        "w": 324,
+        "h": 16,
+        "sel": "h3#gifts-for-her",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/800",
+        "eds": "16/16/800"
+       }
+      },
+      {
+       "key": "text:little luxuries, designed to delight.",
+       "role": "text",
+       "text": "little luxuries, designed to delight.",
+       "edsText": "little luxuries, designed to delight.",
+       "byPosition": false,
+       "origin": {
+        "x": 82,
+        "y": 214,
+        "w": 260,
+        "h": 20
+       },
+       "eds": {
+        "x": 86,
+        "y": 214,
+        "w": 256,
+        "h": 20,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 4,
+       "dy": 0,
+       "dw": -4,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 161,
+        "y": 276,
+        "w": 64,
+        "h": 40
+       },
+       "eds": {
+        "x": 161,
+        "y": 276,
+        "w": 64,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      },
+      {
+       "key": "link:discover more",
+       "role": "link",
+       "text": "discover more",
+       "edsText": "discover more",
+       "byPosition": false,
+       "origin": {
+        "x": 249,
+        "y": 276,
+        "w": 93,
+        "h": 40
+       },
+       "eds": {
+        "x": 249,
+        "y": 276,
+        "w": 93,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1988,
+       "w": 360,
+       "h": 348
+      },
+      "eds": {
+       "x": 0,
+       "y": 1988,
+       "w": 360,
+       "h": 348
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.dch-fullbleed-grid-teaser__main-container > div.dch-fullbleed-grid-teaser__items-container.fullbleed-mode > div.dch-fullbleed-grid-teaser__item-container"
+     },
+     "eds": {
+      "path": "div.home-hero.grid > div.home-hero-items > div.home-hero-cell.l_fadeInUpHint"
+     },
+     "rows": [
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:boss holiday",
+       "role": "image",
+       "text": "boss holiday",
+       "edsText": "boss holiday",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "text:winter accessories",
+       "role": "text",
+       "text": "winter accessories",
+       "edsText": "winter accessories",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 210,
+        "w": 324,
+        "h": 16
+       },
+       "eds": {
+        "x": 18,
+        "y": 210,
+        "w": 324,
+        "h": 16,
+        "sel": "h3#winter-accessories",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/800",
+        "eds": "16/16/800"
+       }
+      },
+      {
+       "key": "link:for him",
+       "role": "link",
+       "text": "for him",
+       "edsText": "for him",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 276,
+        "w": 49,
+        "h": 40
+       },
+       "eds": {
+        "x": 18,
+        "y": 276,
+        "w": 49,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      },
+      {
+       "key": "link:for her",
+       "role": "link",
+       "text": "for her",
+       "edsText": "for her",
+       "byPosition": false,
+       "origin": {
+        "x": 91,
+        "y": 276,
+        "w": 46,
+        "h": 40
+       },
+       "eds": {
+        "x": 91,
+        "y": 276,
+        "w": 46,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 2368,
+       "w": 360,
+       "h": 348
+      },
+      "eds": {
+       "x": 0,
+       "y": 2368,
+       "w": 360,
+       "h": 348
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.dch-fullbleed-grid-teaser__main-container > div.dch-fullbleed-grid-teaser__items-container.fullbleed-mode > div.dch-fullbleed-grid-teaser__item-container"
+     },
+     "eds": {
+      "path": "div.home-hero.grid > div.home-hero-items > div.home-hero-cell.l_fadeInUpHint"
+     },
+     "rows": [
+      {
+       "key": "image:picture.dch-image-item__picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:boss holiday",
+       "role": "image",
+       "text": "boss holiday",
+       "edsText": "boss holiday",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 348,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "text:knitwear to treasure",
+       "role": "text",
+       "text": "knitwear to treasure",
+       "edsText": "knitwear to treasure",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 210,
+        "w": 324,
+        "h": 16
+       },
+       "eds": {
+        "x": 18,
+        "y": 210,
+        "w": 324,
+        "h": 16,
+        "sel": "h3#knitwear-to-treasure",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/800",
+        "eds": "16/16/800"
+       }
+      },
+      {
+       "key": "link:for him",
+       "role": "link",
+       "text": "for him",
+       "edsText": "for him",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 276,
+        "w": 49,
+        "h": 40
+       },
+       "eds": {
+        "x": 18,
+        "y": 276,
+        "w": 49,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      },
+      {
+       "key": "link:for her",
+       "role": "link",
+       "text": "for her",
+       "edsText": "for her",
+       "byPosition": false,
+       "origin": {
+        "x": 91,
+        "y": 276,
+        "w": 46,
+        "h": 40
+       },
+       "eds": {
+        "x": 91,
+        "y": 276,
+        "w": 46,
+        "h": 40,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/700",
+        "eds": "14/0/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 2734,
+       "w": 360,
+       "h": 348
+      },
+      "eds": {
+       "x": 0,
+       "y": 2734,
+       "w": 360,
+       "h": 348
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 34,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

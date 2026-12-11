@@ -1,0 +1,117 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen",
+ "at": "2026-12-09T13:01:37.777Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 18,
+  "offPage": 9,
+  "textNodes": 136,
+  "controls": 155,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 11,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit popeline-hemd aus bügelleichtem baumwoll-mix",
+   "cutMin": 44,
+   "cutMax": 300
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "jogginganzüge",
+   "cutMin": 8,
+   "cutMax": 8
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "jogginganzüge",
+   "cutMin": 8,
+   "cutMax": 8
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "unterwäsche",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "unterwäsche",
+   "cutMin": 83,
+   "cutMax": 83
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile-media",
+   "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+   "text": "",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail-viewport",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+   "text": "| online special",
+   "cutMin": 61,
+   "cutMax": 61
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 23,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 20,
+   "offPage": 15,
+   "textNodes": 167,
+   "controls": 152,
+   "total": 23
+  }
+ }
+}

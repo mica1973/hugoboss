@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_schwarz/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-anzuege-schwarz",
+    "capturedAt": "2026-12-09T14:22:36.078Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.06,
+    "variableRows": 164,
+    "maskArg": "172:36,3012:56,3092:36,3172:36"
+  },
+  "note": "reused stardust/replica/gates/all-360/de-herren-anzuege-schwarz/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T15:20:04.526Z"
+}

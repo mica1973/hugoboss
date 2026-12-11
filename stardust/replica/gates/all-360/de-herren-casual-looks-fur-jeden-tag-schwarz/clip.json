@@ -1,0 +1,47 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-casual-looks-fur-jeden-tag-schwarz",
+ "at": "2026-12-09T15:24:27.918Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 41,
+  "offPage": 49,
+  "textNodes": 210,
+  "controls": 392,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 41,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "wasserabweisende steppjacke mit abnehmbarer kapuze",
+   "cutMin": 16,
+   "cutMax": 276
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 40,
+   "offPage": 42,
+   "textNodes": 257,
+   "controls": 377,
+   "total": 3
+  }
+ }
+}

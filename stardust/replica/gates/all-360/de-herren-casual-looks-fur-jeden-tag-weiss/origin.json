@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_weiss/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-weiss",
+    "capturedAt": "2026-12-09T14:54:26.280Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-casual-looks-fur-jeden-tag-weiss/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:55:03.308Z"
+}

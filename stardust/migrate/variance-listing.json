@@ -1,0 +1,354 @@
+{
+  "archetype": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "header": "#main h1",
+    "card": ".product-tile",
+    "slider": ".dch-denim-fit"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "header": {
+        "sel": "#main h1",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1440,
+            "h": 62
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "0px 32px 0px 32px",
+          "font": "avertape 32px/32px 900",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Anzüge für Herren Grau"
+      },
+      "card": {
+        "sel": ".product-tile",
+        "count": 0
+      },
+      "slider": {
+        "sel": ".dch-denim-fit",
+        "count": 0
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_schwarz/",
+      "findings": [
+        {
+          "kind": "EXTRA",
+          "probe": "slider",
+          "msg": "\".dch-denim-fit\" matches 0 on the archetype, 1 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "header": {
+            "sel": "#main h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 32px 0px 32px",
+              "font": "avertape 32px/32px 900",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Alle Neuheiten für Herren Schwarz"
+          },
+          "card": {
+            "sel": ".product-tile",
+            "count": 0
+          },
+          "slider": {
+            "sel": ".dch-denim-fit",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 522
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 0px 0px 0px",
+              "font": "avertape 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": "h2 avertape 30px/41px 900 rgb(0, 0, 0)",
+              "image": {
+                "w": 228,
+                "h": 405
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Kleidung Strick Jacken & Mäntel Hosen Accessoires"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_blau/",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "header",
+          "msg": "rect{h 62 → 32}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "slider",
+          "msg": "\".dch-denim-fit\" matches 0 on the archetype, 1 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "header": {
+            "sel": "#main h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 32
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 32px 0px 32px",
+              "font": "avertape 32px/32px 900",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Alle Neuheiten für Herren"
+          },
+          "card": {
+            "sel": ".product-tile",
+            "count": 0
+          },
+          "slider": {
+            "sel": ".dch-denim-fit",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 522
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 0px 0px 0px",
+              "font": "avertape 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": "h2 avertape 30px/41px 900 rgb(0, 0, 0)",
+              "image": {
+                "w": 228,
+                "h": 405
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Kleidung Strick Jacken & Mäntel Hosen Accessoires"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_blau/",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "header",
+          "msg": "rect{h 62 → 32}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "header": {
+            "sel": "#main h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 32
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 32px 0px 32px",
+              "font": "avertape 32px/32px 900",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Herrenbekleidung"
+          },
+          "card": {
+            "sel": ".product-tile",
+            "count": 0
+          },
+          "slider": {
+            "sel": ".dch-denim-fit",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_schwarz/",
+      "findings": [],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "header": {
+            "sel": "#main h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 32px 0px 32px",
+              "font": "avertape 32px/32px 900",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Wardrobe Essentials für Herren Schwarz"
+          },
+          "card": {
+            "sel": ".product-tile",
+            "count": 0
+          },
+          "slider": {
+            "sel": ".dch-denim-fit",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_blau/",
+      "findings": [],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "header": {
+            "sel": "#main h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 32px 0px 32px",
+              "font": "avertape 32px/32px 900",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Specials Blau"
+          },
+          "card": {
+            "sel": ".product-tile",
+            "count": 0
+          },
+          "slider": {
+            "sel": ".dch-denim-fit",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-mix-match_blau/",
+      "findings": [],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "header": {
+            "sel": "#main h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 32px 0px 32px",
+              "font": "avertape 32px/32px 900",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Baukasten-Anzüge für Herren Blau"
+          },
+          "card": {
+            "sel": ".product-tile",
+            "count": 0
+          },
+          "slider": {
+            "sel": ".dch-denim-fit",
+            "count": 0
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 6,
+    "varying": 3,
+    "probesVarying": [
+      "slider",
+      "header"
+    ]
+  }
+}

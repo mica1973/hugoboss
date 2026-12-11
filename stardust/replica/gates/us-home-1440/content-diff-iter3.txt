@@ -1,0 +1,37 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+[live-session] waiting to pace live navigations to www.hugoboss.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 1440px (profile "generic", roots: #main, header, footer)
+root "#main"
+  source: 110 text nodes — 1 headings, 1 eyebrows, 42 CTAs, 66 body; 52 img
+  build: 110 text nodes — 1 headings, 1 eyebrows, 42 CTAs, 66 body; 26 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 10
+  attributes (placeholder/aria-label/title): source 125 / build 131; icons: source 19 / build 21
+root "header"
+  source: 221 text nodes — 0 headings, 0 eyebrows, 214 CTAs, 7 body; 0 img
+  build: 221 text nodes — 0 headings, 0 eyebrows, 214 CTAs, 7 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 13 / build 13; icons: source 43 / build 43
+root "footer"
+  source: 44 text nodes — 0 headings, 2 eyebrows, 34 CTAs, 8 body; 6 img
+  build: 44 text nodes — 0 headings, 2 eyebrows, 34 CTAs, 8 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 5
+  attributes (placeholder/aria-label/title): source 33 / build 33; icons: source 26 / build 26
+
+Findings: 15 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 1 · accepted 🟢 0 (owner 0, auto 0) · advisory 14
+  🟡 MISSING BODY [#main]: source body "0:05 / 0:05"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main]: build body "0:00 / 0:05" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING ARIA-LABEL [#main]: source <div> aria-label="Play" has no build <div> with that aria-label (build <div> aria-labels: "Video viewer", "Video Player", "Social Share"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Pause" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <div> aria-label="Pause" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Pause" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Discover more" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Discover more" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Discover more" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Discover more" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [#main]: source inline svg 0 0 41 40 / 2 shape(s) (40×40) at "button#1" is at "pause" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source inline svg 0 0 41 40 / 3 shape(s) (40×40) at "button#2" is at "pause" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [#main]: build inline svg 0 0 41 40 / 3 shape(s) (40×40) at "pause" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build inline svg 0 0 41 40 / 2 shape(s) (0×0) at "pause" has no source source. Build-only icon — confirm it is intended.
+  🟡 ICON KIND [footer]: source empty icon box (40×31) vs build css icon bg:payment-icons.svg (40×31) at "at your service free shipping over 99 us". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

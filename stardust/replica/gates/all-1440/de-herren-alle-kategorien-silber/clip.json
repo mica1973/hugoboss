@@ -1,0 +1,97 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-alle-kategorien-silber",
+ "at": "2026-12-09T11:50:18.954Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 22,
+  "offPage": 11,
+  "textNodes": 262,
+  "controls": 398,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 17,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "lange wasserabweisende steppjacke mit verdecktem verschluss",
+   "cutMin": 31,
+   "cutMax": 300
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "sweats & hoodies",
+   "cutMin": 27,
+   "cutMax": 27
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-tabs-track",
+   "path": "div.plp-tabs-list > ul > li > a",
+   "text": "sweats & hoodies",
+   "cutMin": 27,
+   "cutMax": 27
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile-media",
+   "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+   "text": "",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail-viewport",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+   "text": "| online special",
+   "cutMin": 61,
+   "cutMax": 61
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 105,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 24,
+   "offPage": 17,
+   "textNodes": 393,
+   "controls": 394,
+   "total": 105
+  }
+ }
+}

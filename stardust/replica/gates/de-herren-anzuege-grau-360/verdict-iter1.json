@@ -1,0 +1,67 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/de-herren-anzuege-grau-360/diff-iter1.png",
+    "json": "stardust/replica/gates/de-herren-anzuege-grau-360/pixel-iter1.json",
+    "pct": 3.47,
+    "alignedPct": 2.49,
+    "alignedUsed": true,
+    "totalShift": 11,
+    "steps": [
+      {
+        "y": 4245,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 5755,
+        "shift": 5,
+        "cumulative": 4
+      },
+      {
+        "y": 6130,
+        "shift": -5,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 3 step(s), 11px total — −1px at y=4245, +5px at y=5755, −5px at y=6130 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-09T01:47:01.185Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-herren-anzuege-grau-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-herren-anzuege-grau-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-herren-anzuege-grau-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-herren-anzuege-grau-360/clip-iter1.txt"
+    },
+    "header-contract": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/de-herren-anzuege-grau-360/header-contract-iter1.txt"
+    }
+  },
+  "structural": 170,
+  "nothingLost": 169,
+  "at": "2026-12-09T02:05:26.649Z"
+}

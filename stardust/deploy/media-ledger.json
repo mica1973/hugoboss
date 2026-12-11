@@ -1,0 +1,14 @@
+{
+  "media/og/21100-suits.jpg": {
+    "status": "uploaded",
+    "file": "stardust/.work/rollout/og-image/21100-suits.jpg",
+    "size": 3485,
+    "sha256": "dc238b33efd644b6426f6f8916b2546fbcb73a11f74a6f2cb5cb2bfe12ee1ea9",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/72329309/media/og/21100-suits.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T16:06:24.916Z"
+  }
+}

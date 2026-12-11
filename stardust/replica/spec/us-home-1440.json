@@ -1,0 +1,517 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-09T03:57:54.675Z",
+  "url": "https://www.hugoboss.com/us/home",
+  "width": 1440,
+  "main": "#main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.hugoboss.com/us/home",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 6655,
+  "scrollWidth": 1440,
+  "root": "#main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "AvertaPE, sans-serif",
+    "n": 91
+   }
+  ],
+  "loadedFaces": [
+   "AvertaPE 100 normal",
+   "AvertaPE 300 normal",
+   "AvertaPE 400 normal",
+   "AvertaPE 700 normal",
+   "AvertaPE 900 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/20 400 AvertaPE",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 18,
+    "roles": {
+     "link": 17,
+     "div": 1
+    },
+    "sample": "LIVE CHAT & STYLE ADVICE Mon-Fri: 9 am – 9 pm ET Sat-Sun: 9 am – 7 pm ET"
+   },
+   {
+    "key": "16/normal 700 AvertaPE",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 15,
+    "roles": {
+     "link": 15
+    },
+    "sample": "For him"
+   },
+   {
+    "key": "16/16 400 AvertaPE",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "MEN'S POLOS"
+   },
+   {
+    "key": "12/normal 400 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "FAQs"
+   },
+   {
+    "key": "24/31 800 AvertaPE uppercase",
+    "fontSize": 24,
+    "lineHeight": 31,
+    "fontWeight": "800",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 7,
+    "roles": {
+     "div": 6,
+     "link": 1
+    },
+    "sample": "THE HOLIDAY GIFT GUIDE"
+   },
+   {
+    "key": "24/31 700 AvertaPE uppercase",
+    "fontSize": 24,
+    "lineHeight": 31,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "div": 5
+    },
+    "sample": "LOYALTY PROGRAMME"
+   },
+   {
+    "key": "14/18 700 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Men"
+   },
+   {
+    "key": "14/normal 700 AvertaPE uppercase",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Discover more"
+   },
+   {
+    "key": "15/24 100 AvertaPE",
+    "fontSize": 15,
+    "lineHeight": 24,
+    "fontWeight": "100",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 2,
+     "div": 1
+    },
+    "sample": "A century ago, HUGO BOSS began in Germany as a small factory and grew into a gl…"
+   },
+   {
+    "key": "16/24 700 AvertaPE",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Signature pieces, chosen to make an impression."
+   },
+   {
+    "key": "16/24 100 AvertaPE",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "100",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Register now to experience a world of exclusive perks in our HUGO BOSS XP loyal…"
+   },
+   {
+    "key": "16/20 400 AvertaPE uppercase",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "div": 1,
+     "span": 1
+    },
+    "sample": "FOLLOW US"
+   },
+   {
+    "key": "15/normal 700 AvertaPE",
+    "fontSize": 15,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "men's jeans"
+   },
+   {
+    "key": "54/71 800 AvertaPE uppercase",
+    "fontSize": 54,
+    "lineHeight": 71,
+    "fontWeight": "800",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "HIGHLIGHTS"
+   },
+   {
+    "key": "30/71 800 AvertaPE",
+    "fontSize": 30,
+    "lineHeight": 71,
+    "fontWeight": "800",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "TOP CATEGORIES"
+   },
+   {
+    "key": "28.8/26 800 AvertaPE uppercase",
+    "fontSize": 28.8,
+    "lineHeight": 26,
+    "fontWeight": "800",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "FURTHER REDUCTIONS"
+   },
+   {
+    "key": "28/34 900 AvertaPE uppercase",
+    "fontSize": 28,
+    "lineHeight": 34,
+    "fontWeight": "900",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "the hugo boss brands"
+   },
+   {
+    "key": "20/26 800 AvertaPE uppercase",
+    "fontSize": 20,
+    "lineHeight": 26,
+    "fontWeight": "800",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Up to 40% off"
+   },
+   {
+    "key": "16.67/26 800 AvertaPE uppercase",
+    "fontSize": 16.67,
+    "lineHeight": 26,
+    "fontWeight": "800",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "in store & online"
+   },
+   {
+    "key": "16/normal 400 AvertaPE uppercase",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "AvertaPE",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "United States"
+   },
+   {
+    "key": "14/18 900 AvertaPE",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "900",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Sale"
+   },
+   {
+    "key": "12/16 700 AvertaPE",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "AvertaPE",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "© 2026 HUGO BOSS All rights reserved."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 56
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 31
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 2
+   },
+   {
+    "color": "rgb(26, 26, 26)",
+    "n": 1
+   },
+   {
+    "color": "rgb(74, 74, 74)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 99,
+    "n": 7
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":32,"h":64,"background":"rgba(237, 237, 237, 0.8)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.main-header__wrapper.js-main-header","firstText":"Sale"},
+  {"i":1,"region":"main","y":0,"h":487,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"span.js-aem-slotcontent","firstText":"FURTHER REDUCTIONS"},
+  {"i":2,"region":"main","y":487,"h":4736,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"span.js-aem-slotcontent","firstText":"TOP CATEGORIES"},
+  {"i":3,"region":"footer","y":5240,"h":1415,"background":"rgb(28, 28, 28)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#footer.footer__homepage","firstText":"Join HUGO BOSS XP Register to unlock exclusive offers and b…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":64,"y":57,"w":118,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.hugoboss.com/us/home","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"text","tag":"strong","role":"link","text":"Sale","x":308,"y":55,"w":28,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":18,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/sale/","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Men","x":366,"y":32,"w":88,"h":64,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/men/","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Women","x":454,"y":32,"w":106,"h":64,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/women/","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Kids","x":560,"y":32,"w":88,"h":64,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/boss-kids/","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Gifts","x":648,"y":32,"w":88,"h":64,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/gifts-men/","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Discover","x":736,"y":32,"w":112,"h":64,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/discover/","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1196,"y":52,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1248,"y":52,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.hugoboss.com/us/account?requestSource=backlink","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1300,"y":52,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/us/wishlist","scroll":"sticky 32"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1352,"y":52,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/us/cart","scroll":"sticky 32"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Holiday","x":0,"y":0,"w":1440,"h":487,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,487],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/HBME_110_WI26_BOSS_16x9_Public_Sale_2026_00001?%24large%24&fmt=webp&cropN=0.1242188,0.1037132,0.8757812,0.4865557&align=0,-1&fit=crop,1&ts=17963116…"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"FURTHER REDUCTIONS","x":494,"y":139,"w":741,"h":26,"fontFamily":"AvertaPE","fontSize":28.8,"lineHeight":26,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"right","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Up to 40% off","x":494,"y":191,"w":741,"h":155,"fontFamily":"AvertaPE","fontSize":20,"lineHeight":26,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"right","color":"rgb(255, 255, 255)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"in store & online","x":494,"y":217,"w":741,"h":26,"fontFamily":"AvertaPE","fontSize":16.67,"lineHeight":26,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"right","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"h2","text":"TOP CATEGORIES","x":96,"y":532,"w":1214,"h":71,"fontFamily":"AvertaPE","fontSize":30,"lineHeight":71,"fontWeight":"800","letterSpacing":0,"textTransform":"none","textAlign":"-webkit-center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1345,"y":566,"w":6,"h":12,"fit":"fill","shape":{"pos":"50% 50%","r":"50%","by":[40,40]}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1401,"y":566,"w":6,"h":12,"fit":"fill","shape":{"pos":"50% 50%","r":"50%","by":[40,40]}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Shop men's jackets by HUGO BOSS","x":96,"y":631,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL2_M_BBCoin_50555829_254-347-209_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775539&qlt=60&wid=350&hei=585","href":"https://www.hugoboss.com/us/sale-men-polos/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"MEN'S POLOS","x":96,"y":631,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/sale-men-polos/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Shop men's shirts by HUGO BOSS","x":464,"y":631,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL3_M_Shirts_50567316-50567201-50560583_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775673&qlt=60&wid=350&hei=585","href":"https://www.hugoboss.com/us/sale-men-shirts/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"MEN'S SHIRTS","x":464,"y":631,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/sale-men-shirts/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Shop men's knitwear by HUGO BOSS","x":832,"y":631,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL1_M_Knitwear_50564601-118_50564604-212_50564601-404_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775795&qlt=60&wid=350&he…","href":"https://www.hugoboss.com/us/sale-men-sweaters-cardigans/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"MEN'S KNITWEAR","x":832,"y":631,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/sale-men-sweaters-cardigans/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Shop men's coats by HUGO BOSS","x":1200,"y":631,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261030_NL3_M_Coats_50582584_041_733x1222d?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321775912&qlt=60&wid=350&hei=585","href":"https://www.hugoboss.com/us/sale-men-jackets-coats/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"MEN'S JACKETS & COATS","x":1200,"y":631,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/sale-men-jackets-coats/"},
+  {"section":2,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":0,"y":1246,"w":1440,"h":660,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,880],"src":"blob:https://www.hugoboss.com/f63bc2cf-3c17-48cc-92d8-e47fbe73301d"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"holiday styles for men and women by BOSS","x":0,"y":1246,"w":1440,"h":660,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,660],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880-1?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776559&qlt=60&wid=1440&he…"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":15,"y":1849,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"THE HOLIDAY GIFT GUIDE","x":288,"y":1695,"w":864,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For him","x":600,"y":1789,"w":56,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/gifts-men/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For her","x":680,"y":1789,"w":53,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/gifts-women/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Be inspired","x":757,"y":1789,"w":83,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"Shop gift for men","x":0,"y":1906,"w":708,"h":684,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[720,696],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_001_1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776659&op_brightness=-10&qlt=90&w…"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Gifts For him","x":99,"y":2331,"w":510,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Signature pieces, chosen to make an impression.","x":99,"y":2388,"w":510,"h":24,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Shop now","x":99,"y":2452,"w":73,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/men/gifts/all-gifts/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Discover more","x":196,"y":2452,"w":106,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/gifts-men/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"Shop gifts for women","x":732,"y":1906,"w":708,"h":684,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[720,696],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_W_J_003__1200x1160?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776734&op_brightness=-10&qlt=90&…"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Gifts For her","x":831,"y":2331,"w":510,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"right","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Little luxuries, designed to delight.","x":831,"y":2388,"w":510,"h":24,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Shop now","x":1138,"y":2452,"w":73,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/women/gifts/all-gifts/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Discover more","x":1235,"y":2452,"w":106,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/gifts-women/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"BOSS Holiday","x":0,"y":2671,"w":708,"h":684,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[720,696],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_006_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776815&qlt=70&wid=720&hei=696"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Winter Accessories","x":99,"y":3135,"w":510,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For him","x":99,"y":3216,"w":56,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/men-accessories/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For her","x":179,"y":3216,"w":53,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/women-accessories/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"BOSS Holiday","x":732,"y":2671,"w":708,"h":684,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[720,696],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_010_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321776953&qlt=60&wid=720&hei=696"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Knitwear to Treasure","x":831,"y":3135,"w":510,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"right","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For him","x":1208,"y":3216,"w":56,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/men-knitwear/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For her","x":1288,"y":3216,"w":53,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/women-knitwear/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"BOSS Holiday","x":0,"y":3379,"w":708,"h":684,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[720,696],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_003_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777034&qlt=70&wid=720&hei=696"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"STEP INTO THE HOLIDAYS","x":99,"y":3844,"w":510,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For him","x":99,"y":3925,"w":56,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/men-sneakers/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"For her","x":179,"y":3925,"w":53,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/women-sneakers/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"BOSS Holiday","x":732,"y":3379,"w":708,"h":684,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[720,696],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261125_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_002_1200x1160m?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777117&qlt=70&wid=720&hei=696","href":"https://www.hugoboss.com/us/women-bags/"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"BAGS SHE'LL LOVE","x":831,"y":3844,"w":510,"h":31,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/women-bags/"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Shop now","x":1268,"y":3937,"w":73,"h":24,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/women-bags/"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"HIGHLIGHTS","x":0,"y":4109,"w":1440,"h":74,"fontFamily":"AvertaPE","fontSize":54,"lineHeight":71,"fontWeight":"800","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1345,"y":4143,"w":6,"h":12,"fit":"fill","shape":{"pos":"50% 50%","r":"50%","by":[40,40]}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1401,"y":4143,"w":6,"h":12,"fit":"fill","shape":{"pos":"50% 50%","r":"50%","by":[40,40]}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Gift Inspiration by HUGO BOSS","x":96,"y":4208,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261026_HBME_120_WI26_BOSS_HOLIDAY_Campaign_Stills_015_733x1222?%24large%24&fmt=webp&cropN=0,0,0.9959072,0.9991817&align=0,-1&fit=crop,1&ts=17963217…","href":"https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/#12gifts"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"BOSS 12 DAYS OF GIFTING","x":96,"y":4208,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/gifts/gift-ideas/#12gifts"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"BOSS x STEIFF collection for men and women","x":464,"y":4208,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261117_WI26_BOSS_HOLIDAY_STEIFF_ALICIA_004_PT_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777422&qlt=60&wid=350&hei=585","href":"https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-steiff/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"BOSS x STEIFF","x":464,"y":4208,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-steiff/"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Winter","x":832,"y":4208,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261012_HBME_120_WI26_BOSS_Holiday_Campaign_Supporting_006_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777543&qlt=80&wid=350&hei=5…","href":"https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"WINTER WARDROBE","x":832,"y":4208,"w":350,"h":585,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hugoboss.com/us/all-brands/men/features/inspiration/boss-holiday/"},
+  {"section":2,"region":"main","kind":"image","tag":"video","role":"link","text":"","x":1200,"y":4208,"w":350,"h":585,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[732,1220],"src":"blob:https://www.hugoboss.com/be9a4373-328b-4f37-bfaa-3bd04e52ea21","href":"#"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"BOSS Men","x":1200,"y":4208,"w":350,"h":585,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[350,585],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796321777826&qlt=60&wid=350&hei=585","href":"#"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1215,"y":4223,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"SEASONAL WARDROBE ESSENTIALS","x":1232,"y":4745,"w":286,"h":16,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"#"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"the hugo boss brands","x":209,"y":4915,"w":1022,"h":83,"fontFamily":"AvertaPE","fontSize":28,"lineHeight":34,"fontWeight":"900","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"A century ago, HUGO BOSS began in Germany as a small factory and grew into a gl…","x":209,"y":5000,"w":1003,"h":67,"fontFamily":"AvertaPE","fontSize":15,"lineHeight":24,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"men's jeans","x":749,"y":5024,"w":81,"h":19,"fontFamily":"AvertaPE","fontSize":15,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/men-jeans/"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"women's blouses","x":865,"y":5024,"w":117,"h":19,"fontFamily":"AvertaPE","fontSize":15,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/women-blouses/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"HUGO, launched in the 1990s, embraces self-expression with fashion-forward piec…","x":209,"y":5070,"w":1022,"h":72,"fontFamily":"AvertaPE","fontSize":15,"lineHeight":24,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":null,"text":"Join HB Experience","x":0,"y":5240,"w":1440,"h":286,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,285],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/261123_SAMZ_CAPESOUNIO26_JP1L6724_3840x570?%24large%24&fmt=webp&align=0,-1&fit=crop,1&ts=1796140448306&qlt=60&wid=1440&hei=285"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Join HUGO BOSS XP Register to unlock exclusive offers and benefits, for members…","x":75,"y":5327,"w":595,"h":72,"fontFamily":"AvertaPE","fontSize":15,"lineHeight":24,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(26, 26, 26)","lines":2},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Log in / Sign up","x":75,"y":5399,"w":200,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"700","letterSpacing":1,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/account"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"LOYALTY PROGRAMME","x":56,"y":5590,"w":224,"h":78,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"Sale","x":56,"y":5668,"w":224,"h":120,"fit":"fill","shape":{"pos":"0% 0%"},"natural":[640,343],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/260722_Loyalty_Program_1000x542?%24large%24&fmt=webp&cropN=0,0,0.991,0.9815498&align=0,-1&fit=crop,1&ts=1793654560962&qlt=60&wid=640&hei=343","href":"https://www.hugoboss.com/us/hugoboss-xp/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Register now to experience a world of exclusive perks in our HUGO BOSS XP loyal…","x":56,"y":5668,"w":224,"h":352,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":24,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":8,"href":"https://www.hugoboss.com/us/hugoboss-xp/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":56,"y":6279,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.hugoboss.com/us/hugoboss-xp/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Discover more","x":56,"y":6276,"w":200,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/hugoboss-xp/"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"THE HUGO BOSS APP","x":296,"y":5590,"w":224,"h":78,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"Boss Stories","x":296,"y":5668,"w":224,"h":120,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[640,343],"src":"https://images.hugoboss.com/is/image/hugobosscsprod/260806_HBME_120_WI26_BOSS_Couple_footer?%24large%24&fmt=webp&cropN=0,0,0.990625,0.9798561&align=0,-1&fit=crop,1&ts=1793654561032&qlt=60&wid=640&hei…","href":"https://www.hugoboss.com/us/app/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Reconnect with our updated app. Find bold designs and sophisticated styles with…","x":296,"y":5668,"w":224,"h":352,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":24,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":8,"href":"https://www.hugoboss.com/us/app/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":296,"y":6279,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.hugoboss.com/us/app/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Discover more","x":296,"y":6276,"w":200,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/app/"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Contact","x":632,"y":5590,"w":219,"h":78,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"LIVE CHAT & STYLE ADVICE Mon-Fri: 9 am – 9 pm ET Sat-Sun: 9 am – 7 pm ET","x":632,"y":5668,"w":195,"h":80,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4,"href":"#"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"1 800 484 6267 Mon-Fri: 9 am – 9 pm ET Sat-Sun: 9 am – 7 pm ET","x":632,"y":5766,"w":195,"h":62,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Email us","x":632,"y":5846,"w":61,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/contactus?=&="},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Store Locator","x":632,"y":5904,"w":100,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/stores"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":632,"y":6279,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.hugoboss.com/us/contactus"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Help & Contact","x":632,"y":6276,"w":219,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/contactus"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Services","x":899,"y":5590,"w":219,"h":78,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"At your Service","x":899,"y":5670,"w":110,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/omnichannel-service/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Free Shipping over 99 USD","x":899,"y":5726,"w":195,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.hugoboss.com/us/customer-service/shipping/standard-shipping/standard-delivery.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Free Returns","x":899,"y":5786,"w":92,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/customer-service/free-returns/free-returns/returns.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Return Label","x":899,"y":5844,"w":94,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://returns.parcellab.com/preview/?user=1612707&langCode=en&countryCode=us"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Ship to Store","x":899,"y":5902,"w":94,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/ship-to-store/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Order Status","x":899,"y":5960,"w":93,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/orderstatus"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Gift Card","x":899,"y":6018,"w":68,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/gift-card/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Secure Payment","x":899,"y":6076,"w":120,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/customer-service/payment/general-information/general-information-payment.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"HUGO BOSS XP","x":899,"y":6134,"w":119,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/hugoboss-xp/"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":899,"y":6190,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":943,"y":6190,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":987,"y":6190,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":1031,"y":6190,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":899,"y":6221,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":943,"y":6221,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"div","role":null,"text":"","x":987,"y":6221,"w":40,"h":31,"bg":true,"fit":"60px auto","src":"https://www.hugoboss.com/on/demandware.static/-/Library-Sites-library-na/en_US/v1796704125514/images/page-includes/footer/payment-icons.svg?$staticlink$"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":899,"y":6279,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.hugoboss.com/us/contactus"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQ","x":899,"y":6276,"w":219,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/contactus"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Our Company","x":1165,"y":5590,"w":219,"h":78,"fontFamily":"AvertaPE","fontSize":24,"lineHeight":31,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":1165,"y":5670,"w":57,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://careers.hugoboss.com/global/en"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":1165,"y":5728,"w":130,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://group.hugoboss.com/en/investors"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainability","x":1165,"y":5786,"w":99,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://group.hugoboss.com/en/responsibility"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Press","x":1165,"y":5844,"w":40,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://group.hugoboss.com/en/newsroom"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"HUGO BOSS Black Friday","x":1165,"y":5902,"w":190,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/black-friday-event/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1165,"y":6279,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://group.hugoboss.com/en"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Corporate Website","x":1165,"y":6276,"w":219,"h":18,"fontFamily":"AvertaPE","fontSize":14,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://group.hugoboss.com/en"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"FOLLOW US","x":56,"y":6393,"w":93,"h":20,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":177,"y":6395,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":217,"y":6395,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":257,"y":6395,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":297,"y":6395,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":556,"y":6382,"w":120,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://apps.apple.com/dk/app/hugo-boss/id336828564"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":692,"y":6382,"w":135,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://play.google.com/store/apps/details?id=com.hugoboss.hugoboss"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Change country:","x":1080,"y":6393,"w":162,"h":20,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"United States","x":1242,"y":6383,"w":142,"h":40,"fontFamily":"AvertaPE","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1369,"y":6398,"w":15,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQs","x":217,"y":6489,"w":40,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/omnichannel-service/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Imprint","x":297,"y":6489,"w":40,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/about-hugo-boss/imprint/about-us.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Statement","x":377,"y":6489,"w":101,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/about-hugo-boss/privacy-statement/privacy-statement.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility Statement","x":518,"y":6489,"w":128,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/about-hugo-boss/accessibility-statement/accessibility-statement.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms & Conditions","x":686,"y":6489,"w":106,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/about-hugo-boss/terms-and-conditions/terms-conditions.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms & Conditions HUGO BOSS XP","x":832,"y":6489,"w":199,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/terms-and-conditions-experience/terms-conditions-experience.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"CA Supply Chain Disclosure","x":1071,"y":6489,"w":153,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.hugoboss.com/us/customer-service/ca-supply-chain-disclosure.html/ca-supply-chain-disclosure/ca-supply-chain-disclosure.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Your Privacy Choices","x":663,"y":6535,"w":115,"h":40,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026 HUGO BOSS All rights reserved.","x":0,"y":6575,"w":1440,"h":80,"fontFamily":"AvertaPE","fontSize":12,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(74, 74, 74)","lines":1}
+ ]
+}

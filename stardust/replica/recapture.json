@@ -1,0 +1,1340 @@
+{
+ "purpose": "settled-DOM recapture (2026-12-09, C-final) of listing pages whose first capture left lazy grid tiles and/or the recommendation rail unhydrated — static-snapshot regions (dynamic-features.md D0). The live page is scrolled until its lazy tiles hydrate, then page.content() replaces stardust/current/pages/<slug>.html; a capture is replaced only when it gains hydrated tiles or rail items. Script: stardust/.work/hydrate/hydrate.mjs.",
+ "pages": {
+  "de-herren-anzuege-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 32,
+    "lazy": 18,
+    "rail": 0
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-natur": {
+   "result": "recaptured",
+   "before": {
+    "grid": 10,
+    "hyd": 7,
+    "lazy": 2,
+    "rail": 0
+   },
+   "after": {
+    "grid": 10,
+    "hyd": 7,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-beige": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-braun": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-gold": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-gruen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-natur": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-rot": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-silber": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-beige": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-braun": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-cutaway-kragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-gemustert": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-grau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-hemdkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-kentkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-kragenlos": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-natur": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-pink": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-schwarz": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-spitzkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-weiss": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 45,
+    "hyd": 33,
+    "lazy": 9,
+    "rail": 0
+   },
+   "after": {
+    "grid": 45,
+    "hyd": 40,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-gemustert": {
+   "result": "kept",
+   "before": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-gruen": {
+   "result": "kept",
+   "before": {
+    "grid": 5,
+    "hyd": 3,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 5,
+    "hyd": 3,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-rot": {
+   "result": "kept",
+   "before": {
+    "grid": 4,
+    "hyd": 3,
+    "lazy": 1,
+    "rail": 5
+   },
+   "after": {
+    "grid": 5,
+    "hyd": 3,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-silber": {
+   "result": "kept",
+   "before": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-anzuege-beige": {
+   "result": "recaptured",
+   "before": {
+    "grid": 11,
+    "hyd": 8,
+    "lazy": 2,
+    "rail": 0
+   },
+   "after": {
+    "grid": 11,
+    "hyd": 8,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 36,
+    "lazy": 14,
+    "rail": 0
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-cutaway-kragen": {
+   "result": "kept",
+   "before": {
+    "grid": 10,
+    "hyd": 7,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 10,
+    "hyd": 7,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-gruen": {
+   "result": "kept",
+   "before": {
+    "grid": 5,
+    "hyd": 3,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 5,
+    "hyd": 3,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-kragenlos": {
+   "result": "kept",
+   "before": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-rot": {
+   "result": "kept",
+   "before": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-silber": {
+   "result": "kept",
+   "before": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-weiss": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 36,
+    "lazy": 14,
+    "rail": 0
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 50,
+    "hyd": 40,
+    "lazy": 10,
+    "rail": 0
+   },
+   "after": {
+    "grid": 50,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-button-down-kragen": {
+   "result": "kept",
+   "before": {
+    "grid": 19,
+    "hyd": 17,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 19,
+    "hyd": 17,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-gold": {
+   "result": "kept",
+   "before": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-gruen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 50,
+    "hyd": 40,
+    "lazy": 10,
+    "rail": 0
+   },
+   "after": {
+    "grid": 50,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-natur": {
+   "result": "kept",
+   "before": {
+    "grid": 9,
+    "hyd": 7,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 9,
+    "hyd": 7,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-pink": {
+   "result": "kept",
+   "before": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-schwarz": {
+   "result": "recaptured",
+   "before": {
+    "grid": 50,
+    "hyd": 40,
+    "lazy": 10,
+    "rail": 0
+   },
+   "after": {
+    "grid": 50,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-spitzkragen": {
+   "result": "kept",
+   "before": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-mix-match-beige": {
+   "result": "kept",
+   "before": {
+    "grid": 27,
+    "hyd": 24,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 27,
+    "hyd": 24,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-mix-match-braun": {
+   "result": "kept",
+   "before": {
+    "grid": 36,
+    "hyd": 33,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 36,
+    "hyd": 33,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-mix-match-schwarz": {
+   "result": "recaptured",
+   "before": {
+    "grid": 51,
+    "hyd": 32,
+    "lazy": 18,
+    "rail": 0
+   },
+   "after": {
+    "grid": 51,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-gelb": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-grau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-lila": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-pink": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-schwarz": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 37,
+    "lazy": 12,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-au-men-all-new-arrivals-weiss": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-button-down-kragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-gelb": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-gold": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-gruen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-kapuzenkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-klappenkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-lila": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-orange": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-rot": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-silber": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-kategorien-stehkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 28,
+    "lazy": 22,
+    "rail": 5
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-beige": {
+   "result": "recaptured",
+   "before": {
+    "grid": 8,
+    "hyd": 6,
+    "lazy": 2,
+    "rail": 0
+   },
+   "after": {
+    "grid": 8,
+    "hyd": 6,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-braun": {
+   "result": "recaptured",
+   "before": {
+    "grid": 37,
+    "hyd": 26,
+    "lazy": 8,
+    "rail": 5
+   },
+   "after": {
+    "grid": 38,
+    "hyd": 33,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-grau": {
+   "result": "kept",
+   "before": {
+    "grid": 26,
+    "hyd": 21,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 26,
+    "hyd": 21,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-orange": {
+   "result": "kept",
+   "before": {
+    "grid": 2,
+    "hyd": 1,
+    "lazy": 1,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-schwarz": {
+   "result": "recaptured",
+   "before": {
+    "grid": 53,
+    "hyd": 37,
+    "lazy": 13,
+    "rail": 0
+   },
+   "after": {
+    "grid": 53,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-alle-neuheiten-weiss": {
+   "result": "kept",
+   "before": {
+    "grid": 21,
+    "hyd": 18,
+    "lazy": 1,
+    "rail": 5
+   },
+   "after": {
+    "grid": 22,
+    "hyd": 18,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-beige": {
+   "result": "recaptured",
+   "before": {
+    "grid": 12,
+    "hyd": 9,
+    "lazy": 2,
+    "rail": 0
+   },
+   "after": {
+    "grid": 12,
+    "hyd": 9,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-braun": {
+   "result": "kept",
+   "before": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-grau": {
+   "result": "kept",
+   "before": {
+    "grid": 22,
+    "hyd": 18,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 22,
+    "hyd": 18,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-kentkragen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 42,
+    "hyd": 30,
+    "lazy": 10,
+    "rail": 5
+   },
+   "after": {
+    "grid": 42,
+    "hyd": 38,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-natur": {
+   "result": "kept",
+   "before": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 3,
+    "hyd": 1,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-schwarz": {
+   "result": "recaptured",
+   "before": {
+    "grid": 52,
+    "hyd": 36,
+    "lazy": 14,
+    "rail": 0
+   },
+   "after": {
+    "grid": 52,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-capsule-wardrobe-stehkragen": {
+   "result": "kept",
+   "before": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-beige": {
+   "result": "recaptured",
+   "before": {
+    "grid": 39,
+    "hyd": 29,
+    "lazy": 10,
+    "rail": 4
+   },
+   "after": {
+    "grid": 40,
+    "hyd": 38,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-braun": {
+   "result": "kept",
+   "before": {
+    "grid": 34,
+    "hyd": 32,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 34,
+    "hyd": 32,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen": {
+   "result": "kept",
+   "before": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-grau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 50,
+    "hyd": 40,
+    "lazy": 10,
+    "rail": 0
+   },
+   "after": {
+    "grid": 50,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-kentkragen": {
+   "result": "kept",
+   "before": {
+    "grid": 18,
+    "hyd": 16,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 18,
+    "hyd": 16,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-orange": {
+   "result": "kept",
+   "before": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 4,
+    "hyd": 2,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-rot": {
+   "result": "kept",
+   "before": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   },
+   "after": {
+    "grid": 7,
+    "hyd": 5,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-silber": {
+   "result": "recaptured",
+   "before": {
+    "grid": 14,
+    "hyd": 12,
+    "lazy": 2,
+    "rail": 0
+   },
+   "after": {
+    "grid": 14,
+    "hyd": 12,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-casual-looks-fur-jeden-tag-weiss": {
+   "result": "recaptured",
+   "before": {
+    "grid": 39,
+    "hyd": 29,
+    "lazy": 10,
+    "rail": 5
+   },
+   "after": {
+    "grid": 39,
+    "hyd": 37,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-mix-match-blau": {
+   "result": "recaptured",
+   "before": {
+    "grid": 51,
+    "hyd": 32,
+    "lazy": 18,
+    "rail": 0
+   },
+   "after": {
+    "grid": 51,
+    "hyd": 48,
+    "lazy": 2,
+    "rail": 5
+   }
+  },
+  "de-herren-mix-match-gruen": {
+   "result": "recaptured",
+   "before": {
+    "grid": 14,
+    "hyd": 12,
+    "lazy": 2,
+    "rail": 0
+   },
+   "after": {
+    "grid": 14,
+    "hyd": 12,
+    "lazy": 2,
+    "rail": 5
+   }
+  }
+ }
+}

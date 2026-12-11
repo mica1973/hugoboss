@@ -1,0 +1,35 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.hugoboss.com/us/home",
+  "width": 1440,
+  "vh": 900,
+  "height": 6655,
+  "chunks": 8,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 23,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 12,
+    "chains": 14,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      8787.878787878788,
+      9090.90909090909,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "at": "2026-12-09T08:07:47.589Z"
+}

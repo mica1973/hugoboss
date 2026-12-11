@@ -1,0 +1,188 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T03:08:21.169Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "http://localhost:8791/de-herren-anzuege-grau-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.hugoboss.com/de/herren-anzuege_grau/",
+    "http://localhost:8791/de-herren-anzuege-grau-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 134,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 326,
+        "via": "fixed",
+        "selector": "#skiplinkslidernavigation > a",
+        "tier": 6,
+        "share": 0.01,
+        "section": 0,
+        "w1": 326,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 420,
+        "via": "max-width",
+        "selector": "#wrapper > div.js-notificationElement.notification",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 420,
+        "maxWidth": "420px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#primary > div.search-result.js-search-result-container",
+        "px": 326,
+        "capSelector": "#skiplinkslidernavigation > a"
+      },
+      {
+        "index": 1,
+        "selector": "#primary > div.recommendations__outer",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 326,
+    "contentFrom": "module",
+    "maxCap": 420,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 529
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 87,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item",
+        "tier": 5,
+        "share": 0.03,
+        "section": 1,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item",
+        "tier": 5,
+        "share": 0.03,
+        "section": 1,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item",
+        "tier": 5,
+        "share": 0.03,
+        "section": 1,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item",
+        "tier": 5,
+        "share": 0.03,
+        "section": 1,
+        "w1": 300,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.hb-plp__results",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#main > section.hb-reco",
+        "px": 300,
+        "capSelector": "div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 300,
+    "contentFrom": "module",
+    "maxCap": 300,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 336
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": false,
+        "label": "content cap",
+        "detail": "live 326px → build 300px, Δ-26px (shared module cap) — fix the sizing rule, not pixels — deploy Step 3 scaffold: main > .section > div { max-width: 326px; margin: 0 auto }",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 1/2",
+        "detail": "live 326px (#skiplinkslidernavigation > a) → build full-bleed (#main > div.hb-plp__results)",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 2/2",
+        "detail": "live full-bleed (#primary > div.recommendations__outer) → build 300px (div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item)",
+        "advisory": false
+      }
+    ],
+    "fails": 3,
+    "pass": false
+  },
+  "evidence": "stardust/replica/gates/de-herren-anzuege-grau-2560/cap-iter.json"
+}

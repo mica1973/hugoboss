@@ -1,0 +1,803 @@
+{
+  "/de/herren-anzuege-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:21.242Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:36.046Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:36.046Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:36.046Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-gelb": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:36.046Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-gold": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:45.049Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:45.091Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:45.459Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-lila": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:45.638Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:54.001Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:54.275Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:54.289Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:25:54.739Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:02.740Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/au-men-all-new-arrivals-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:03.005Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:03.194Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:03.644Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:11.375Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-button-down-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:11.960Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-cutaway-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:12.280Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gelb": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:13.072Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:26:21.122Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gemustert": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:44.545Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gold": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:44.545Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:44.545Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:44.545Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-hemdkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:54.366Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-kapuzenkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:54.726Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:55.056Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-klappenkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:42:55.483Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-kragenlos": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:04.178Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-lila": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:04.727Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:05.109Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-orange": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:05.231Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:11.818Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:13.819Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:14.158Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:14.427Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-spitzkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:20.759Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-stehkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:21.524Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-kategorien-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:21.665Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:23.764Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:27.877Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:30.787Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-gemustert": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:30.809Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:31.097Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:36.378Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-orange": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:37.111Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:39.087Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:39.517Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:41.961Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-alle-neuheiten-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:42.714Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:45.128Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:47.556Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:49.410Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:49.966Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-cutaway-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:51.259Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:54.705Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:56.412Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:57.706Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-kragenlos": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:43:58.887Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:01.515Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:02.327Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:04.747Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:05.758Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-stehkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:07.332Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:08.088Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:11.714Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:13.723Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:14.890Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:18.199Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:21.509Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-gold": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:22.625Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:24.202Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:25.176Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:27.786Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:28.202Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-orange": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:34.071Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:34.296Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:34.305Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:35.598Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:39.768Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-spitzkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:40.368Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:40.375Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:45.293Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:45.950Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:46.274Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:50.091Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T10:44:52.360Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

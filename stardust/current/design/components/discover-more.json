@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "discover-more",
+  "title": "Discover more",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "links",
+      "type": "text"
+    }
+  ]
+}

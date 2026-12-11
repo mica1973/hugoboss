@@ -1,0 +1,28 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/wide-2560/us-home/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 30,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 13,
+    "chains": 13,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      9393.939393939394,
+      9696.969696969696,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

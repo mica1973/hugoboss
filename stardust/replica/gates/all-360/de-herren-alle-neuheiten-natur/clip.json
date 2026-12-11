@@ -1,0 +1,57 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-alle-neuheiten-natur",
+ "at": "2026-12-09T15:19:42.947Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 7,
+  "offPage": 23,
+  "textNodes": 86,
+  "controls": 124,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 6,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "strukturierter rollkragenpullover aus schurwolle mit kaschmi",
+   "cutMin": 81,
+   "cutMax": 181
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.cts-track",
+   "path": "div.category-teaser-slider.block > div.cts-track > div.cts-item > a.cts-media",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 9,
+   "offPage": 16,
+   "textNodes": 91,
+   "controls": 116,
+   "total": 0
+  }
+ }
+}

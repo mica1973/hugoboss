@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_kentkragen/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-kentkragen",
+    "capturedAt": "2026-12-09T12:24:50.861Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-kentkragen/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:25:31.420Z"
+}

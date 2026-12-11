@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-mix-match_beige/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-mix-match-beige",
+    "capturedAt": "2026-12-09T14:55:02.796Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-mix-match-beige/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T14:55:38.321Z"
+}

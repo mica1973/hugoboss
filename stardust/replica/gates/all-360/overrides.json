@@ -1,0 +1,393 @@
+{
+ "de-au-men-all-new-arrivals-beige": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-blau": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-braun": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-gelb": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-gold": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-grau": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-gruen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-lila": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-natur": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-pink": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-rot": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-schwarz": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-silber": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-au-men-all-new-arrivals-weiss": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-beige": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-blau": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-braun": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-button-down-kragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-cutaway-kragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-gelb": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-gemustert": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-gold": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-grau": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-gruen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-hemdkragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-kapuzenkragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-kentkragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-klappenkragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-kragenlos": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-lila": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-natur": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-orange": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-pink": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.680 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-rot": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-schwarz": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-silber": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-spitzkragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-stehkragen": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-kategorien-weiss": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 3.679 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-beige": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-blau": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-braun": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-gemustert": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-grau": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel",
+   "content"
+  ],
+  "reason": "catalogue-drift: crop 2000-2500 at 360 (58.6%): the source now places the \"Die ultimativen Winter-Styles\" promo one tile row lower and lists different tiles before it (Δh 95, same shift as alle-neuheiten orange/rot which pass inside the roster tolerance); waived at 1440 for the same catalogue-order drift; aligned 12.1% (unaligned 36.7%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-gruen": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel",
+   "content"
+  ],
+  "reason": "catalogue-drift: hot bands 0-3000 at 360, Δh 95: same promo-position and tile-order drift as alle-neuheiten grau; waived at 1440 for the same catalogue-order drift; aligned 10.82% (unaligned 23.56%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-natur": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-schwarz": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-alle-neuheiten-silber": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"für dich ausgesucht\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-blau": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel",
+   "content"
+  ],
+  "reason": "catalogue-drift: hot bands 3500-9000 at 360, Δh 1: catalogue reorder (already declared variable at 1440 for the same page); aligned 13.66% (unaligned 14.23%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) in declared presence regions: none; 8 product-tile link(s) moved by the catalogue drift above — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-braun": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel"
+  ],
+  "reason": "catalogue-drift: crop 4000-4500 at 360 (29.2%): same tile grid, different products in place (Sweatshirt/Bomberjacke vs Steppjacke/Poloshirt), Δh 1; aligned 13.13% (unaligned 13.13%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md)"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-button-down-kragen": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel"
+  ],
+  "reason": "catalogue-drift: crop 1500-2000 at 360 (33.6%): same tile grid, different shirts in place, Δh 1; aligned 11.8% (unaligned 11.8%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md)"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-grau": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel",
+   "content"
+  ],
+  "reason": "catalogue-drift: crop 4500-5000 at 360 (45.3%): same 2-column tile grid, different products in place on the source (e.g. Maine jeans / Kapuzenjacke vs T-Shirt / Sweatshirt; tile hbeu50559398_070 not in the capture); aligned 14.05% (unaligned 14.05%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) in declared presence regions: none; 3 product-tile link(s) moved by the catalogue drift above — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-gruen": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel",
+   "content"
+  ],
+  "reason": "catalogue-drift: hot bands 2500-9000 at 360, grid geometry equal (Δh 1): live catalogue reorder of the static product-grid snapshot (tiles moved between positions, e.g. hbeu50527583_377 at origin y 1029); aligned 15.29% (unaligned 15.29%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) in declared presence regions: none; 5 product-tile link(s) moved by the catalogue drift above — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-schwarz": {
+  "verdict": "catalogue-drift",
+  "waives": [
+   "pixel",
+   "content"
+  ],
+  "reason": "catalogue-drift: hot bands 3000-9000 at 360, Δh 1: catalogue reorder; tile hbeu50574206_001 (Jacke aus Baumwoll-Mix) is new on the source, not in the capture; aligned 12.28% (unaligned 12.28%), the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) in declared presence regions: \"du hast 48 von 95 produkten angesehen\"; 2 product-tile link(s) moved by the catalogue drift above — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ },
+ "de-herren-mix-match-schwarz": {
+  "verdict": "session-variable",
+  "waives": [
+   "content"
+  ],
+  "reason": "session-variable heading(s) in declared presence regions: \"du hast 48 von 57 produkten angesehen\" — the region's text is served per session / live catalogue count (waived at 1440 likewise)"
+ }
+}

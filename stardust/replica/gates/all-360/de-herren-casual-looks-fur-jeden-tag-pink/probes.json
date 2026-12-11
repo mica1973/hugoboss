@@ -1,0 +1,73 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T14:46:21.480Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 1,
+   "missingButtons": 2,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 3,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [
+   "#verbolia-linking=.discover-more-container",
+   ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+   ".simplepagination=.hb-pagination"
+  ],
+  "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 49,
+   "textNodes": 83,
+   "controls": 90,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "slim-fit polohemd aus stretch-baumwolle mit logo-aufnäher",
+    "cutMin": 179,
+    "cutMax": 230
+   }
+  ],
+  "origin": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 42,
+   "textNodes": 89,
+   "controls": 81,
+   "total": 3
+  },
+  "source": "content-presence"
+ }
+}

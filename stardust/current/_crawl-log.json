@@ -1,0 +1,1502 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 19,
+    "selection": "pages",
+    "max": 25,
+    "concurrency": 2
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 19,
+    "pagesWithSameSiteData": 19,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "www.hugoboss.com",
+        "path": "/6iu4znsV/GfgpwPU/TpitJf8/KB/YEbu8w8wLV2DhbiG/bBJnKQVZfQ/KDB7/eGt2V3o",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/6iu4znsV/GfgpwPU/TpitJf8/KB/YEbu8w8wLV2DhbiG/bBJnKQVZfQ/KDB7/eGt2V3o",
+        "pages": 19,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.static/Sites-DE-Site/-/default/dw89e733c1/svg/aem_svgs.svg",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.static/Sites-DE-Site/-/default/dw89e733c1/svg/aem_svgs.svg",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn-eu.dynamicyield.com",
+        "path": "/scripts/2.105.0/dy-coll-nojq-min.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://cdn-eu.dynamicyield.com/scripts/2.105.0/dy-coll-nojq-min.js",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/settings/6FLrzWh-M/latest/languages.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.usercentrics.eu/settings/6FLrzWh-M/latest/languages.json",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/de/v/api/gial",
+        "query": [
+          "relevantSize",
+          "smartSize",
+          "st"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/de/v/api/gial",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-DE-Site/de_DE/Cart-GetSerializedCart",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Cart-GetSerializedCart",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-DE-Site/de_DE/Wishlist-GetSerializedWishlist",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Wishlist-GetSerializedWishlist",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/settings/6FLrzWh-M/latest/de.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.usercentrics.eu/settings/6FLrzWh-M/latest/de.json",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "rcom-eu.dynamicyield.com",
+        "path": "/v3/recommend/{n}",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://rcom-eu.dynamicyield.com/v3/recommend/9877903",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "direct.dy-api.eu",
+        "path": "/v2/serve/user/choose",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://direct.dy-api.eu/v2/serve/user/choose",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/translations/translations-de.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.usercentrics.eu/translations/translations-de.json",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-DE-Site/de_DE/Product-HitTile",
+        "query": [
+          "pid",
+          "renderTemplate"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Product-HitTile",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "consent-api.service.consent.usercentrics.eu",
+        "path": "/consent/uw/{n}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3",
+        "pages": 3,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "us-home"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "async-px-eu.dynamicyield.com",
+        "path": "/uia",
+        "query": [
+          "_",
+          "cnst"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://async-px-eu.dynamicyield.com/uia",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "rcom-eu.dynamicyield.com",
+        "path": "/userAffinities",
+        "query": [
+          "limit",
+          "sec",
+          "uid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://rcom-eu.dynamicyield.com/userAffinities",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-DE-Site/de_DE/FitAnalytics-GenerateToken",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/FitAnalytics-GenerateToken",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "widget.fitanalytics.com",
+        "path": "/widget/api/shops/boss",
+        "query": [
+          "fields",
+          "includeMeta",
+          "platform",
+          "ps",
+          "shop",
+          "type"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://widget.fitanalytics.com/widget/api/shops/boss",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "widget.fitanalytics.com",
+        "path": "/api/v1/profiles/",
+        "query": [
+          "fields[profiles]",
+          "filter[gender]",
+          "filter[primary]",
+          "filter[shopCountry]",
+          "filter[shopLanguage]",
+          "filter[shop]",
+          "sid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://widget.fitanalytics.com/api/v1/profiles/",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "sessions.fitanalytics.com",
+        "path": "/api/session",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://sessions.fitanalytics.com/api/session",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "widget.fitanalytics.com",
+        "path": "/widget/api/profiles",
+        "query": [
+          "fields[products]",
+          "fields[profiles]",
+          "filter[garmentGender]",
+          "filter[isPrimary]",
+          "iid",
+          "include[profiles]",
+          "include[purchases]",
+          "include[styles]",
+          "platform",
+          "ps",
+          "shop",
+          "shortSid",
+          "ssid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://widget.fitanalytics.com/widget/api/profiles",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn-eu.dynamicyield.com",
+        "path": "/variations/{n}/{n}/{n}/092bd9015a5315cde6ef0436071f6355.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn-eu.dynamicyield.com/variations/9877903/1172587/107428146/092bd9015a5315cde6ef0436071f6355.json",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-DE-Site/de_DE/Privacy-SalesforceTracking",
+        "query": [
+          "format"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Privacy-SalesforceTracking",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "siteintercept.qualtrics.com",
+        "path": "/WRSiteInterceptEngine/Targeting.php",
+        "query": [
+          "Q_CLIENTTYPE",
+          "Q_CLIENTVERSION",
+          "Q_ZoneID"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "st-eu.dynamicyield.com",
+        "path": "/spa/json",
+        "query": [
+          "ctx",
+          "dyid_server",
+          "id",
+          "isSesNew",
+          "jsession",
+          "noConsent",
+          "ref",
+          "scriptVersion",
+          "sec"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://st-eu.dynamicyield.com/spa/json",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "collect-eu-west-1.tealiumiq.com",
+        "path": "/hugoboss/row-p/{n}/i.gif",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://collect-eu-west-1.tealiumiq.com/hugoboss/row-p/2/i.gif",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-DE-Site/de_DE/ProductRail-Show",
+        "query": [
+          "count",
+          "imageindex",
+          "productIds"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/ProductRail-Show",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "metric.hugoboss.com",
+        "path": "/intake/v2/rum/events",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": true,
+        "example": "https://metric.hugoboss.com/intake/v2/rum/events",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/Video",
+        "query": [
+          "handler",
+          "id",
+          "locale",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/Video",
+        "pages": 2,
+        "examples": [
+          "de-herren-capsule-wardrobe-blau",
+          "us-home"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "svc-prod-us.liveshopping.bambuser.com",
+        "path": "/collect/metric",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://svc-prod-us.liveshopping.bambuser.com/collect/metric",
+        "pages": 2,
+        "examples": [
+          "de-herren-capsule-wardrobe-blau",
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "svc-prod-us.liveshopping.bambuser.com",
+        "path": "/widgets/shows/igB8AmhqmL7gwhsKYdJ1/bootstrap",
+        "query": [
+          "locale"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://svc-prod-us.liveshopping.bambuser.com/widgets/shows/igB8AmhqmL7gwhsKYdJ1/bootstrap",
+        "pages": 1,
+        "examples": [
+          "de-herren-capsule-wardrobe-blau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_797x1300-1",
+        "query": [
+          "handler",
+          "id",
+          "labelkey",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_797x1300-1",
+        "pages": 1,
+        "examples": [
+          "de-herren-capsule-wardrobe-blau"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.static/Sites-US-Site/-/default/dw3d7f2a73/svg/aem_svgs.svg",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.static/Sites-US-Site/-/default/dw3d7f2a73/svg/aem_svgs.svg",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.dynamicyield.com",
+        "path": "/scripts/2.105.0/dy-coll-nojq-min.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://cdn.dynamicyield.com/scripts/2.105.0/dy-coll-nojq-min.js",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/settings/Z3lXdRoyNyZyXq/latest/languages.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.usercentrics.eu/settings/Z3lXdRoyNyZyXq/latest/languages.json",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/settings/Z3lXdRoyNyZyXq/latest/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.usercentrics.eu/settings/Z3lXdRoyNyZyXq/latest/en.json",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-US-Site/en_US/Cart-GetSerializedCart",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Cart-GetSerializedCart",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.hugoboss.com",
+        "path": "/on/demandware.store/Sites-US-Site/en_US/Wishlist-GetSerializedWishlist",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.hugoboss.com/on/demandware.store/Sites-US-Site/en_US/Wishlist-GetSerializedWishlist",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.usercentrics.eu",
+        "path": "/translations/translations-en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.usercentrics.eu/translations/translations-en.json",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "svc-prod-us.liveshopping.bambuser.com",
+        "path": "/widgets/shows/zlvOo0TU9FOJbokPbRlI/bootstrap",
+        "query": [
+          "locale"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://svc-prod-us.liveshopping.bambuser.com/widgets/shows/zlvOo0TU9FOJbokPbRlI/bootstrap",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880",
+        "query": [
+          "handler",
+          "id",
+          "labelkey",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1",
+        "query": [
+          "handler",
+          "id",
+          "labelkey",
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://images.hugoboss.com/is/image/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/content/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://images.hugoboss.com/is/content/hugobosscsprod/261013_HBME_120_WI26_BOSS_Holiday_HERO-EVENINGWEAR_06s_LS_1920x880.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/60b/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/60b/60bbab12-8d74-4c47-9bb9-80c182dcc9c9.mp4.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/60b/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/60b/60bbab12-8d74-4c47-9bb9-80c182dcc9c9.mp4Frag1Num0.ts",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "images.hugoboss.com",
+        "path": "/is/content/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://images.hugoboss.com/is/content/hugobosscsprod/261127_HB_Recommends_Nathan_eCom%20Teaser_10s_V5_733x1222-1.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/6db/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/6db/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4Frag1Num0.ts",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/hugobosscsprod/_media_/6db/{uuid}.mp4Frag1Num1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/hugobosscsprod/_media_/6db/6db290f9-a472-4b80-af4e-bf72e4e5fced.mp4Frag1Num1.ts",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "app.usercentrics.eu",
+        "pages": 19,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "host": "cdn.cquotient.com",
+        "pages": 19,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "host": "cdn-eu.dynamicyield.com",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "host": "st-eu.dynamicyield.com",
+        "pages": 18,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      },
+      {
+        "host": "tags.tiqcdn.com",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "p.cquotient.com",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "widget.fitanalytics.com",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "metrics.fitanalytics.com",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "znawym7x0rfpiftny-hugobosscx.siteintercept.qualtrics.com",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "siteintercept.qualtrics.com",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "lptag.liveperson.net",
+        "pages": 2,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau"
+        ]
+      },
+      {
+        "host": "lcx-embed.bambuser.com",
+        "pages": 2,
+        "examples": [
+          "de-herren-capsule-wardrobe-blau",
+          "us-home"
+        ]
+      },
+      {
+        "host": "cdn.dynamicyield.com",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "host": "st.dynamicyield.com",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      },
+      {
+        "host": "a42cdn.usablenet.com",
+        "pages": 1,
+        "examples": [
+          "us-home"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 19,
+        "examples": [
+          "de-au-men-all-new-arrivals-gelb",
+          "de-au-men-all-new-arrivals-grau",
+          "de-au-men-all-new-arrivals-gruen"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "runs": [
+    {
+      "at": "2026-12-09T01:02:15.043Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-09T01:34:13.742Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 19,
+        "selection": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "verdict": "ok",
+      "notes": "Duplicate of de-au-men-all-new-arrivals-schwarz: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-blau",
+      "verdict": "ok",
+      "notes": "Canonical: H1 ALLE NEUHEITEN FUER HERREN matches; category tiles + grid; 2 placeholder rows + several blank tiles in lower half. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-braun",
+      "verdict": "ok",
+      "notes": "Duplicate of de-au-men-all-new-arrivals-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gelb",
+      "verdict": "recaptured",
+      "notes": "MEMBER SALE promo modal with dimmed backdrop over the header/hero; plus 2 rows of BOSS grey lazy-load placeholders and ~11 blank product tiles. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "verdict": "ok",
+      "notes": "Duplicate of de-au-men-all-new-arrivals-schwarz: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-grau",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (2 placeholder rows + ~13 blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gruen",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (2 placeholder rows + ~13 blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-lila",
+      "verdict": "ok",
+      "notes": "Duplicate of de-au-men-all-new-arrivals-schwarz: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-natur",
+      "verdict": "ok",
+      "notes": "Duplicate of de-au-men-all-new-arrivals-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-pink",
+      "verdict": "ok",
+      "notes": "Duplicate of de-au-men-all-new-arrivals-schwarz: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-rot",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (2 placeholder rows + ~11 blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-schwarz",
+      "verdict": "ok",
+      "notes": "Canonical: H1 matches; 2 placeholder rows + ~8 blank tiles; footer rendered. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-silber",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (2 placeholder rows + ~12 blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-weiss",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (2 placeholder rows + ~11 blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-beige",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-blau",
+      "verdict": "ok",
+      "notes": "Canonical of the alle-kategorien group: H1 HERRENBEKLEIDUNG matches; unfiltered listing; 3 placeholder rows + a few blank tiles, rest loaded; SEO text + footer present. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-braun",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-button-down-kragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-cutaway-kragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gelb",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gemustert",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gold",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-grau",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 HERRENBEKLEIDUNG matches, but ~half of grid images missing (3 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gruen",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (3 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-hemdkragen",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (5 placeholder rows + blank tiles); page slightly shorter than siblings. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kapuzenkragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kentkragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-klappenkragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kragenlos",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (3 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-lila",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (4 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-natur",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-orange",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (4 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-pink",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-rot",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (3 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-schwarz",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-silber",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (3 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-spitzkragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-stehkragen",
+      "verdict": "ok",
+      "notes": "Duplicate of de-herren-alle-kategorien-blau: same rendered unfiltered listing (no colour/collar filter applied), H1 matches; usual 2-3 BOSS placeholder rows and some blank tiles; top ~1500px checked. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-kategorien-weiss",
+      "verdict": "recaptured",
+      "notes": "Rendered, H1 matches, but ~half of grid images missing (3 placeholder rows + many blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-beige",
+      "verdict": "recaptured",
+      "notes": "MEMBER SALE promo modal with dimmed backdrop covers header/hero area; underlying listing (H1 ALLE NEUHEITEN FUER HERREN, Beige chip, 6 products) rendered with images. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-blau",
+      "verdict": "ok",
+      "notes": "H1 + Blau chip match; ~44 of 48 products loaded; 1 placeholder row; carousel placeholders. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-braun",
+      "verdict": "ok",
+      "notes": "H1 + Braun chip match; most products loaded; 1 placeholder row + ~4 blank tiles near end. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gemustert",
+      "verdict": "ok",
+      "notes": "H1 + chip match; single product loaded; full page incl. footer. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-grau",
+      "verdict": "ok",
+      "notes": "H1 + Grau chip match; 21 products, images loaded; carousel images blank. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gruen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 3 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-natur",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 7 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-orange",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-rot",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 3 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-schwarz",
+      "verdict": "recaptured",
+      "notes": "H1 matches, top rows load, but 2 placeholder rows and nearly all tiles in the lower half (~15) are blank; recommendation carousel also placeholders. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-silber",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-weiss",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 18 products, images loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-beige",
+      "verdict": "ok",
+      "notes": "H1 ANZUEGE FUER HERREN + Beige chip; 9 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-blau",
+      "verdict": "ok",
+      "notes": "H1 + Blau chip match; roughly half the grid shows BOSS placeholder rows (several rows) but the page is rendered; borderline. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-braun",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 13 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-grau",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 17 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-gruen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 14 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-rot",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-schwarz",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 7 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-anzuege-weiss",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-beige",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 10 products loaded; carousel images blank. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-blau",
+      "verdict": "recaptured",
+      "notes": "H1 WARDROBE ESSENTIALS FUER HERREN + Blau chip matches, but majority of tiles blank or BOSS placeholders (2+ placeholder rows, ~20 blank tiles). Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking). | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-braun",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 5 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 7 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-grau",
+      "verdict": "ok",
+      "notes": "H1 + chip match; ~19 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-gruen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 3 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kentkragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; most loaded; 2 placeholder rows + a few blank tiles. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-natur",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-rot",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-schwarz",
+      "verdict": "ok",
+      "notes": "H1 + chip match; mostly loaded; 3 placeholder rows + ~8 blank tiles. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-silber",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-stehkragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 5 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-weiss",
+      "verdict": "ok",
+      "notes": "H1 + chip match; ~3 placeholder rows + ~8 blank tiles (~35% missing), rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+      "verdict": "ok",
+      "notes": "H1 ONLINE SPECIALS + chip match; 1 placeholder row + ~10 blank tiles, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 placeholder row + one blank row, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+      "verdict": "ok",
+      "notes": "H1 + chip match; all 32 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 17 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 5 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 products (jewellery) loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 placeholder rows + ~10 blank tiles, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1-2 placeholder rows + a few blanks, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 16 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 7 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 product loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 5 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 placeholder rows + a few blanks, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 12 products (mostly jewellery) loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 1 placeholder row + ~8 blank tiles, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-beige",
+      "verdict": "ok",
+      "notes": "H1 BAUKASTEN-ANZUEGE FUER HERREN + chip match; all 24 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-blau",
+      "verdict": "ok",
+      "notes": "H1 + chip match; ~3 placeholder rows + one blank row, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-braun",
+      "verdict": "ok",
+      "notes": "H1 + chip match; ~10 blank tiles, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-grau",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 18 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-gruen",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 12 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-natur",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 5 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-pink",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-schwarz",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 2-3 placeholder rows, rest loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "de-herren-mix-match-weiss",
+      "verdict": "ok",
+      "notes": "H1 + chip match; 7 products loaded. Logo (HUGO BOSS wordmark) visible top-left; US-site country popup top-right (non-blocking)."
+    },
+    {
+      "slug": "us-home",
+      "verdict": "recaptured",
+      "notes": "Rendered home (hero, TOP CATEGORIES carousel, gift tiles, category tiles, HIGHLIGHTS, brand text, footer); first heading TOP CATEGORIES matches; but a ~600px blank white band between TOP CATEGORIES and the gift tiles (a module did not render). Logo (HUGO BOSS wordmark) visible top-left; no popups. | recaptured --wait slow: renders correctly; some lazy-image placeholder rows persist (source lazy-load state, not a capture failure)"
+    }
+  ]
+}

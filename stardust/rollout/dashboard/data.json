@@ -1,0 +1,891 @@
+{
+  "generatedAt": "2026-12-09T16:12:23.053Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.hugoboss.com/",
+    "liveHost": "main--72329309--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 100,
+    "prototyped": 100,
+    "deployed": 100,
+    "optimised": 0
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 100,
+    "optimised": 0
+  },
+  "pages": [
+    {
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "path": "/de/au-men-all-new-arrivals-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": true,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-blau",
+      "path": "/de/au-men-all-new-arrivals-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-braun",
+      "path": "/de/au-men-all-new-arrivals-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gelb",
+      "path": "/de/au-men-all-new-arrivals-gelb",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "path": "/de/au-men-all-new-arrivals-gold",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-grau",
+      "path": "/de/au-men-all-new-arrivals-grau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gruen",
+      "path": "/de/au-men-all-new-arrivals-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-lila",
+      "path": "/de/au-men-all-new-arrivals-lila",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-natur",
+      "path": "/de/au-men-all-new-arrivals-natur",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-pink",
+      "path": "/de/au-men-all-new-arrivals-pink",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-rot",
+      "path": "/de/au-men-all-new-arrivals-rot",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-schwarz",
+      "path": "/de/au-men-all-new-arrivals-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-silber",
+      "path": "/de/au-men-all-new-arrivals-silber",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-weiss",
+      "path": "/de/au-men-all-new-arrivals-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-kategorien-beige",
+      "path": "/de/herren-alle-kategorien-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-blau",
+      "path": "/de/herren-alle-kategorien-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-braun",
+      "path": "/de/herren-alle-kategorien-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-button-down-kragen",
+      "path": "/de/herren-alle-kategorien-button-down-kragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-cutaway-kragen",
+      "path": "/de/herren-alle-kategorien-cutaway-kragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gelb",
+      "path": "/de/herren-alle-kategorien-gelb",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gemustert",
+      "path": "/de/herren-alle-kategorien-gemustert",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gold",
+      "path": "/de/herren-alle-kategorien-gold",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-grau",
+      "path": "/de/herren-alle-kategorien-grau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gruen",
+      "path": "/de/herren-alle-kategorien-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-hemdkragen",
+      "path": "/de/herren-alle-kategorien-hemdkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kapuzenkragen",
+      "path": "/de/herren-alle-kategorien-kapuzenkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kentkragen",
+      "path": "/de/herren-alle-kategorien-kentkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-klappenkragen",
+      "path": "/de/herren-alle-kategorien-klappenkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kragenlos",
+      "path": "/de/herren-alle-kategorien-kragenlos",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-lila",
+      "path": "/de/herren-alle-kategorien-lila",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-natur",
+      "path": "/de/herren-alle-kategorien-natur",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-orange",
+      "path": "/de/herren-alle-kategorien-orange",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-pink",
+      "path": "/de/herren-alle-kategorien-pink",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-rot",
+      "path": "/de/herren-alle-kategorien-rot",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-schwarz",
+      "path": "/de/herren-alle-kategorien-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-silber",
+      "path": "/de/herren-alle-kategorien-silber",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-spitzkragen",
+      "path": "/de/herren-alle-kategorien-spitzkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-stehkragen",
+      "path": "/de/herren-alle-kategorien-stehkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-kategorien-weiss",
+      "path": "/de/herren-alle-kategorien-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-beige",
+      "path": "/de/herren-alle-neuheiten-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-blau",
+      "path": "/de/herren-alle-neuheiten-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-braun",
+      "path": "/de/herren-alle-neuheiten-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gemustert",
+      "path": "/de/herren-alle-neuheiten-gemustert",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-grau",
+      "path": "/de/herren-alle-neuheiten-grau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gruen",
+      "path": "/de/herren-alle-neuheiten-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-natur",
+      "path": "/de/herren-alle-neuheiten-natur",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-orange",
+      "path": "/de/herren-alle-neuheiten-orange",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-rot",
+      "path": "/de/herren-alle-neuheiten-rot",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-schwarz",
+      "path": "/de/herren-alle-neuheiten-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-silber",
+      "path": "/de/herren-alle-neuheiten-silber",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-weiss",
+      "path": "/de/herren-alle-neuheiten-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-beige",
+      "path": "/de/herren-anzuege-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-blau",
+      "path": "/de/herren-anzuege-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-braun",
+      "path": "/de/herren-anzuege-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-grau",
+      "path": "/de/herren-anzuege-grau",
+      "stage": "deployed",
+      "templateId": "de-herren-anzuege-grau",
+      "isTemplate": true,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-gruen",
+      "path": "/de/herren-anzuege-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-rot",
+      "path": "/de/herren-anzuege-rot",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-schwarz",
+      "path": "/de/herren-anzuege-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-anzuege-weiss",
+      "path": "/de/herren-anzuege-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-beige",
+      "path": "/de/herren-capsule-wardrobe-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-blau",
+      "path": "/de/herren-capsule-wardrobe-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-braun",
+      "path": "/de/herren-capsule-wardrobe-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+      "path": "/de/herren-capsule-wardrobe-cutaway-kragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-grau",
+      "path": "/de/herren-capsule-wardrobe-grau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-gruen",
+      "path": "/de/herren-capsule-wardrobe-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kentkragen",
+      "path": "/de/herren-capsule-wardrobe-kentkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "path": "/de/herren-capsule-wardrobe-kragenlos",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-natur",
+      "path": "/de/herren-capsule-wardrobe-natur",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-rot",
+      "path": "/de/herren-capsule-wardrobe-rot",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-schwarz",
+      "path": "/de/herren-capsule-wardrobe-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-silber",
+      "path": "/de/herren-capsule-wardrobe-silber",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-stehkragen",
+      "path": "/de/herren-capsule-wardrobe-stehkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-weiss",
+      "path": "/de/herren-capsule-wardrobe-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-gold",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-grau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-natur",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-orange",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-pink",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-rot",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-silber",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+      "path": "/de/herren-casual-looks-fur-jeden-tag-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-beige",
+      "path": "/de/herren-mix-match-beige",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-blau",
+      "path": "/de/herren-mix-match-blau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-braun",
+      "path": "/de/herren-mix-match-braun",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-grau",
+      "path": "/de/herren-mix-match-grau",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-gruen",
+      "path": "/de/herren-mix-match-gruen",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-natur",
+      "path": "/de/herren-mix-match-natur",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-pink",
+      "path": "/de/herren-mix-match-pink",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-schwarz",
+      "path": "/de/herren-mix-match-schwarz",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "de-herren-mix-match-weiss",
+      "path": "/de/herren-mix-match-weiss",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "us-home",
+      "path": "/us/home",
+      "stage": "deployed",
+      "templateId": "us-home",
+      "isTemplate": true,
+      "openFindings": 1
+    }
+  ],
+  "templates": [
+    {
+      "id": "de-herren-anzuege-grau",
+      "archetype": "de-herren-anzuege-grau",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "listing",
+      "archetype": "de-au-men-all-new-arrivals-beige",
+      "pageCount": 98,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 98,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "us-home",
+      "archetype": "us-home",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    }
+  ],
+  "blocks": {
+    "total": 9,
+    "converted": 9
+  },
+  "quality": {
+    "overall": 60,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 0,
+      "cross-page": 80
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 102,
+      "P3": 0
+    },
+    "history": [
+      60
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "platform-migration": 100,
+      "out-of-scope": 39,
+      "design-pass": 2
+    },
+    "byAutofix": {
+      "pending": 102
+    }
+  }
+}

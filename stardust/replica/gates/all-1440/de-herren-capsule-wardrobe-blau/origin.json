@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_blau/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-blau",
+    "capturedAt": "2026-12-09T12:20:32.707Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.02,
+    "variableRows": 168,
+    "maskArg": "2432:36,2532:96,5392:36"
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-blau/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:21:29.816Z"
+}

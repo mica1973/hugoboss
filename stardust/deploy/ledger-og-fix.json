@@ -1,0 +1,74 @@
+{
+  "/de/herren-anzuege-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:29.196Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:29.197Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:36.625Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:39.355Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:43.782Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:45.964Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:50.601Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T16:07:53.351Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

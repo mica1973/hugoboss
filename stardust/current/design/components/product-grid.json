@@ -1,0 +1,27 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-grid",
+  "title": "Product grid",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "price",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

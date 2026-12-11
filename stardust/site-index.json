@@ -1,0 +1,3063 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-09T16:12:19.146Z"
+  },
+  "pages": [
+    {
+      "path": "/de/au-men-all-new-arrivals-beige",
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "file": "content/de/au-men-all-new-arrivals-beige.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-blau",
+      "slug": "de-au-men-all-new-arrivals-blau",
+      "file": "content/de/au-men-all-new-arrivals-blau.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-braun",
+      "slug": "de-au-men-all-new-arrivals-braun",
+      "file": "content/de/au-men-all-new-arrivals-braun.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-gelb",
+      "slug": "de-au-men-all-new-arrivals-gelb",
+      "file": "content/de/au-men-all-new-arrivals-gelb.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-gold",
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "file": "content/de/au-men-all-new-arrivals-gold.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-grau",
+      "slug": "de-au-men-all-new-arrivals-grau",
+      "file": "content/de/au-men-all-new-arrivals-grau.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-gruen",
+      "slug": "de-au-men-all-new-arrivals-gruen",
+      "file": "content/de/au-men-all-new-arrivals-gruen.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-lila",
+      "slug": "de-au-men-all-new-arrivals-lila",
+      "file": "content/de/au-men-all-new-arrivals-lila.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-natur",
+      "slug": "de-au-men-all-new-arrivals-natur",
+      "file": "content/de/au-men-all-new-arrivals-natur.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-pink",
+      "slug": "de-au-men-all-new-arrivals-pink",
+      "file": "content/de/au-men-all-new-arrivals-pink.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-rot",
+      "slug": "de-au-men-all-new-arrivals-rot",
+      "file": "content/de/au-men-all-new-arrivals-rot.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-schwarz",
+      "slug": "de-au-men-all-new-arrivals-schwarz",
+      "file": "content/de/au-men-all-new-arrivals-schwarz.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-silber",
+      "slug": "de-au-men-all-new-arrivals-silber",
+      "file": "content/de/au-men-all-new-arrivals-silber.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/au-men-all-new-arrivals-weiss",
+      "slug": "de-au-men-all-new-arrivals-weiss",
+      "file": "content/de/au-men-all-new-arrivals-weiss.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-beige",
+      "slug": "de-herren-alle-kategorien-beige",
+      "file": "content/de/herren-alle-kategorien-beige.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-blau",
+      "slug": "de-herren-alle-kategorien-blau",
+      "file": "content/de/herren-alle-kategorien-blau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-braun",
+      "slug": "de-herren-alle-kategorien-braun",
+      "file": "content/de/herren-alle-kategorien-braun.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-button-down-kragen",
+      "slug": "de-herren-alle-kategorien-button-down-kragen",
+      "file": "content/de/herren-alle-kategorien-button-down-kragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-cutaway-kragen",
+      "slug": "de-herren-alle-kategorien-cutaway-kragen",
+      "file": "content/de/herren-alle-kategorien-cutaway-kragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-gelb",
+      "slug": "de-herren-alle-kategorien-gelb",
+      "file": "content/de/herren-alle-kategorien-gelb.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-gemustert",
+      "slug": "de-herren-alle-kategorien-gemustert",
+      "file": "content/de/herren-alle-kategorien-gemustert.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-gold",
+      "slug": "de-herren-alle-kategorien-gold",
+      "file": "content/de/herren-alle-kategorien-gold.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-grau",
+      "slug": "de-herren-alle-kategorien-grau",
+      "file": "content/de/herren-alle-kategorien-grau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-gruen",
+      "slug": "de-herren-alle-kategorien-gruen",
+      "file": "content/de/herren-alle-kategorien-gruen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-hemdkragen",
+      "slug": "de-herren-alle-kategorien-hemdkragen",
+      "file": "content/de/herren-alle-kategorien-hemdkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-kapuzenkragen",
+      "slug": "de-herren-alle-kategorien-kapuzenkragen",
+      "file": "content/de/herren-alle-kategorien-kapuzenkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-kentkragen",
+      "slug": "de-herren-alle-kategorien-kentkragen",
+      "file": "content/de/herren-alle-kategorien-kentkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-klappenkragen",
+      "slug": "de-herren-alle-kategorien-klappenkragen",
+      "file": "content/de/herren-alle-kategorien-klappenkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-kragenlos",
+      "slug": "de-herren-alle-kategorien-kragenlos",
+      "file": "content/de/herren-alle-kategorien-kragenlos.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-lila",
+      "slug": "de-herren-alle-kategorien-lila",
+      "file": "content/de/herren-alle-kategorien-lila.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-natur",
+      "slug": "de-herren-alle-kategorien-natur",
+      "file": "content/de/herren-alle-kategorien-natur.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-orange",
+      "slug": "de-herren-alle-kategorien-orange",
+      "file": "content/de/herren-alle-kategorien-orange.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-pink",
+      "slug": "de-herren-alle-kategorien-pink",
+      "file": "content/de/herren-alle-kategorien-pink.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-rot",
+      "slug": "de-herren-alle-kategorien-rot",
+      "file": "content/de/herren-alle-kategorien-rot.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-schwarz",
+      "slug": "de-herren-alle-kategorien-schwarz",
+      "file": "content/de/herren-alle-kategorien-schwarz.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-silber",
+      "slug": "de-herren-alle-kategorien-silber",
+      "file": "content/de/herren-alle-kategorien-silber.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-spitzkragen",
+      "slug": "de-herren-alle-kategorien-spitzkragen",
+      "file": "content/de/herren-alle-kategorien-spitzkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-stehkragen",
+      "slug": "de-herren-alle-kategorien-stehkragen",
+      "file": "content/de/herren-alle-kategorien-stehkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-kategorien-weiss",
+      "slug": "de-herren-alle-kategorien-weiss",
+      "file": "content/de/herren-alle-kategorien-weiss.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-beige",
+      "slug": "de-herren-alle-neuheiten-beige",
+      "file": "content/de/herren-alle-neuheiten-beige.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-blau",
+      "slug": "de-herren-alle-neuheiten-blau",
+      "file": "content/de/herren-alle-neuheiten-blau.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-braun",
+      "slug": "de-herren-alle-neuheiten-braun",
+      "file": "content/de/herren-alle-neuheiten-braun.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-gemustert",
+      "slug": "de-herren-alle-neuheiten-gemustert",
+      "file": "content/de/herren-alle-neuheiten-gemustert.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-grau",
+      "slug": "de-herren-alle-neuheiten-grau",
+      "file": "content/de/herren-alle-neuheiten-grau.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-gruen",
+      "slug": "de-herren-alle-neuheiten-gruen",
+      "file": "content/de/herren-alle-neuheiten-gruen.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-natur",
+      "slug": "de-herren-alle-neuheiten-natur",
+      "file": "content/de/herren-alle-neuheiten-natur.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-orange",
+      "slug": "de-herren-alle-neuheiten-orange",
+      "file": "content/de/herren-alle-neuheiten-orange.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-rot",
+      "slug": "de-herren-alle-neuheiten-rot",
+      "file": "content/de/herren-alle-neuheiten-rot.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-schwarz",
+      "slug": "de-herren-alle-neuheiten-schwarz",
+      "file": "content/de/herren-alle-neuheiten-schwarz.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-silber",
+      "slug": "de-herren-alle-neuheiten-silber",
+      "file": "content/de/herren-alle-neuheiten-silber.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-alle-neuheiten-weiss",
+      "slug": "de-herren-alle-neuheiten-weiss",
+      "file": "content/de/herren-alle-neuheiten-weiss.html",
+      "blocks": [
+        {
+          "name": "category-teaser-slider",
+          "variants": []
+        },
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-beige",
+      "slug": "de-herren-anzuege-beige",
+      "file": "content/de/herren-anzuege-beige.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-blau",
+      "slug": "de-herren-anzuege-blau",
+      "file": "content/de/herren-anzuege-blau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-braun",
+      "slug": "de-herren-anzuege-braun",
+      "file": "content/de/herren-anzuege-braun.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-grau",
+      "slug": "de-herren-anzuege-grau",
+      "file": "content/de/herren-anzuege-grau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-gruen",
+      "slug": "de-herren-anzuege-gruen",
+      "file": "content/de/herren-anzuege-gruen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-rot",
+      "slug": "de-herren-anzuege-rot",
+      "file": "content/de/herren-anzuege-rot.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-schwarz",
+      "slug": "de-herren-anzuege-schwarz",
+      "file": "content/de/herren-anzuege-schwarz.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-anzuege-weiss",
+      "slug": "de-herren-anzuege-weiss",
+      "file": "content/de/herren-anzuege-weiss.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-beige",
+      "slug": "de-herren-capsule-wardrobe-beige",
+      "file": "content/de/herren-capsule-wardrobe-beige.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-blau",
+      "slug": "de-herren-capsule-wardrobe-blau",
+      "file": "content/de/herren-capsule-wardrobe-blau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-braun",
+      "slug": "de-herren-capsule-wardrobe-braun",
+      "file": "content/de/herren-capsule-wardrobe-braun.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-cutaway-kragen",
+      "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+      "file": "content/de/herren-capsule-wardrobe-cutaway-kragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-grau",
+      "slug": "de-herren-capsule-wardrobe-grau",
+      "file": "content/de/herren-capsule-wardrobe-grau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-gruen",
+      "slug": "de-herren-capsule-wardrobe-gruen",
+      "file": "content/de/herren-capsule-wardrobe-gruen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-kentkragen",
+      "slug": "de-herren-capsule-wardrobe-kentkragen",
+      "file": "content/de/herren-capsule-wardrobe-kentkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-kragenlos",
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "file": "content/de/herren-capsule-wardrobe-kragenlos.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-natur",
+      "slug": "de-herren-capsule-wardrobe-natur",
+      "file": "content/de/herren-capsule-wardrobe-natur.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-rot",
+      "slug": "de-herren-capsule-wardrobe-rot",
+      "file": "content/de/herren-capsule-wardrobe-rot.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-schwarz",
+      "slug": "de-herren-capsule-wardrobe-schwarz",
+      "file": "content/de/herren-capsule-wardrobe-schwarz.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-silber",
+      "slug": "de-herren-capsule-wardrobe-silber",
+      "file": "content/de/herren-capsule-wardrobe-silber.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-stehkragen",
+      "slug": "de-herren-capsule-wardrobe-stehkragen",
+      "file": "content/de/herren-capsule-wardrobe-stehkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-capsule-wardrobe-weiss",
+      "slug": "de-herren-capsule-wardrobe-weiss",
+      "file": "content/de/herren-capsule-wardrobe-weiss.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-beige",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-beige.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-blau",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-blau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-braun",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-braun.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-button-down-kragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-gold",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-gold.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-grau",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-grau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-gruen",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-gruen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-kentkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-natur",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-natur.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-orange",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-orange.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-pink",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-pink.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-rot",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-rot.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-schwarz.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-silber",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-silber.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-spitzkragen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-casual-looks-fur-jeden-tag-weiss",
+      "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+      "file": "content/de/herren-casual-looks-fur-jeden-tag-weiss.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-beige",
+      "slug": "de-herren-mix-match-beige",
+      "file": "content/de/herren-mix-match-beige.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-blau",
+      "slug": "de-herren-mix-match-blau",
+      "file": "content/de/herren-mix-match-blau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-braun",
+      "slug": "de-herren-mix-match-braun",
+      "file": "content/de/herren-mix-match-braun.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-grau",
+      "slug": "de-herren-mix-match-grau",
+      "file": "content/de/herren-mix-match-grau.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-gruen",
+      "slug": "de-herren-mix-match-gruen",
+      "file": "content/de/herren-mix-match-gruen.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-natur",
+      "slug": "de-herren-mix-match-natur",
+      "file": "content/de/herren-mix-match-natur.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-pink",
+      "slug": "de-herren-mix-match-pink",
+      "file": "content/de/herren-mix-match-pink.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-schwarz",
+      "slug": "de-herren-mix-match-schwarz",
+      "file": "content/de/herren-mix-match-schwarz.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/de/herren-mix-match-weiss",
+      "slug": "de-herren-mix-match-weiss",
+      "file": "content/de/herren-mix-match-weiss.html",
+      "blocks": [
+        {
+          "name": "plp-header",
+          "variants": []
+        },
+        {
+          "name": "product-grid",
+          "variants": []
+        },
+        {
+          "name": "popular-styles",
+          "variants": []
+        },
+        {
+          "name": "discover-more",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/us/home",
+      "slug": "us-home",
+      "file": "content/us/home.html",
+      "blocks": [
+        {
+          "name": "home-hero",
+          "variants": []
+        },
+        {
+          "name": "top-categories",
+          "variants": []
+        },
+        {
+          "name": "home-hero",
+          "variants": [
+            "video"
+          ]
+        },
+        {
+          "name": "home-hero",
+          "variants": [
+            "grid"
+          ]
+        },
+        {
+          "name": "home-hero",
+          "variants": [
+            "grid",
+            "shrink"
+          ]
+        },
+        {
+          "name": "highlights",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/de/footer",
+      "slug": null,
+      "file": "content/de/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/de/nav",
+      "slug": null,
+      "file": "content/de/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/drafts/shell-de",
+      "slug": null,
+      "file": "content/drafts/shell-de.html",
+      "kind": "draft",
+      "blocks": []
+    },
+    {
+      "path": "/drafts/shell-us",
+      "slug": null,
+      "file": "content/drafts/shell-us.html",
+      "kind": "draft",
+      "blocks": []
+    },
+    {
+      "path": "/us/footer",
+      "slug": null,
+      "file": "content/us/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/us/nav",
+      "slug": null,
+      "file": "content/us/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "category-teaser-slider": {
+      "pages": [
+        "/de/au-men-all-new-arrivals-beige",
+        "/de/au-men-all-new-arrivals-blau",
+        "/de/au-men-all-new-arrivals-braun",
+        "/de/au-men-all-new-arrivals-gelb",
+        "/de/au-men-all-new-arrivals-gold",
+        "/de/au-men-all-new-arrivals-grau",
+        "/de/au-men-all-new-arrivals-gruen",
+        "/de/au-men-all-new-arrivals-lila",
+        "/de/au-men-all-new-arrivals-natur",
+        "/de/au-men-all-new-arrivals-pink",
+        "/de/au-men-all-new-arrivals-rot",
+        "/de/au-men-all-new-arrivals-schwarz",
+        "/de/au-men-all-new-arrivals-silber",
+        "/de/au-men-all-new-arrivals-weiss",
+        "/de/herren-alle-neuheiten-beige",
+        "/de/herren-alle-neuheiten-blau",
+        "/de/herren-alle-neuheiten-braun",
+        "/de/herren-alle-neuheiten-gemustert",
+        "/de/herren-alle-neuheiten-grau",
+        "/de/herren-alle-neuheiten-gruen",
+        "/de/herren-alle-neuheiten-natur",
+        "/de/herren-alle-neuheiten-orange",
+        "/de/herren-alle-neuheiten-rot",
+        "/de/herren-alle-neuheiten-schwarz",
+        "/de/herren-alle-neuheiten-silber",
+        "/de/herren-alle-neuheiten-weiss"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "discover-more": {
+      "pages": [
+        "/de/au-men-all-new-arrivals-beige",
+        "/de/au-men-all-new-arrivals-blau",
+        "/de/au-men-all-new-arrivals-braun",
+        "/de/au-men-all-new-arrivals-gelb",
+        "/de/au-men-all-new-arrivals-gold",
+        "/de/au-men-all-new-arrivals-grau",
+        "/de/au-men-all-new-arrivals-gruen",
+        "/de/au-men-all-new-arrivals-lila",
+        "/de/au-men-all-new-arrivals-natur",
+        "/de/au-men-all-new-arrivals-pink",
+        "/de/au-men-all-new-arrivals-rot",
+        "/de/au-men-all-new-arrivals-schwarz",
+        "/de/au-men-all-new-arrivals-silber",
+        "/de/au-men-all-new-arrivals-weiss",
+        "/de/herren-alle-kategorien-beige",
+        "/de/herren-alle-kategorien-blau",
+        "/de/herren-alle-kategorien-braun",
+        "/de/herren-alle-kategorien-button-down-kragen",
+        "/de/herren-alle-kategorien-cutaway-kragen",
+        "/de/herren-alle-kategorien-gelb",
+        "/de/herren-alle-kategorien-gemustert",
+        "/de/herren-alle-kategorien-gold",
+        "/de/herren-alle-kategorien-grau",
+        "/de/herren-alle-kategorien-gruen",
+        "/de/herren-alle-kategorien-hemdkragen",
+        "/de/herren-alle-kategorien-kapuzenkragen",
+        "/de/herren-alle-kategorien-kentkragen",
+        "/de/herren-alle-kategorien-klappenkragen",
+        "/de/herren-alle-kategorien-kragenlos",
+        "/de/herren-alle-kategorien-lila",
+        "/de/herren-alle-kategorien-natur",
+        "/de/herren-alle-kategorien-orange",
+        "/de/herren-alle-kategorien-pink",
+        "/de/herren-alle-kategorien-rot",
+        "/de/herren-alle-kategorien-schwarz",
+        "/de/herren-alle-kategorien-silber",
+        "/de/herren-alle-kategorien-spitzkragen",
+        "/de/herren-alle-kategorien-stehkragen",
+        "/de/herren-alle-kategorien-weiss",
+        "/de/herren-alle-neuheiten-beige",
+        "/de/herren-alle-neuheiten-blau",
+        "/de/herren-alle-neuheiten-braun",
+        "/de/herren-alle-neuheiten-gemustert",
+        "/de/herren-alle-neuheiten-grau",
+        "/de/herren-alle-neuheiten-gruen",
+        "/de/herren-alle-neuheiten-natur",
+        "/de/herren-alle-neuheiten-orange",
+        "/de/herren-alle-neuheiten-rot",
+        "/de/herren-alle-neuheiten-schwarz",
+        "/de/herren-alle-neuheiten-silber",
+        "/de/herren-alle-neuheiten-weiss",
+        "/de/herren-anzuege-beige",
+        "/de/herren-anzuege-blau",
+        "/de/herren-anzuege-braun",
+        "/de/herren-anzuege-grau",
+        "/de/herren-anzuege-gruen",
+        "/de/herren-anzuege-rot",
+        "/de/herren-anzuege-schwarz",
+        "/de/herren-anzuege-weiss",
+        "/de/herren-capsule-wardrobe-beige",
+        "/de/herren-capsule-wardrobe-blau",
+        "/de/herren-capsule-wardrobe-braun",
+        "/de/herren-capsule-wardrobe-cutaway-kragen",
+        "/de/herren-capsule-wardrobe-grau",
+        "/de/herren-capsule-wardrobe-gruen",
+        "/de/herren-capsule-wardrobe-kentkragen",
+        "/de/herren-capsule-wardrobe-kragenlos",
+        "/de/herren-capsule-wardrobe-natur",
+        "/de/herren-capsule-wardrobe-rot",
+        "/de/herren-capsule-wardrobe-schwarz",
+        "/de/herren-capsule-wardrobe-silber",
+        "/de/herren-capsule-wardrobe-stehkragen",
+        "/de/herren-capsule-wardrobe-weiss",
+        "/de/herren-casual-looks-fur-jeden-tag-beige",
+        "/de/herren-casual-looks-fur-jeden-tag-blau",
+        "/de/herren-casual-looks-fur-jeden-tag-braun",
+        "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-gold",
+        "/de/herren-casual-looks-fur-jeden-tag-grau",
+        "/de/herren-casual-looks-fur-jeden-tag-gruen",
+        "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-natur",
+        "/de/herren-casual-looks-fur-jeden-tag-orange",
+        "/de/herren-casual-looks-fur-jeden-tag-pink",
+        "/de/herren-casual-looks-fur-jeden-tag-rot",
+        "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+        "/de/herren-casual-looks-fur-jeden-tag-silber",
+        "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-weiss",
+        "/de/herren-mix-match-beige",
+        "/de/herren-mix-match-blau",
+        "/de/herren-mix-match-braun",
+        "/de/herren-mix-match-grau",
+        "/de/herren-mix-match-gruen",
+        "/de/herren-mix-match-natur",
+        "/de/herren-mix-match-pink",
+        "/de/herren-mix-match-schwarz",
+        "/de/herren-mix-match-weiss"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "hero": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "highlights": {
+      "pages": [
+        "/us/home"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "home-hero": {
+      "pages": [
+        "/us/home"
+      ],
+      "variants": {
+        "video": 1,
+        "grid": 2,
+        "shrink": 1
+      },
+      "undocumented": [
+        "grid",
+        "shrink",
+        "video"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "plp-header": {
+      "pages": [
+        "/de/au-men-all-new-arrivals-beige",
+        "/de/au-men-all-new-arrivals-blau",
+        "/de/au-men-all-new-arrivals-braun",
+        "/de/au-men-all-new-arrivals-gelb",
+        "/de/au-men-all-new-arrivals-gold",
+        "/de/au-men-all-new-arrivals-grau",
+        "/de/au-men-all-new-arrivals-gruen",
+        "/de/au-men-all-new-arrivals-lila",
+        "/de/au-men-all-new-arrivals-natur",
+        "/de/au-men-all-new-arrivals-pink",
+        "/de/au-men-all-new-arrivals-rot",
+        "/de/au-men-all-new-arrivals-schwarz",
+        "/de/au-men-all-new-arrivals-silber",
+        "/de/au-men-all-new-arrivals-weiss",
+        "/de/herren-alle-kategorien-beige",
+        "/de/herren-alle-kategorien-blau",
+        "/de/herren-alle-kategorien-braun",
+        "/de/herren-alle-kategorien-button-down-kragen",
+        "/de/herren-alle-kategorien-cutaway-kragen",
+        "/de/herren-alle-kategorien-gelb",
+        "/de/herren-alle-kategorien-gemustert",
+        "/de/herren-alle-kategorien-gold",
+        "/de/herren-alle-kategorien-grau",
+        "/de/herren-alle-kategorien-gruen",
+        "/de/herren-alle-kategorien-hemdkragen",
+        "/de/herren-alle-kategorien-kapuzenkragen",
+        "/de/herren-alle-kategorien-kentkragen",
+        "/de/herren-alle-kategorien-klappenkragen",
+        "/de/herren-alle-kategorien-kragenlos",
+        "/de/herren-alle-kategorien-lila",
+        "/de/herren-alle-kategorien-natur",
+        "/de/herren-alle-kategorien-orange",
+        "/de/herren-alle-kategorien-pink",
+        "/de/herren-alle-kategorien-rot",
+        "/de/herren-alle-kategorien-schwarz",
+        "/de/herren-alle-kategorien-silber",
+        "/de/herren-alle-kategorien-spitzkragen",
+        "/de/herren-alle-kategorien-stehkragen",
+        "/de/herren-alle-kategorien-weiss",
+        "/de/herren-alle-neuheiten-beige",
+        "/de/herren-alle-neuheiten-blau",
+        "/de/herren-alle-neuheiten-braun",
+        "/de/herren-alle-neuheiten-gemustert",
+        "/de/herren-alle-neuheiten-grau",
+        "/de/herren-alle-neuheiten-gruen",
+        "/de/herren-alle-neuheiten-natur",
+        "/de/herren-alle-neuheiten-orange",
+        "/de/herren-alle-neuheiten-rot",
+        "/de/herren-alle-neuheiten-schwarz",
+        "/de/herren-alle-neuheiten-silber",
+        "/de/herren-alle-neuheiten-weiss",
+        "/de/herren-anzuege-beige",
+        "/de/herren-anzuege-blau",
+        "/de/herren-anzuege-braun",
+        "/de/herren-anzuege-grau",
+        "/de/herren-anzuege-gruen",
+        "/de/herren-anzuege-rot",
+        "/de/herren-anzuege-schwarz",
+        "/de/herren-anzuege-weiss",
+        "/de/herren-capsule-wardrobe-beige",
+        "/de/herren-capsule-wardrobe-blau",
+        "/de/herren-capsule-wardrobe-braun",
+        "/de/herren-capsule-wardrobe-cutaway-kragen",
+        "/de/herren-capsule-wardrobe-grau",
+        "/de/herren-capsule-wardrobe-gruen",
+        "/de/herren-capsule-wardrobe-kentkragen",
+        "/de/herren-capsule-wardrobe-kragenlos",
+        "/de/herren-capsule-wardrobe-natur",
+        "/de/herren-capsule-wardrobe-rot",
+        "/de/herren-capsule-wardrobe-schwarz",
+        "/de/herren-capsule-wardrobe-silber",
+        "/de/herren-capsule-wardrobe-stehkragen",
+        "/de/herren-capsule-wardrobe-weiss",
+        "/de/herren-casual-looks-fur-jeden-tag-beige",
+        "/de/herren-casual-looks-fur-jeden-tag-blau",
+        "/de/herren-casual-looks-fur-jeden-tag-braun",
+        "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-gold",
+        "/de/herren-casual-looks-fur-jeden-tag-grau",
+        "/de/herren-casual-looks-fur-jeden-tag-gruen",
+        "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-natur",
+        "/de/herren-casual-looks-fur-jeden-tag-orange",
+        "/de/herren-casual-looks-fur-jeden-tag-pink",
+        "/de/herren-casual-looks-fur-jeden-tag-rot",
+        "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+        "/de/herren-casual-looks-fur-jeden-tag-silber",
+        "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-weiss",
+        "/de/herren-mix-match-beige",
+        "/de/herren-mix-match-blau",
+        "/de/herren-mix-match-braun",
+        "/de/herren-mix-match-grau",
+        "/de/herren-mix-match-gruen",
+        "/de/herren-mix-match-natur",
+        "/de/herren-mix-match-pink",
+        "/de/herren-mix-match-schwarz",
+        "/de/herren-mix-match-weiss"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "popular-styles": {
+      "pages": [
+        "/de/au-men-all-new-arrivals-beige",
+        "/de/au-men-all-new-arrivals-blau",
+        "/de/au-men-all-new-arrivals-braun",
+        "/de/au-men-all-new-arrivals-gelb",
+        "/de/au-men-all-new-arrivals-gold",
+        "/de/au-men-all-new-arrivals-grau",
+        "/de/au-men-all-new-arrivals-gruen",
+        "/de/au-men-all-new-arrivals-lila",
+        "/de/au-men-all-new-arrivals-natur",
+        "/de/au-men-all-new-arrivals-pink",
+        "/de/au-men-all-new-arrivals-rot",
+        "/de/au-men-all-new-arrivals-schwarz",
+        "/de/au-men-all-new-arrivals-silber",
+        "/de/au-men-all-new-arrivals-weiss",
+        "/de/herren-alle-kategorien-beige",
+        "/de/herren-alle-kategorien-blau",
+        "/de/herren-alle-kategorien-braun",
+        "/de/herren-alle-kategorien-button-down-kragen",
+        "/de/herren-alle-kategorien-cutaway-kragen",
+        "/de/herren-alle-kategorien-gelb",
+        "/de/herren-alle-kategorien-gemustert",
+        "/de/herren-alle-kategorien-gold",
+        "/de/herren-alle-kategorien-grau",
+        "/de/herren-alle-kategorien-gruen",
+        "/de/herren-alle-kategorien-hemdkragen",
+        "/de/herren-alle-kategorien-kapuzenkragen",
+        "/de/herren-alle-kategorien-kentkragen",
+        "/de/herren-alle-kategorien-klappenkragen",
+        "/de/herren-alle-kategorien-kragenlos",
+        "/de/herren-alle-kategorien-lila",
+        "/de/herren-alle-kategorien-natur",
+        "/de/herren-alle-kategorien-orange",
+        "/de/herren-alle-kategorien-pink",
+        "/de/herren-alle-kategorien-rot",
+        "/de/herren-alle-kategorien-schwarz",
+        "/de/herren-alle-kategorien-silber",
+        "/de/herren-alle-kategorien-spitzkragen",
+        "/de/herren-alle-kategorien-stehkragen",
+        "/de/herren-alle-kategorien-weiss",
+        "/de/herren-alle-neuheiten-beige",
+        "/de/herren-alle-neuheiten-blau",
+        "/de/herren-alle-neuheiten-braun",
+        "/de/herren-alle-neuheiten-gemustert",
+        "/de/herren-alle-neuheiten-grau",
+        "/de/herren-alle-neuheiten-gruen",
+        "/de/herren-alle-neuheiten-natur",
+        "/de/herren-alle-neuheiten-orange",
+        "/de/herren-alle-neuheiten-rot",
+        "/de/herren-alle-neuheiten-schwarz",
+        "/de/herren-alle-neuheiten-silber",
+        "/de/herren-alle-neuheiten-weiss",
+        "/de/herren-anzuege-beige",
+        "/de/herren-anzuege-blau",
+        "/de/herren-anzuege-braun",
+        "/de/herren-anzuege-grau",
+        "/de/herren-anzuege-gruen",
+        "/de/herren-anzuege-rot",
+        "/de/herren-anzuege-schwarz",
+        "/de/herren-anzuege-weiss",
+        "/de/herren-capsule-wardrobe-beige",
+        "/de/herren-capsule-wardrobe-blau",
+        "/de/herren-capsule-wardrobe-braun",
+        "/de/herren-capsule-wardrobe-cutaway-kragen",
+        "/de/herren-capsule-wardrobe-grau",
+        "/de/herren-capsule-wardrobe-gruen",
+        "/de/herren-capsule-wardrobe-kentkragen",
+        "/de/herren-capsule-wardrobe-kragenlos",
+        "/de/herren-capsule-wardrobe-natur",
+        "/de/herren-capsule-wardrobe-rot",
+        "/de/herren-capsule-wardrobe-schwarz",
+        "/de/herren-capsule-wardrobe-silber",
+        "/de/herren-capsule-wardrobe-stehkragen",
+        "/de/herren-capsule-wardrobe-weiss",
+        "/de/herren-casual-looks-fur-jeden-tag-beige",
+        "/de/herren-casual-looks-fur-jeden-tag-blau",
+        "/de/herren-casual-looks-fur-jeden-tag-braun",
+        "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-gold",
+        "/de/herren-casual-looks-fur-jeden-tag-grau",
+        "/de/herren-casual-looks-fur-jeden-tag-gruen",
+        "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-natur",
+        "/de/herren-casual-looks-fur-jeden-tag-orange",
+        "/de/herren-casual-looks-fur-jeden-tag-pink",
+        "/de/herren-casual-looks-fur-jeden-tag-rot",
+        "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+        "/de/herren-casual-looks-fur-jeden-tag-silber",
+        "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-weiss",
+        "/de/herren-mix-match-beige",
+        "/de/herren-mix-match-blau",
+        "/de/herren-mix-match-braun",
+        "/de/herren-mix-match-grau",
+        "/de/herren-mix-match-gruen",
+        "/de/herren-mix-match-natur",
+        "/de/herren-mix-match-pink",
+        "/de/herren-mix-match-schwarz",
+        "/de/herren-mix-match-weiss"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-grid": {
+      "pages": [
+        "/de/au-men-all-new-arrivals-beige",
+        "/de/au-men-all-new-arrivals-blau",
+        "/de/au-men-all-new-arrivals-braun",
+        "/de/au-men-all-new-arrivals-gelb",
+        "/de/au-men-all-new-arrivals-gold",
+        "/de/au-men-all-new-arrivals-grau",
+        "/de/au-men-all-new-arrivals-gruen",
+        "/de/au-men-all-new-arrivals-lila",
+        "/de/au-men-all-new-arrivals-natur",
+        "/de/au-men-all-new-arrivals-pink",
+        "/de/au-men-all-new-arrivals-rot",
+        "/de/au-men-all-new-arrivals-schwarz",
+        "/de/au-men-all-new-arrivals-silber",
+        "/de/au-men-all-new-arrivals-weiss",
+        "/de/herren-alle-kategorien-beige",
+        "/de/herren-alle-kategorien-blau",
+        "/de/herren-alle-kategorien-braun",
+        "/de/herren-alle-kategorien-button-down-kragen",
+        "/de/herren-alle-kategorien-cutaway-kragen",
+        "/de/herren-alle-kategorien-gelb",
+        "/de/herren-alle-kategorien-gemustert",
+        "/de/herren-alle-kategorien-gold",
+        "/de/herren-alle-kategorien-grau",
+        "/de/herren-alle-kategorien-gruen",
+        "/de/herren-alle-kategorien-hemdkragen",
+        "/de/herren-alle-kategorien-kapuzenkragen",
+        "/de/herren-alle-kategorien-kentkragen",
+        "/de/herren-alle-kategorien-klappenkragen",
+        "/de/herren-alle-kategorien-kragenlos",
+        "/de/herren-alle-kategorien-lila",
+        "/de/herren-alle-kategorien-natur",
+        "/de/herren-alle-kategorien-orange",
+        "/de/herren-alle-kategorien-pink",
+        "/de/herren-alle-kategorien-rot",
+        "/de/herren-alle-kategorien-schwarz",
+        "/de/herren-alle-kategorien-silber",
+        "/de/herren-alle-kategorien-spitzkragen",
+        "/de/herren-alle-kategorien-stehkragen",
+        "/de/herren-alle-kategorien-weiss",
+        "/de/herren-alle-neuheiten-beige",
+        "/de/herren-alle-neuheiten-blau",
+        "/de/herren-alle-neuheiten-braun",
+        "/de/herren-alle-neuheiten-gemustert",
+        "/de/herren-alle-neuheiten-grau",
+        "/de/herren-alle-neuheiten-gruen",
+        "/de/herren-alle-neuheiten-natur",
+        "/de/herren-alle-neuheiten-orange",
+        "/de/herren-alle-neuheiten-rot",
+        "/de/herren-alle-neuheiten-schwarz",
+        "/de/herren-alle-neuheiten-silber",
+        "/de/herren-alle-neuheiten-weiss",
+        "/de/herren-anzuege-beige",
+        "/de/herren-anzuege-blau",
+        "/de/herren-anzuege-braun",
+        "/de/herren-anzuege-grau",
+        "/de/herren-anzuege-gruen",
+        "/de/herren-anzuege-rot",
+        "/de/herren-anzuege-schwarz",
+        "/de/herren-anzuege-weiss",
+        "/de/herren-capsule-wardrobe-beige",
+        "/de/herren-capsule-wardrobe-blau",
+        "/de/herren-capsule-wardrobe-braun",
+        "/de/herren-capsule-wardrobe-cutaway-kragen",
+        "/de/herren-capsule-wardrobe-grau",
+        "/de/herren-capsule-wardrobe-gruen",
+        "/de/herren-capsule-wardrobe-kentkragen",
+        "/de/herren-capsule-wardrobe-kragenlos",
+        "/de/herren-capsule-wardrobe-natur",
+        "/de/herren-capsule-wardrobe-rot",
+        "/de/herren-capsule-wardrobe-schwarz",
+        "/de/herren-capsule-wardrobe-silber",
+        "/de/herren-capsule-wardrobe-stehkragen",
+        "/de/herren-capsule-wardrobe-weiss",
+        "/de/herren-casual-looks-fur-jeden-tag-beige",
+        "/de/herren-casual-looks-fur-jeden-tag-blau",
+        "/de/herren-casual-looks-fur-jeden-tag-braun",
+        "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "/de/herren-casual-looks-fur-jeden-tag-gold",
+        "/de/herren-casual-looks-fur-jeden-tag-grau",
+        "/de/herren-casual-looks-fur-jeden-tag-gruen",
+        "/de/herren-casual-looks-fur-jeden-tag-kentkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-natur",
+        "/de/herren-casual-looks-fur-jeden-tag-orange",
+        "/de/herren-casual-looks-fur-jeden-tag-pink",
+        "/de/herren-casual-looks-fur-jeden-tag-rot",
+        "/de/herren-casual-looks-fur-jeden-tag-schwarz",
+        "/de/herren-casual-looks-fur-jeden-tag-silber",
+        "/de/herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "/de/herren-casual-looks-fur-jeden-tag-weiss",
+        "/de/herren-mix-match-beige",
+        "/de/herren-mix-match-blau",
+        "/de/herren-mix-match-braun",
+        "/de/herren-mix-match-grau",
+        "/de/herren-mix-match-gruen",
+        "/de/herren-mix-match-natur",
+        "/de/herren-mix-match-pink",
+        "/de/herren-mix-match-schwarz",
+        "/de/herren-mix-match-weiss"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "top-categories": {
+      "pages": [
+        "/us/home"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      },
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      }
+    ],
+    "workflows": []
+  }
+}

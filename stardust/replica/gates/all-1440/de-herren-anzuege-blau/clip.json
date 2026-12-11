@@ -1,0 +1,77 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-blau",
+ "at": "2026-12-09T12:10:36.328Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 18,
+  "offPage": 1,
+  "textNodes": 225,
+  "controls": 349,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 15,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "filigran gemusterter zweiteiler aus knitterfreiem gewebe",
+   "cutMin": 7,
+   "cutMax": 300
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile-media",
+   "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+   "text": "",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail-viewport",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+   "text": "| online special",
+   "cutMin": 61,
+   "cutMax": 61
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 105,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 20,
+   "offPage": 7,
+   "textNodes": 342,
+   "controls": 346,
+   "total": 105
+  }
+ }
+}

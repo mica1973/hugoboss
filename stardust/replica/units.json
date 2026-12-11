@@ -1,0 +1,4 @@
+{
+  "story-tile": { "origin": ".dch-stories-teaser-row__item-container", "build": ".hb-stories__item, .rail-item", "n": 4, "required": true, "pages": ["us-home"], "templates": ["landing"] },
+  "grid-teaser-cell": { "origin": ".dch-fullbleed-grid-teaser__item-container", "build": ".hb-gridteaser__cell, .home-hero-cell", "n": 4, "required": true, "pages": ["us-home"], "templates": ["landing"] }
+}

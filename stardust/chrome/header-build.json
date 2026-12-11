@@ -1,0 +1,4348 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/de-herren-anzuege-grau-proposed.html",
+ "at": "2026-12-09T02:33:45.657Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "360": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "HUGO BOSS",
+     "key": "hugo boss",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(1)>a",
+     "href": "http://localhost:8791/de/home",
+     "expanded": null,
+     "rect": [
+      16,
+      62,
+      166,
+      56
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Suchen",
+     "key": "suchen",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div>div:nth-of-type(4)>nav>ul>li:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      200,
+      62,
+      44,
+      56
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "0",
+     "key": "0",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(4)>nav>ul>li:nth-of-type(4)>a",
+     "href": "http://localhost:8791/de/cart",
+     "expanded": null,
+     "rect": [
+      244,
+      62,
+      44,
+      56
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Menü",
+     "key": "menü",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>div:nth-of-type(5)>button",
+     "expanded": "false",
+     "rect": [
+      288,
+      62,
+      44,
+      56
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Member Sale",
+          "href": "https://www.hugoboss.com/de/member-early-access/"
+         },
+         {
+          "text": "Herren",
+          "href": "https://www.hugoboss.com/de/herren/"
+         },
+         {
+          "text": "Damen",
+          "href": "https://www.hugoboss.com/de/damen/"
+         },
+         {
+          "text": "Kinder",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+         },
+         {
+          "text": "Geschenke",
+          "href": "https://www.hugoboss.com/de/geschenkideen/"
+         },
+         {
+          "text": "Entdecken",
+          "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+         },
+         {
+          "text": "Login / Jetzt registrieren",
+          "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+         },
+         {
+          "text": "Wunschliste ( Artikel)",
+          "href": "http://localhost:8791/de/wishlist"
+         },
+         {
+          "text": "Store Locator",
+          "href": "https://www.hugoboss.com/de/stores"
+         },
+         {
+          "text": "FAQ & Hilfe",
+          "href": "https://www.hugoboss.com/de/faq-help/"
+         },
+         {
+          "text": "Sprache ( DE € )",
+          "href": "http://localhost:8791/de/selectcountry"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         142,
+         280,
+         511
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.hb-header__burger-lines"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.hb-header__burger-lines"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-header__menu"
+        }
+       ],
+       "shot": "360-001-Men--click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Member Sale",
+          "href": "https://www.hugoboss.com/de/member-early-access/"
+         },
+         {
+          "text": "Herren",
+          "href": "https://www.hugoboss.com/de/herren/"
+         },
+         {
+          "text": "Damen",
+          "href": "https://www.hugoboss.com/de/damen/"
+         },
+         {
+          "text": "Kinder",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+         },
+         {
+          "text": "Geschenke",
+          "href": "https://www.hugoboss.com/de/geschenkideen/"
+         },
+         {
+          "text": "Entdecken",
+          "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+         },
+         {
+          "text": "Login / Jetzt registrieren",
+          "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+         },
+         {
+          "text": "Wunschliste ( Artikel)",
+          "href": "http://localhost:8791/de/wishlist"
+         },
+         {
+          "text": "Store Locator",
+          "href": "https://www.hugoboss.com/de/stores"
+         },
+         {
+          "text": "FAQ & Hilfe",
+          "href": "https://www.hugoboss.com/de/faq-help/"
+         },
+         {
+          "text": "Sprache ( DE € )",
+          "href": "http://localhost:8791/de/selectcountry"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         142,
+         280,
+         511
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.hb-header__burger-lines"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-header__menu"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.hb-header__burger-lines"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-topbanner__ribbon"
+        }
+       ],
+       "shot": "360-002-Men--key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Member Sale",
+       "key": "member sale",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+       "expanded": "false",
+       "rect": [
+        40,
+        142,
+        280,
+        51
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Member Sale",
+            "href": "https://www.hugoboss.com/de/member-early-access/"
+           },
+           {
+            "text": "Members Only",
+            "href": "https://www.hugoboss.com/de/member-early-access/"
+           },
+           {
+            "text": "Login / Register",
+            "href": "https://www.hugoboss.com/de/member-early-access/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Member Sale"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           193,
+           296,
+           191
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-003-Member-Sale-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Member Sale",
+            "href": "https://www.hugoboss.com/de/member-early-access/"
+           },
+           {
+            "text": "Members Only",
+            "href": "https://www.hugoboss.com/de/member-early-access/"
+           },
+           {
+            "text": "Login / Register",
+            "href": "https://www.hugoboss.com/de/member-early-access/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Member Sale"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           193,
+           296,
+           191
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-004-Member-Sale-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Member Sale",
+         "key": "member sale",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(1)>div>div>button",
+         "expanded": null,
+         "rect": [
+          24,
+          193,
+          42,
+          42
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 4
+          },
+          "key": {
+           "opened": false,
+           "hides": 4
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Herren",
+       "key": "herren",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+       "expanded": "false",
+       "rect": [
+        40,
+        193,
+        280,
+        51
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Herren",
+            "href": "https://www.hugoboss.com/de/herren/"
+           },
+           {
+            "text": "Brands",
+            "href": "https://www.hugoboss.com/de/herren/"
+           },
+           {
+            "text": "Neuheiten",
+            "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/"
+           },
+           {
+            "text": "Kleidung",
+            "href": "https://www.hugoboss.com/de/herren-alle-kategorien/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/"
+           },
+           {
+            "text": "Accessoires",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/"
+           },
+           {
+            "text": "Sport",
+            "href": "https://www.hugoboss.com/de/herren-sportbekleidung/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Herren"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           243,
+           296,
+           354
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-005-Herren-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Herren",
+            "href": "https://www.hugoboss.com/de/herren/"
+           },
+           {
+            "text": "Brands",
+            "href": "https://www.hugoboss.com/de/herren/"
+           },
+           {
+            "text": "Neuheiten",
+            "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/"
+           },
+           {
+            "text": "Kleidung",
+            "href": "https://www.hugoboss.com/de/herren-alle-kategorien/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/"
+           },
+           {
+            "text": "Accessoires",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/"
+           },
+           {
+            "text": "Sport",
+            "href": "https://www.hugoboss.com/de/herren-sportbekleidung/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Herren"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           243,
+           296,
+           354
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-006-Herren-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Herren",
+         "key": "herren",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>div>button",
+         "expanded": null,
+         "rect": [
+          24,
+          243,
+          42,
+          42
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 8,
+           "panel": {
+            "links": [
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             485,
+             280,
+             208
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-007-Herren-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 8,
+           "panel": {
+            "links": [
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             485,
+             280,
+             208
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-008-Herren-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Herren",
+         "key": "herren",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>div>a",
+         "href": "https://www.hugoboss.com/de/herren/",
+         "expanded": null,
+         "rect": [
+          136,
+          243,
+          88,
+          50
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Neuheiten",
+         "key": "neuheiten",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(2)>a",
+         "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/",
+         "expanded": null,
+         "rect": [
+          40,
+          385,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Kleidung",
+         "key": "kleidung",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(3)>a",
+         "href": "https://www.hugoboss.com/de/herren-alle-kategorien/",
+         "expanded": null,
+         "rect": [
+          40,
+          427,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Schuhe",
+         "key": "schuhe",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(4)>a",
+         "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/",
+         "expanded": null,
+         "rect": [
+          40,
+          470,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Accessoires",
+         "key": "accessoires",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(5)>a",
+         "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/",
+         "expanded": null,
+         "rect": [
+          40,
+          512,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Sport",
+         "key": "sport",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(6)>a",
+         "href": "https://www.hugoboss.com/de/herren-sportbekleidung/",
+         "expanded": null,
+         "rect": [
+          40,
+          555,
+          280,
+          42
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Damen",
+       "key": "damen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+       "expanded": "false",
+       "rect": [
+        40,
+        243,
+        280,
+        51
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Damen",
+            "href": "https://www.hugoboss.com/de/damen/"
+           },
+           {
+            "text": "Brands",
+            "href": "https://www.hugoboss.com/de/damen/"
+           },
+           {
+            "text": "Neuheiten",
+            "href": "https://www.hugoboss.com/de/neuheiten-damen/"
+           },
+           {
+            "text": "Kleidung",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/damenschuhe/"
+           },
+           {
+            "text": "Accessoires",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/"
+           },
+           {
+            "text": "Sport",
+            "href": "https://www.hugoboss.com/de/damen-sportbekleidung/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Damen"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           294,
+           296,
+           354
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-009-Damen-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Damen",
+            "href": "https://www.hugoboss.com/de/damen/"
+           },
+           {
+            "text": "Brands",
+            "href": "https://www.hugoboss.com/de/damen/"
+           },
+           {
+            "text": "Neuheiten",
+            "href": "https://www.hugoboss.com/de/neuheiten-damen/"
+           },
+           {
+            "text": "Kleidung",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/damenschuhe/"
+           },
+           {
+            "text": "Accessoires",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/"
+           },
+           {
+            "text": "Sport",
+            "href": "https://www.hugoboss.com/de/damen-sportbekleidung/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Damen"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           294,
+           296,
+           354
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-010-Damen-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Damen",
+         "key": "damen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>div>button",
+         "expanded": null,
+         "rect": [
+          24,
+          294,
+          42,
+          42
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 8,
+           "panel": {
+            "links": [
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             485,
+             280,
+             208
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-011-Damen-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 8,
+           "panel": {
+            "links": [
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             485,
+             280,
+             208
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-012-Damen-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Damen",
+         "key": "damen",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>div>a",
+         "href": "https://www.hugoboss.com/de/damen/",
+         "expanded": null,
+         "rect": [
+          139,
+          294,
+          83,
+          50
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Neuheiten",
+         "key": "neuheiten",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(2)>a",
+         "href": "https://www.hugoboss.com/de/neuheiten-damen/",
+         "expanded": null,
+         "rect": [
+          40,
+          435,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Kleidung",
+         "key": "kleidung",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(3)>a",
+         "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/",
+         "expanded": null,
+         "rect": [
+          40,
+          478,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Schuhe",
+         "key": "schuhe",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(4)>a",
+         "href": "https://www.hugoboss.com/de/damenschuhe/",
+         "expanded": null,
+         "rect": [
+          40,
+          520,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Accessoires",
+         "key": "accessoires",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(5)>a",
+         "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/",
+         "expanded": null,
+         "rect": [
+          40,
+          563,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Sport",
+         "key": "sport",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(6)>a",
+         "href": "https://www.hugoboss.com/de/damen-sportbekleidung/",
+         "expanded": null,
+         "rect": [
+          40,
+          605,
+          280,
+          42
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Kinder",
+       "key": "kinder",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+       "expanded": "false",
+       "rect": [
+        40,
+        294,
+        280,
+        51
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 7,
+         "panel": {
+          "links": [
+           {
+            "text": "Kinder",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+           },
+           {
+            "text": "Jungen",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen/"
+           },
+           {
+            "text": "Gesamte Kleidung",
+            "href": "https://www.hugoboss.com/de/jungenbekleidung/"
+           },
+           {
+            "text": "Babys (Alter 0–1)",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-baby/"
+           },
+           {
+            "text": "Kleinkinder (Alter 1–3)",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-kleinkinder/"
+           },
+           {
+            "text": "Junior (Alter 4–14)",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/"
+           },
+           {
+            "text": "Oberbekleidung",
+            "href": "https://www.hugoboss.com/de/jungen-oberteile/"
+           },
+           {
+            "text": "Hosen",
+            "href": "https://www.hugoboss.com/de/hosen-fur-jungen/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/jungenschuhe/"
+           },
+           {
+            "text": "Mädchen",
+            "href": "https://www.hugoboss.com/de/kindermode-maedchen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Kinder"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           344,
+           296,
+           500
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-013-Kinder-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 7,
+         "panel": {
+          "links": [
+           {
+            "text": "Kinder",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+           },
+           {
+            "text": "Jungen",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen/"
+           },
+           {
+            "text": "Gesamte Kleidung",
+            "href": "https://www.hugoboss.com/de/jungenbekleidung/"
+           },
+           {
+            "text": "Babys (Alter 0–1)",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-baby/"
+           },
+           {
+            "text": "Kleinkinder (Alter 1–3)",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-kleinkinder/"
+           },
+           {
+            "text": "Junior (Alter 4–14)",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/"
+           },
+           {
+            "text": "Oberbekleidung",
+            "href": "https://www.hugoboss.com/de/jungen-oberteile/"
+           },
+           {
+            "text": "Hosen",
+            "href": "https://www.hugoboss.com/de/hosen-fur-jungen/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/jungenschuhe/"
+           },
+           {
+            "text": "Mädchen",
+            "href": "https://www.hugoboss.com/de/kindermode-maedchen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Kinder"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           344,
+           296,
+           500
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-014-Kinder-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Kinder",
+         "key": "kinder",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>div>div>button",
+         "expanded": null,
+         "rect": [
+          24,
+          344,
+          42,
+          42
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Geschenke",
+              "href": "https://www.hugoboss.com/de/geschenkideen/"
+             },
+             {
+              "text": "Entdecken",
+              "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+             },
+             {
+              "text": "Login / Jetzt registrieren",
+              "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+             },
+             {
+              "text": "Wunschliste ( Artikel)",
+              "href": "http://localhost:8791/de/wishlist"
+             },
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             344,
+             280,
+             309
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-015-Kinder-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Geschenke",
+              "href": "https://www.hugoboss.com/de/geschenkideen/"
+             },
+             {
+              "text": "Entdecken",
+              "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+             },
+             {
+              "text": "Login / Jetzt registrieren",
+              "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+             },
+             {
+              "text": "Wunschliste ( Artikel)",
+              "href": "http://localhost:8791/de/wishlist"
+             },
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             344,
+             280,
+             309
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-016-Kinder-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Kinder",
+         "key": "kinder",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>div>div>a",
+         "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+         "expanded": null,
+         "rect": [
+          138,
+          344,
+          84,
+          50
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Mädchen",
+         "key": "mädchen",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(2)>a",
+         "href": "https://www.hugoboss.com/de/kindermode-maedchen/",
+         "expanded": null,
+         "rect": [
+          40,
+          832,
+          280,
+          42
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Geschenke",
+       "key": "geschenke",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>a",
+       "expanded": "false",
+       "rect": [
+        40,
+        344,
+        280,
+        51
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Geschenke",
+            "href": "https://www.hugoboss.com/de/geschenkideen/"
+           },
+           {
+            "text": "Geschenke für Herren",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/"
+           },
+           {
+            "text": "Alle ansehen",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/"
+           },
+           {
+            "text": "Geschenk-Sets",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/"
+           },
+           {
+            "text": "Geschenke unter 150 €",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-unter-150/"
+           },
+           {
+            "text": "Geschenkkarten",
+            "href": "https://www.hugoboss.com/de/gift-card/"
+           },
+           {
+            "text": "Geschenkinspiration",
+            "href": "https://www.hugoboss.com/de/geschenkideen/"
+           },
+           {
+            "text": "Geschenke für Damen",
+            "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/"
+           },
+           {
+            "text": "Geschenke für Kinder",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+           },
+           {
+            "text": "Home- und Lifestyle-Geschenke",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Geschenke"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           395,
+           296,
+           450
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-017-Geschenke-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Geschenke",
+            "href": "https://www.hugoboss.com/de/geschenkideen/"
+           },
+           {
+            "text": "Geschenke für Herren",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/"
+           },
+           {
+            "text": "Alle ansehen",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/"
+           },
+           {
+            "text": "Geschenk-Sets",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/"
+           },
+           {
+            "text": "Geschenke unter 150 €",
+            "href": "https://www.hugoboss.com/de/geschenke-herren-unter-150/"
+           },
+           {
+            "text": "Geschenkkarten",
+            "href": "https://www.hugoboss.com/de/gift-card/"
+           },
+           {
+            "text": "Geschenkinspiration",
+            "href": "https://www.hugoboss.com/de/geschenkideen/"
+           },
+           {
+            "text": "Geschenke für Damen",
+            "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/"
+           },
+           {
+            "text": "Geschenke für Kinder",
+            "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+           },
+           {
+            "text": "Home- und Lifestyle-Geschenke",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Geschenke"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           395,
+           296,
+           450
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-018-Geschenke-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Geschenke",
+         "key": "geschenke",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>div>button",
+         "expanded": null,
+         "rect": [
+          24,
+          395,
+          42,
+          42
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Entdecken",
+              "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+             },
+             {
+              "text": "Login / Jetzt registrieren",
+              "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+             },
+             {
+              "text": "Wunschliste ( Artikel)",
+              "href": "http://localhost:8791/de/wishlist"
+             },
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             395,
+             280,
+             258
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 1000,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hb-topbanner__ribbon"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 500,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hb-topbanner__ribbon"
+            }
+           ],
+           "shot": "360-019-Geschenke-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Entdecken",
+              "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+             },
+             {
+              "text": "Login / Jetzt registrieren",
+              "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+             },
+             {
+              "text": "Wunschliste ( Artikel)",
+              "href": "http://localhost:8791/de/wishlist"
+             },
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             395,
+             280,
+             258
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-020-Geschenke-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Geschenke",
+         "key": "geschenke",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>div>a",
+         "href": "https://www.hugoboss.com/de/geschenkideen/",
+         "expanded": null,
+         "rect": [
+          122,
+          395,
+          116,
+          50
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Geschenke für Damen",
+         "key": "geschenke für damen",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(2)>a",
+         "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/",
+         "expanded": null,
+         "rect": [
+          40,
+          784,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Geschenke für Kinder",
+         "key": "geschenke für kinder",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(3)>a",
+         "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+         "expanded": null,
+         "rect": [
+          40,
+          826,
+          280,
+          42
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Home- und Lifestyle-Geschenke",
+         "key": "home und lifestylegeschenke",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(4)>a",
+         "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/",
+         "expanded": null,
+         "rect": [
+          40,
+          869,
+          280,
+          42
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Entdecken",
+       "key": "entdecken",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(6)>a",
+       "expanded": "false",
+       "rect": [
+        40,
+        395,
+        280,
+        51
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 5,
+         "panel": {
+          "links": [
+           {
+            "text": "Entdecken",
+            "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+           },
+           {
+            "text": "Der Anzug",
+            "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/"
+           },
+           {
+            "text": "Anlässe",
+            "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#occasion"
+           },
+           {
+            "text": "Business",
+            "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#business"
+           },
+           {
+            "text": "Performance",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/#performance"
+           },
+           {
+            "text": "Guides",
+            "href": "https://www.hugoboss.com/de/boss-guides/"
+           },
+           {
+            "text": "BOSS Made to Measure",
+            "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/"
+           },
+           {
+            "text": "Baukasten-Anzüge",
+            "href": "https://www.hugoboss.com/de/herren-mix-match/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Entdecken"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           445,
+           296,
+           399
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-021-Entdecken-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 5,
+         "panel": {
+          "links": [
+           {
+            "text": "Entdecken",
+            "href": "https://www.hugoboss.com/de/alle-marken/entdecken/"
+           },
+           {
+            "text": "Der Anzug",
+            "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/"
+           },
+           {
+            "text": "Anlässe",
+            "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#occasion"
+           },
+           {
+            "text": "Business",
+            "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#business"
+           },
+           {
+            "text": "Performance",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/#performance"
+           },
+           {
+            "text": "Guides",
+            "href": "https://www.hugoboss.com/de/boss-guides/"
+           },
+           {
+            "text": "BOSS Made to Measure",
+            "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/"
+           },
+           {
+            "text": "Baukasten-Anzüge",
+            "href": "https://www.hugoboss.com/de/herren-mix-match/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Entdecken"
+          ],
+          "options": 0,
+          "rect": [
+           24,
+           445,
+           296,
+           399
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-022-Entdecken-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Entdecken",
+         "key": "entdecken",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(6)>div>div>button",
+         "expanded": null,
+         "rect": [
+          24,
+          445,
+          42,
+          42
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 9,
+           "panel": {
+            "links": [
+             {
+              "text": "Login / Jetzt registrieren",
+              "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+             },
+             {
+              "text": "Wunschliste ( Artikel)",
+              "href": "http://localhost:8791/de/wishlist"
+             },
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             485,
+             280,
+             208
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-023-Entdecken-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 9,
+           "panel": {
+            "links": [
+             {
+              "text": "Login / Jetzt registrieren",
+              "href": "https://www.hugoboss.com/de/account?requestSource=backlink"
+             },
+             {
+              "text": "Wunschliste ( Artikel)",
+              "href": "http://localhost:8791/de/wishlist"
+             },
+             {
+              "text": "Store Locator",
+              "href": "https://www.hugoboss.com/de/stores"
+             },
+             {
+              "text": "FAQ & Hilfe",
+              "href": "https://www.hugoboss.com/de/faq-help/"
+             },
+             {
+              "text": "Sprache ( DE € )",
+              "href": "http://localhost:8791/de/selectcountry"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             40,
+             485,
+             280,
+             208
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-024-Entdecken-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Entdecken",
+         "key": "entdecken",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(6)>div>div>a",
+         "href": "https://www.hugoboss.com/de/alle-marken/entdecken/",
+         "expanded": null,
+         "rect": [
+          122,
+          445,
+          116,
+          50
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Login / Jetzt registrieren",
+       "key": "login jetzt registrieren",
+       "role": "link",
+       "kind": "account",
+       "sel": "#hb-menu>nav:nth-of-type(2)>ul>li:nth-of-type(1)>div:nth-of-type(1)>a",
+       "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+       "expanded": null,
+       "rect": [
+        40,
+        485,
+        280,
+        34
+       ],
+       "actions": {}
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 62,
+     "height": 56,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 16,
+     "height": 56,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 16,
+     "height": 56,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 62,
+     "height": 56,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 24,
+   "truncated": null,
+   "loads": 3,
+   "requests": 39,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8663,
+    "samples": 12,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "body>section:nth-of-type(1)>div",
+      "rect": [
+       56,
+       0,
+       248,
+       46
+      ]
+     }
+    ]
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "HUGO BOSS",
+     "key": "hugo boss",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(1)>a",
+     "href": "http://localhost:8791/de/home",
+     "expanded": null,
+     "rect": [
+      40,
+      75,
+      166,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Member Sale",
+     "key": "member sale",
+     "role": "link",
+     "kind": "link",
+     "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+     "href": "https://www.hugoboss.com/de/member-early-access/",
+     "expanded": null,
+     "rect": [
+      278,
+      75,
+      154,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Members Only",
+          "href": "https://www.hugoboss.com/de/member-early-access/"
+         },
+         {
+          "text": "Login / Register",
+          "href": "https://www.hugoboss.com/de/member-early-access/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         139,
+         1360,
+         630
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.hb-tile__arrow"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "backdrop-filter",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        }
+       ],
+       "shot": "1440-001-Member-Sale-hover.png"
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": false,
+      "outside": false,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Herren",
+     "key": "herren",
+     "role": "link",
+     "kind": "link",
+     "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+     "href": "https://www.hugoboss.com/de/herren/",
+     "expanded": null,
+     "rect": [
+      432,
+      75,
+      112,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Brands",
+          "href": "https://www.hugoboss.com/de/herren/"
+         },
+         {
+          "text": "Neuheiten",
+          "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/"
+         },
+         {
+          "text": "Kleidung",
+          "href": "https://www.hugoboss.com/de/herren-alle-kategorien/"
+         },
+         {
+          "text": "Schuhe",
+          "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/"
+         },
+         {
+          "text": "Accessoires",
+          "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/"
+         },
+         {
+          "text": "Sport",
+          "href": "https://www.hugoboss.com/de/herren-sportbekleidung/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         139,
+         1360,
+         630
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.hb-tile__arrow"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "backdrop-filter",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        }
+       ],
+       "shot": "1440-002-Herren-hover.png"
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": false,
+      "outside": true,
+      "leave": false
+     },
+     "children": [
+      {
+       "name": "Neuheiten",
+       "key": "neuheiten",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/",
+       "expanded": null,
+       "rect": [
+        96,
+        255,
+        105,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Neuheiten",
+            "href": "https://www.hugoboss.com/de/herren-alle-neuheiten/"
+           },
+           {
+            "text": "BOSS BY BECKHAM",
+            "href": "https://www.hugoboss.com/de/boss-by-beckham/"
+           },
+           {
+            "text": "BOSS x Steiff",
+            "href": "https://www.hugoboss.com/de/herren-boss-x-steiff/"
+           },
+           {
+            "text": "Abendmode",
+            "href": "https://www.hugoboss.com/de/herren-abendgarderobe/"
+           },
+           {
+            "text": "Winter-Outfits",
+            "href": "https://www.hugoboss.com/de/herren-winter-outfits/"
+           },
+           {
+            "text": "Mehr entdecken",
+            "href": "https://www.hugoboss.com/de/herren/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-003-Neuheiten-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Kleidung",
+       "key": "kleidung",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.hugoboss.com/de/herren-alle-kategorien/",
+       "expanded": null,
+       "rect": [
+        96,
+        307,
+        96,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Gesamte Kleidung",
+            "href": "https://www.hugoboss.com/de/herren-kleidung/"
+           },
+           {
+            "text": "Jacken",
+            "href": "https://www.hugoboss.com/de/herren-jacken-maentel/"
+           },
+           {
+            "text": "Mäntel",
+            "href": "https://www.hugoboss.com/de/herren-maentel/"
+           },
+           {
+            "text": "Pullover & Strickjacken",
+            "href": "https://www.hugoboss.com/de/herren-strickwaren/"
+           },
+           {
+            "text": "Anzüge",
+            "href": "https://www.hugoboss.com/de/herren-anzuege/"
+           },
+           {
+            "text": "Sakkos",
+            "href": "https://www.hugoboss.com/de/herren-sakkos/"
+           },
+           {
+            "text": "Hemden",
+            "href": "https://www.hugoboss.com/de/herren-hemden/"
+           },
+           {
+            "text": "Jeans",
+            "href": "https://www.hugoboss.com/de/herren-jeans/"
+           },
+           {
+            "text": "Hosen",
+            "href": "https://www.hugoboss.com/de/herren-hosen-shorts/"
+           },
+           {
+            "text": "Poloshirts",
+            "href": "https://www.hugoboss.com/de/herren-poloshirts/"
+           },
+           {
+            "text": "T-Shirts",
+            "href": "https://www.hugoboss.com/de/herren-t-shirts/"
+           },
+           {
+            "text": "Sweats & Hoodies",
+            "href": "https://www.hugoboss.com/de/men-sweats/"
+           },
+           {
+            "text": "Jogginganzüge",
+            "href": "https://www.hugoboss.com/de/herren-jogginganzuege/"
+           },
+           {
+            "text": "Unterwäsche",
+            "href": "https://www.hugoboss.com/de/herren-unterwaesche/"
+           },
+           {
+            "text": "Nachtwäsche & Loungewear",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/kleidung/nachtwaesche-loungewear/"
+           },
+           {
+            "text": "Bademode",
+            "href": "https://www.hugoboss.com/de/herren-bademode/"
+           },
+           {
+            "text": "Big & Tall",
+            "href": "https://www.hugoboss.com/de/boss-herren-big-tall/"
+           },
+           {
+            "text": "Wardrobe Essentials",
+            "href": "https://www.hugoboss.com/de/herren-capsule-wardrobe/"
+           },
+           {
+            "text": "Online Specials",
+            "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-004-Kleidung-hover.png"
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Schuhe",
+       "key": "schuhe",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/",
+       "expanded": null,
+       "rect": [
+        96,
+        359,
+        81,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 19,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Schuhe",
+            "href": "https://www.hugoboss.com/de/herren-schuhe/"
+           },
+           {
+            "text": "Sneakers",
+            "href": "https://www.hugoboss.com/de/herren-sneakers/"
+           },
+           {
+            "text": "Elegante Schuhe",
+            "href": "https://www.hugoboss.com/de/herren-business-schuhe/"
+           },
+           {
+            "text": "Casual-Schuhe",
+            "href": "https://www.hugoboss.com/de/herren-casual-schuhe/"
+           },
+           {
+            "text": "Loafers",
+            "href": "https://www.hugoboss.com/de/herren-loafers/"
+           },
+           {
+            "text": "Boots",
+            "href": "https://www.hugoboss.com/de/herren-stiefel/"
+           },
+           {
+            "text": "Slides & Flipflops",
+            "href": "https://www.hugoboss.com/de/herren-slides/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-005-Schuhe-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Accessoires",
+       "key": "accessoires",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/",
+       "expanded": null,
+       "rect": [
+        96,
+        411,
+        124,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Accessoires",
+            "href": "https://www.hugoboss.com/de/herren-accessoires/"
+           },
+           {
+            "text": "Taschen",
+            "href": "https://www.hugoboss.com/de/herren-taschen-reisegepaeck/"
+           },
+           {
+            "text": "Uhren",
+            "href": "https://www.hugoboss.com/de/herren-uhren/"
+           },
+           {
+            "text": "Gürtel",
+            "href": "https://www.hugoboss.com/de/herren-guertel/"
+           },
+           {
+            "text": "Caps & Mützen",
+            "href": "https://www.hugoboss.com/de/herren-muetzen/"
+           },
+           {
+            "text": "Düfte",
+            "href": "https://www.hugoboss.com/de/duefte-herren/"
+           },
+           {
+            "text": "Schmuck",
+            "href": "https://www.hugoboss.com/de/herren-manschettenknoepfe-krawattennadeln/"
+           },
+           {
+            "text": "Socken",
+            "href": "https://www.hugoboss.com/de/herren-socken/"
+           },
+           {
+            "text": "Manschettenknöpfe",
+            "href": "https://www.hugoboss.com/de/herren-manschettenknoepfe/"
+           },
+           {
+            "text": "Brillen & Sonnenbrillen",
+            "href": "https://www.hugoboss.com/de/herren-brillen-sonnenbrillen/"
+           },
+           {
+            "text": "Krawatten & Einstecktücher",
+            "href": "https://www.hugoboss.com/de/herren-krawatten-fliegen-einstecktuecher/"
+           },
+           {
+            "text": "Geldbörsen",
+            "href": "https://www.hugoboss.com/de/herren-geldboersen/"
+           },
+           {
+            "text": "Schals",
+            "href": "https://www.hugoboss.com/de/herren-schals/"
+           },
+           {
+            "text": "Handschuhe",
+            "href": "https://www.hugoboss.com/de/herren-handschuhe/"
+           },
+           {
+            "text": "Schreibinstrumente",
+            "href": "https://www.hugoboss.com/de/herren-schreibinstrumente/"
+           },
+           {
+            "text": "Home & Lifestyle",
+            "href": "https://www.hugoboss.com/de/herren-home-lifestyle/"
+           },
+           {
+            "text": "Hunde-Accessoires",
+            "href": "https://www.hugoboss.com/de/herren-hunde-accessoires/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-006-Accessoires-hover.png"
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Sport",
+       "key": "sport",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(2)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.hugoboss.com/de/herren-sportbekleidung/",
+       "expanded": null,
+       "rect": [
+        96,
+        463,
+        67,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "Gesamte Sportswear",
+            "href": "https://www.hugoboss.com/de/herren-sportbekleidung/"
+           },
+           {
+            "text": "BOSS x Australian Open",
+            "href": "https://www.hugoboss.com/de/herren-boss-australian-open/"
+           },
+           {
+            "text": "Tennis & Padel",
+            "href": "https://www.hugoboss.com/de/herren-tennis-und-padel/"
+           },
+           {
+            "text": "Gym & Laufen",
+            "href": "https://www.hugoboss.com/de/herren-sportkleidung/"
+           },
+           {
+            "text": "Golf",
+            "href": "https://www.hugoboss.com/de/herren-golfkleidung/"
+           },
+           {
+            "text": "Outdoor-Bekleidung",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/sport/outdoor-bekleidung/"
+           },
+           {
+            "text": "Reitbekleidung",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/sport/reitbekleidung/"
+           },
+           {
+            "text": "Schwimmen",
+            "href": "https://www.hugoboss.com/de/schwimmen-herren/"
+           },
+           {
+            "text": "BOSS ZONE",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-zone/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-Sport-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "leave": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Damen",
+     "key": "damen",
+     "role": "link",
+     "kind": "link",
+     "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+     "href": "https://www.hugoboss.com/de/damen/",
+     "expanded": null,
+     "rect": [
+      544,
+      75,
+      115,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Brands",
+          "href": "https://www.hugoboss.com/de/damen/"
+         },
+         {
+          "text": "Neuheiten",
+          "href": "https://www.hugoboss.com/de/neuheiten-damen/"
+         },
+         {
+          "text": "Kleidung",
+          "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/"
+         },
+         {
+          "text": "Schuhe",
+          "href": "https://www.hugoboss.com/de/damenschuhe/"
+         },
+         {
+          "text": "Accessoires",
+          "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/"
+         },
+         {
+          "text": "Sport",
+          "href": "https://www.hugoboss.com/de/damen-sportbekleidung/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         139,
+         1360,
+         630
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.hb-tile__arrow"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "backdrop-filter",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        }
+       ],
+       "shot": "1440-008-Damen-hover.png"
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": false,
+      "outside": false,
+      "leave": true
+     },
+     "children": [
+      {
+       "name": "Neuheiten",
+       "key": "neuheiten",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.hugoboss.com/de/neuheiten-damen/",
+       "expanded": null,
+       "rect": [
+        96,
+        255,
+        105,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Neuheiten",
+            "href": "https://www.hugoboss.com/de/damen-alle-neuheiten/"
+           },
+           {
+            "text": "BOSS x Steiff",
+            "href": "https://www.hugoboss.com/de/damen-boss-x-steiff/"
+           },
+           {
+            "text": "Outfit-Inspiration",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/highlights/outfit-inspiration/"
+           },
+           {
+            "text": "Abendmode",
+            "href": "https://www.hugoboss.com/de/boss-damen-abendgarderobe/"
+           },
+           {
+            "text": "Winter-Outfits",
+            "href": "https://www.hugoboss.com/de/damen-winter-outfits/"
+           },
+           {
+            "text": "Mehr entdecken",
+            "href": "https://www.hugoboss.com/de/damen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 1000,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hb-topbanner__ribbon"
+          }
+         ],
+         "shot": "1440-009-Neuheiten-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Kleidung",
+       "key": "kleidung",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/",
+       "expanded": null,
+       "rect": [
+        96,
+        307,
+        96,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Gesamte Kleidung",
+            "href": "https://www.hugoboss.com/de/damen-kleidung/"
+           },
+           {
+            "text": "Pullover & Strickjacken",
+            "href": "https://www.hugoboss.com/de/damen-pullover-strickjacken/"
+           },
+           {
+            "text": "Kleider",
+            "href": "https://www.hugoboss.com/de/damen-kleider/"
+           },
+           {
+            "text": "Jacken",
+            "href": "https://www.hugoboss.com/de/damen-jacken/"
+           },
+           {
+            "text": "Mäntel",
+            "href": "https://www.hugoboss.com/de/damen-maentel/"
+           },
+           {
+            "text": "Anzüge",
+            "href": "https://www.hugoboss.com/de/damen-hosenanzuege/"
+           },
+           {
+            "text": "Blazer",
+            "href": "https://www.hugoboss.com/de/damen-blazer/"
+           },
+           {
+            "text": "Blusen & Hemden",
+            "href": "https://www.hugoboss.com/de/damen-blusen/"
+           },
+           {
+            "text": "Hosen",
+            "href": "https://www.hugoboss.com/de/damen-hosen/"
+           },
+           {
+            "text": "Jeans",
+            "href": "https://www.hugoboss.com/de/damen-jeans/"
+           },
+           {
+            "text": "Röcke",
+            "href": "https://www.hugoboss.com/de/damen-rocke/"
+           },
+           {
+            "text": "T-Shirts & Tops",
+            "href": "https://www.hugoboss.com/de/hb-damen-t-shirts-tops/"
+           },
+           {
+            "text": "Sweats & Hoodies",
+            "href": "https://www.hugoboss.com/de/damen-sweats-hoodies/"
+           },
+           {
+            "text": "Jogginganzüge",
+            "href": "https://www.hugoboss.com/de/damen-jogginganzuege/"
+           },
+           {
+            "text": "Nachtwäsche & Loungewear",
+            "href": "https://www.hugoboss.com/de/damen-loungewear/"
+           },
+           {
+            "text": "Unterwäsche",
+            "href": "https://www.hugoboss.com/de/damen-unterwaesche/"
+           },
+           {
+            "text": "Bademode",
+            "href": "https://www.hugoboss.com/de/damen-bademode/"
+           },
+           {
+            "text": "Kombi-Sets",
+            "href": "https://www.hugoboss.com/de/damen-zweiteiler/"
+           },
+           {
+            "text": "Wardrobe Essentials",
+            "href": "https://www.hugoboss.com/de/damen-capsule-wardrobe/"
+           },
+           {
+            "text": "Online Specials",
+            "href": "https://www.hugoboss.com/de/damen-casual-looks-fur-jeden-tag/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-010-Kleidung-hover.png"
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Schuhe",
+       "key": "schuhe",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.hugoboss.com/de/damenschuhe/",
+       "expanded": null,
+       "rect": [
+        96,
+        359,
+        81,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 20,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Schuhe",
+            "href": "https://www.hugoboss.com/de/damen-schuhe/"
+           },
+           {
+            "text": "Sneakers",
+            "href": "https://www.hugoboss.com/de/damen-sneakers/"
+           },
+           {
+            "text": "Boots",
+            "href": "https://www.hugoboss.com/de/damen-boots/"
+           },
+           {
+            "text": "Pumps",
+            "href": "https://www.hugoboss.com/de/damen-pumps/"
+           },
+           {
+            "text": "Flache Schuhe",
+            "href": "https://www.hugoboss.com/de/damen-flache-schuhe/"
+           },
+           {
+            "text": "Sandalen",
+            "href": "https://www.hugoboss.com/de/damen-sandalen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-011-Schuhe-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Accessoires",
+       "key": "accessoires",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/",
+       "expanded": null,
+       "rect": [
+        96,
+        411,
+        124,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Accessoires",
+            "href": "https://www.hugoboss.com/de/damen-accessoires/"
+           },
+           {
+            "text": "Taschen",
+            "href": "https://www.hugoboss.com/de/damen-taschen/"
+           },
+           {
+            "text": "Uhren",
+            "href": "https://www.hugoboss.com/de/damen-uhren/"
+           },
+           {
+            "text": "Schmuck",
+            "href": "https://www.hugoboss.com/de/damen-schmuck/"
+           },
+           {
+            "text": "Düfte",
+            "href": "https://www.hugoboss.com/de/duefte-damen/"
+           },
+           {
+            "text": "Gürtel",
+            "href": "https://www.hugoboss.com/de/damen-guertel/"
+           },
+           {
+            "text": "Mützen & Handschuhe",
+            "href": "https://www.hugoboss.com/de/damen-huete-muetzen/"
+           },
+           {
+            "text": "Schals",
+            "href": "https://www.hugoboss.com/de/damen-schals/"
+           },
+           {
+            "text": "Socken",
+            "href": "https://www.hugoboss.com/de/damen-socken/"
+           },
+           {
+            "text": "Brillen & Sonnenbrillen",
+            "href": "https://www.hugoboss.com/de/damen-brillen-sonnenbrillen/"
+           },
+           {
+            "text": "Caps",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/caps/"
+           },
+           {
+            "text": "Geldbörsen & Schlüsselanhänger",
+            "href": "https://www.hugoboss.com/de/damen-geldboersen-schluesselanhaenger/"
+           },
+           {
+            "text": "Schreibinstrumente",
+            "href": "https://www.hugoboss.com/de/damen-schreibinstrumente/"
+           },
+           {
+            "text": "Home & Lifestyle",
+            "href": "https://www.hugoboss.com/de/damen-home-lifestyle/"
+           },
+           {
+            "text": "Hunde-Accessoires",
+            "href": "https://www.hugoboss.com/de/damen-hunde-accessoires/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-012-Accessoires-hover.png"
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "leave": false
+       },
+       "children": []
+      },
+      {
+       "name": "Sport",
+       "key": "sport",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(3)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.hugoboss.com/de/damen-sportbekleidung/",
+       "expanded": null,
+       "rect": [
+        96,
+        463,
+        67,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 15,
+         "panel": {
+          "links": [
+           {
+            "text": "Gesamte Sportswear",
+            "href": "https://www.hugoboss.com/de/damen-sportbekleidung/"
+           },
+           {
+            "text": "BOSS x Australian Open",
+            "href": "https://www.hugoboss.com/de/damen-boss-australian-open/"
+           },
+           {
+            "text": "Gym & Tennis",
+            "href": "https://www.hugoboss.com/de/damen-sportkleidung/"
+           },
+           {
+            "text": "Reitbekleidung",
+            "href": "https://www.hugoboss.com/de/alle-marken/damen/sport/reitbekleidung/"
+           },
+           {
+            "text": "Schwimmen",
+            "href": "https://www.hugoboss.com/de/damen-schwimmen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-013-Sport-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "leave": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Kinder",
+     "key": "kinder",
+     "role": "link",
+     "kind": "link",
+     "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+     "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+     "expanded": null,
+     "rect": [
+      659,
+      75,
+      111,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Jungen",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen/"
+         },
+         {
+          "text": "Gesamte Kleidung",
+          "href": "https://www.hugoboss.com/de/jungenbekleidung/"
+         },
+         {
+          "text": "Babys (Alter 0–1)",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen-baby/"
+         },
+         {
+          "text": "Kleinkinder (Alter 1–3)",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen-kleinkinder/"
+         },
+         {
+          "text": "Junior (Alter 4–14)",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/"
+         },
+         {
+          "text": "Oberbekleidung",
+          "href": "https://www.hugoboss.com/de/jungen-oberteile/"
+         },
+         {
+          "text": "Hosen",
+          "href": "https://www.hugoboss.com/de/hosen-fur-jungen/"
+         },
+         {
+          "text": "Schuhe",
+          "href": "https://www.hugoboss.com/de/jungenschuhe/"
+         },
+         {
+          "text": "Mädchen",
+          "href": "https://www.hugoboss.com/de/kindermode-maedchen/"
+         },
+         {
+          "text": "Accessoires",
+          "href": "https://www.hugoboss.com/de/kinder-accessoires/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         139,
+         1360,
+         630
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "backdrop-filter",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        }
+       ],
+       "shot": "1440-014-Kinder-hover.png"
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": false,
+      "outside": false,
+      "leave": true
+     },
+     "children": [
+      {
+       "name": "Mädchen",
+       "key": "mädchen",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.hugoboss.com/de/kindermode-maedchen/",
+       "expanded": null,
+       "rect": [
+        96,
+        255,
+        97,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 7,
+         "panel": {
+          "links": [
+           {
+            "text": "Gesamte Kleidung",
+            "href": "https://www.hugoboss.com/de/maedchenbekleidung/"
+           },
+           {
+            "text": "Babys (Alter 0–1)",
+            "href": "https://www.hugoboss.com/de/babymode-maedchen/"
+           },
+           {
+            "text": "Junior (Alter 4–14)",
+            "href": "https://www.hugoboss.com/de/kleinkindermode-maedchen/"
+           },
+           {
+            "text": "Oberbekleidung",
+            "href": "https://www.hugoboss.com/de/oberteile-maedchen/"
+           },
+           {
+            "text": "Hosen & Röcke",
+            "href": "https://www.hugoboss.com/de/maedchen-hosen-roecke/"
+           },
+           {
+            "text": "Schuhe",
+            "href": "https://www.hugoboss.com/de/maedchen-shuche/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-015-M-dchen-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Accessoires",
+       "key": "accessoires",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(4)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.hugoboss.com/de/kinder-accessoires/",
+       "expanded": null,
+       "rect": [
+        96,
+        307,
+        124,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle Accessoires",
+            "href": "https://www.hugoboss.com/de/accessoires-fuer-kinder/"
+           },
+           {
+            "text": "Baby-Accessoires",
+            "href": "https://www.hugoboss.com/de/baby-accessories/"
+           },
+           {
+            "text": "Mützen & Schals",
+            "href": "https://www.hugoboss.com/de/kindermuetzen-schals/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-016-Accessoires-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Geschenke",
+     "key": "geschenke",
+     "role": "link",
+     "kind": "link",
+     "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>a",
+     "href": "https://www.hugoboss.com/de/geschenkideen/",
+     "expanded": null,
+     "rect": [
+      770,
+      75,
+      139,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Geschenke für Herren",
+          "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/"
+         },
+         {
+          "text": "Alle ansehen",
+          "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/"
+         },
+         {
+          "text": "Geschenk-Sets",
+          "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/"
+         },
+         {
+          "text": "Geschenke unter 150 €",
+          "href": "https://www.hugoboss.com/de/geschenke-herren-unter-150/"
+         },
+         {
+          "text": "Geschenkkarten",
+          "href": "https://www.hugoboss.com/de/gift-card/"
+         },
+         {
+          "text": "Geschenkinspiration",
+          "href": "https://www.hugoboss.com/de/geschenkideen/"
+         },
+         {
+          "text": "Geschenke für Damen",
+          "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/"
+         },
+         {
+          "text": "Geschenke für Kinder",
+          "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/"
+         },
+         {
+          "text": "Home- und Lifestyle-Geschenke",
+          "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/"
+         },
+         {
+          "text": "Geschenkkarten",
+          "href": "https://www.hugoboss.com/de/gift-card/"
+         },
+         {
+          "text": "Geschenkinspiration",
+          "href": "https://www.hugoboss.com/de/geschenkideen/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         139,
+         1360,
+         630
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.hb-tile__arrow"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "backdrop-filter",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        }
+       ],
+       "shot": "1440-017-Geschenke-hover.png"
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": [
+      {
+       "name": "Geschenke für Damen",
+       "key": "geschenke für damen",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/",
+       "expanded": null,
+       "rect": [
+        96,
+        255,
+        208,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 5,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle ansehen",
+            "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/"
+           },
+           {
+            "text": "Geschenke unter 150 €",
+            "href": "https://www.hugoboss.com/de/geschenke-damen-unter-150/"
+           },
+           {
+            "text": "Geschenkkarten",
+            "href": "https://www.hugoboss.com/de/gift-card/"
+           },
+           {
+            "text": "Geschenkinspiration",
+            "href": "https://www.hugoboss.com/de/geschenkideen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-018-Geschenke-f-r-Damen-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Geschenke für Kinder",
+       "key": "geschenke für kinder",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+       "expanded": null,
+       "rect": [
+        96,
+        307,
+        209,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 4,
+         "panel": {
+          "links": [
+           {
+            "text": "Geschenke für Jungen",
+            "href": "https://www.hugoboss.com/de/jungenbekleidung/"
+           },
+           {
+            "text": "Geschenke für Mädchen",
+            "href": "https://www.hugoboss.com/de/maedchenbekleidung/"
+           },
+           {
+            "text": "Accessoires",
+            "href": "https://www.hugoboss.com/de/accessoires-fuer-kinder/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-019-Geschenke-f-r-Kinder-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Home- und Lifestyle-Geschenke",
+       "key": "home und lifestylegeschenke",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(4)>a",
+       "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/",
+       "expanded": null,
+       "rect": [
+        96,
+        359,
+        270,
+        72
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle ansehen",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/"
+           },
+           {
+            "text": "Home",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/?prefn1=hbRpg&prefv1=Handt%C3%BCcher%20und%20Badematten&prefn2=hbRpg&prefv2=Badem%C3%A4ntel"
+           },
+           {
+            "text": "Lifestyle-Accessoires",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/?prefn1=hbRpg&prefv1=Lifestyle&prefn2=hbRpg&prefv2=Schreibinstrumente"
+           },
+           {
+            "text": "Geschenke für Hunde",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/geschenke-fuer-hunde/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-020-Home--und-Lifestyle-Geschenke-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Geschenkkarten",
+       "key": "geschenkkarten",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(5)>a",
+       "href": "https://www.hugoboss.com/de/gift-card/",
+       "expanded": null,
+       "rect": [
+        96,
+        431,
+        164,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 4,
+         "panel": {
+          "links": [
+           {
+            "text": "Geschenkkarten",
+            "href": "https://www.hugoboss.com/de/gift-card/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-021-Geschenkkarten-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "Geschenkinspiration",
+       "key": "geschenkinspiration",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(5)>div>ul>li:nth-of-type(6)>a",
+       "href": "https://www.hugoboss.com/de/geschenkideen/",
+       "expanded": null,
+       "rect": [
+        96,
+        483,
+        200,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [
+           {
+            "text": "Geschenkinspiration",
+            "href": "https://www.hugoboss.com/de/geschenkideen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-022-Geschenkinspiration-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Entdecken",
+     "key": "entdecken",
+     "role": "link",
+     "kind": "link",
+     "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(6)>a",
+     "href": "https://www.hugoboss.com/de/alle-marken/entdecken/",
+     "expanded": null,
+     "rect": [
+      909,
+      75,
+      136,
+      64
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Der Anzug",
+          "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/"
+         },
+         {
+          "text": "Anlässe",
+          "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#occasion"
+         },
+         {
+          "text": "Business",
+          "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#business"
+         },
+         {
+          "text": "Performance",
+          "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/#performance"
+         },
+         {
+          "text": "Guides",
+          "href": "https://www.hugoboss.com/de/boss-guides/"
+         },
+         {
+          "text": "BOSS Made to Measure",
+          "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/"
+         },
+         {
+          "text": "Baukasten-Anzüge",
+          "href": "https://www.hugoboss.com/de/herren-mix-match/"
+         },
+         {
+          "text": "Highlights",
+          "href": "https://www.hugoboss.com/de/herren-specials/"
+         },
+         {
+          "text": "HUGO BOSS XP",
+          "href": "https://www.hugoboss.com/de/hugoboss-xp/"
+         },
+         {
+          "text": "Brand Lines Herren",
+          "href": "https://www.hugoboss.com/de/boss-brandlines-herren/"
+         },
+         {
+          "text": "Brand Lines Damen",
+          "href": "https://www.hugoboss.com/de/boss-brandlines-damen/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         40,
+         139,
+         1360,
+         630
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in",
+         "target": "button.hb-tile__arrow"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "backdrop-filter",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-backdrop"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 1000,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-topbanner__ribbon"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hb-topbanner__ribbon"
+        }
+       ],
+       "shot": "1440-023-Entdecken-hover.png"
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": [
+      {
+       "name": "Highlights",
+       "key": "highlights",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(2)>a",
+       "href": "https://www.hugoboss.com/de/herren-specials/",
+       "expanded": null,
+       "rect": [
+        96,
+        255,
+        111,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "PORSCHE x BOSS",
+            "href": "https://www.hugoboss.com/de/boss-porsche/"
+           },
+           {
+            "text": "Be Your Own BOSS",
+            "href": "https://www.hugoboss.com/de/boss-kampagne/"
+           },
+           {
+            "text": "BOSS Performance",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/"
+           },
+           {
+            "text": "BOSS ZONE",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-zone/"
+           },
+           {
+            "text": "BOSS Düfte",
+            "href": "https://www.hugoboss.com/de/boss-duefte-inspirationen/"
+           },
+           {
+            "text": "Care Guide",
+            "href": "https://www.hugoboss.com/de/boss-pflegeleitfaden/"
+           },
+           {
+            "text": "Inspirationen",
+            "href": "https://www.hugoboss.com/de/inspirationen/"
+           },
+           {
+            "text": "Style in the Spotlight",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/styleinspotlight/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-024-Highlights-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      },
+      {
+       "name": "HUGO BOSS XP",
+       "key": "hugo boss xp",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hb-menu>nav:nth-of-type(1)>ul>li:nth-of-type(6)>div>ul>li:nth-of-type(3)>a",
+       "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+       "expanded": null,
+       "rect": [
+        96,
+        307,
+        135,
+        52
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 8,
+         "panel": {
+          "links": [
+           {
+            "text": "Entdecke HUGO BOSS XP",
+            "href": "https://www.hugoboss.com/de/hugoboss-xp/"
+           },
+           {
+            "text": "Member-only Styles",
+            "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/member-only-styles/"
+           },
+           {
+            "text": "Porsche x BOSS Signature Edition",
+            "href": "https://www.hugoboss.com/de/hb-porsche-x-boss-signature-edition/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           366,
+           139,
+           1034,
+           630
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-025-HUGO-BOSS-XP-hover.png"
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "leave": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Suchen",
+     "key": "suchen",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div>div:nth-of-type(4)>nav>ul>li:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      1182,
+      75,
+      52,
+      64
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Anmelden oder registrieren",
+     "key": "anmelden oder registrieren",
+     "role": "link",
+     "kind": "account",
+     "sel": "body>header>div>div:nth-of-type(4)>nav>ul>li:nth-of-type(2)>a",
+     "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+     "expanded": null,
+     "rect": [
+      1234,
+      75,
+      52,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Wunschliste",
+     "key": "wunschliste",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(4)>nav>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/de/wishlist",
+     "expanded": null,
+     "rect": [
+      1286,
+      75,
+      52,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "0",
+     "key": "0",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div:nth-of-type(4)>nav>ul>li:nth-of-type(4)>a",
+     "href": "http://localhost:8791/de/cart",
+     "expanded": null,
+     "rect": [
+      1338,
+      75,
+      52,
+      64
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 75,
+     "height": 64,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 32,
+     "height": 64,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 32,
+     "height": 64,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 75,
+     "height": 64,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 25,
+   "truncated": null,
+   "loads": 34,
+   "requests": 408,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8026,
+    "samples": 11,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "body>section:nth-of-type(1)>div",
+      "rect": [
+       144,
+       0,
+       1152,
+       46
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "probe": null
+}

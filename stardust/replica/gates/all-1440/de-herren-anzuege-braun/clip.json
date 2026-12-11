@@ -1,0 +1,77 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-braun",
+ "at": "2026-12-09T12:11:45.390Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 13,
+  "offPage": 1,
+  "textNodes": 135,
+  "controls": 170,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 10,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "gemusterter slim-fit anzug aus italienischer schurwolle",
+   "cutMin": 22,
+   "cutMax": 300
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile-media",
+   "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+   "text": "",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail-viewport",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": 220,
+   "cutMax": 220
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "article.hb-tile > div.hb-tile-info > div.hb-tile-brand > p",
+   "text": "| online special",
+   "cutMin": 61,
+   "cutMax": 61
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 35,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 15,
+   "offPage": 7,
+   "textNodes": 181,
+   "controls": 167,
+   "total": 35
+  }
+ }
+}

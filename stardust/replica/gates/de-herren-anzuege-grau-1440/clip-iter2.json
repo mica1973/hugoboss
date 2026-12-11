@@ -1,0 +1,1478 @@
+{
+ "url": "http://localhost:8791/de-herren-anzuege-grau-proposed.html",
+ "at": "2026-12-09T02:19:13.619Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5980,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 12,
+  "offPage": 1,
+  "textNodes": 153,
+  "controls": 193,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 44,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "zweiteiliger slim-fit anzug aus performance-stretch-twill",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 1078,
+    "t": 977,
+    "r": 1453,
+    "b": 995,
+    "w": 375,
+    "h": 18
+   },
+   "clip": {
+    "l": 1078,
+    "t": 962,
+    "r": 1409,
+    "b": 996,
+    "w": 331,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 16,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "zweiteiliger extra slim-fit anzug aus stretch-gewebe",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 32,
+    "t": 1601,
+    "r": 379,
+    "b": 1619,
+    "w": 347,
+    "h": 18
+   },
+   "clip": {
+    "l": 32,
+    "t": 1586,
+    "r": 363,
+    "b": 1620,
+    "w": 331,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 78,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "fein gemusterter slim-fit zweiteiler aus strukturiertem gewe",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 729,
+    "t": 2224,
+    "r": 1138,
+    "b": 2242,
+    "w": 409,
+    "h": 18
+   },
+   "clip": {
+    "l": 729,
+    "t": 2209,
+    "r": 1060,
+    "b": 2243,
+    "w": 331,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 150,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "maine regular-fit jeans aus bequemem stretch-denim in stay-b",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 96,
+    "t": 4369,
+    "r": 546,
+    "b": 4387,
+    "w": 450,
+    "h": 18
+   },
+   "clip": {
+    "l": 96,
+    "t": 4354,
+    "r": 396,
+    "b": 4388,
+    "w": 300,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 109,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "maine regular-fit jeans aus bequemem stretch-denim in blau",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 412,
+    "t": 4369,
+    "r": 821,
+    "b": 4387,
+    "w": 409,
+    "h": 18
+   },
+   "clip": {
+    "l": 412,
+    "t": 4354,
+    "r": 712,
+    "b": 4388,
+    "w": 300,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 47,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "pullover aus extrafeiner merinowolle mit v-ausschnitt",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 728,
+    "t": 4369,
+    "r": 1075,
+    "b": 4387,
+    "w": 347,
+    "h": 18
+   },
+   "clip": {
+    "l": 728,
+    "t": 4354,
+    "r": 1028,
+    "b": 4388,
+    "w": 300,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 78,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "delaware slim-fit jeans aus komfortablem stretch-denim",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 1044,
+    "t": 4369,
+    "r": 1422,
+    "b": 4387,
+    "w": 378,
+    "h": 18
+   },
+   "clip": {
+    "l": 1044,
+    "t": 4354,
+    "r": 1344,
+    "b": 4388,
+    "w": 300,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "article.hb-tile > div.hb-tile__gallery-wrap > div.hb-tile__media > a.hb-tile__gallery",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "clipper": "div.hb-tile__media",
+   "rect": {
+    "l": 1360,
+    "t": 3900,
+    "r": 1660,
+    "b": 4354,
+    "w": 300,
+    "h": 455
+   },
+   "clip": {
+    "l": 1360,
+    "t": 3900,
+    "r": 1660,
+    "b": 4355,
+    "w": 300,
+    "h": 455
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "clipper": "div.hb-rail__viewport",
+   "rect": {
+    "l": 1360,
+    "t": 4354,
+    "r": 1660,
+    "b": 4388,
+    "w": 300,
+    "h": 34
+   },
+   "clip": {
+    "l": 96,
+    "t": 3900,
+    "r": 1360,
+    "b": 4437,
+    "w": 1264,
+    "h": 537
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 300,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "clipper": "a.hb-tile__title-link",
+   "rect": {
+    "l": 1360,
+    "t": 4369,
+    "r": 1740,
+    "b": 4387,
+    "w": 380,
+    "h": 18
+   },
+   "clip": {
+    "l": 1360,
+    "t": 4354,
+    "r": 1660,
+    "b": 4388,
+    "w": 300,
+    "h": 34
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__price > div.hb-tile__amount",
+   "text": "99,95 €",
+   "clipper": "div.hb-rail__viewport",
+   "rect": {
+    "l": 1360,
+    "t": 4395,
+    "r": 1406,
+    "b": 4413,
+    "w": 46,
+    "h": 18
+   },
+   "clip": {
+    "l": 96,
+    "t": 3900,
+    "r": 1360,
+    "b": 4437,
+    "w": 1264,
+    "h": 537
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 61,
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__brand > span.hb-tile__flag",
+   "text": "| online special",
+   "clipper": "span.hb-tile__flag",
+   "rect": {
+    "l": 1400,
+    "t": 4418,
+    "r": 1501,
+    "b": 4436,
+    "w": 101,
+    "h": 18
+   },
+   "clip": {
+    "l": 1400,
+    "t": 4419,
+    "r": 1501,
+    "b": 4437,
+    "w": 101,
+    "h": 18
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 569,
+   "y": 14,
+   "w": 302,
+   "h": 18
+  },
+  {
+   "x": 312,
+   "y": 98,
+   "w": 86,
+   "h": 18
+  },
+  {
+   "x": 466,
+   "y": 98,
+   "w": 44,
+   "h": 18
+  },
+  {
+   "x": 578,
+   "y": 98,
+   "w": 47,
+   "h": 18
+  },
+  {
+   "x": 693,
+   "y": 98,
+   "w": 43,
+   "h": 18
+  },
+  {
+   "x": 804,
+   "y": 98,
+   "w": 71,
+   "h": 18
+  },
+  {
+   "x": 943,
+   "y": 98,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 170,
+   "w": 33,
+   "h": 18
+  },
+  {
+   "x": 75,
+   "y": 170,
+   "w": 4,
+   "h": 18
+  },
+  {
+   "x": 89,
+   "y": 170,
+   "w": 43,
+   "h": 18
+  },
+  {
+   "x": 142,
+   "y": 170,
+   "w": 4,
+   "h": 18
+  },
+  {
+   "x": 157,
+   "y": 170,
+   "w": 57,
+   "h": 18
+  },
+  {
+   "x": 223,
+   "y": 170,
+   "w": 4,
+   "h": 18
+  },
+  {
+   "x": 237,
+   "y": 170,
+   "w": 48,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 212,
+   "w": 333,
+   "h": 39
+  },
+  {
+   "x": 32,
+   "y": 258,
+   "w": 36,
+   "h": 20
+  },
+  {
+   "x": 32,
+   "y": 309,
+   "w": 49,
+   "h": 18
+  },
+  {
+   "x": 105,
+   "y": 309,
+   "w": 121,
+   "h": 18
+  },
+  {
+   "x": 250,
+   "y": 309,
+   "w": 108,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 309,
+   "w": 109,
+   "h": 18
+  },
+  {
+   "x": 515,
+   "y": 309,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 601,
+   "y": 309,
+   "w": 58,
+   "h": 18
+  },
+  {
+   "x": 683,
+   "y": 309,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 774,
+   "y": 309,
+   "w": 136,
+   "h": 18
+  },
+  {
+   "x": 60,
+   "y": 356,
+   "w": 188,
+   "h": 20
+  },
+  {
+   "x": 67,
+   "y": 411,
+   "w": 32,
+   "h": 18
+  },
+  {
+   "x": 132,
+   "y": 411,
+   "w": 156,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 977,
+   "w": 219,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 1002,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 124,
+   "y": 1033,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 136,
+   "y": 1033,
+   "w": 7,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 977,
+   "w": 219,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 1002,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 473,
+   "y": 1033,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 485,
+   "y": 1033,
+   "w": 7,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 977,
+   "w": 303,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 1002,
+   "w": 54,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 977,
+   "w": 375,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 977,
+   "w": 313,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 1002,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 1171,
+   "y": 1033,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 1183,
+   "y": 1033,
+   "w": 5,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 1601,
+   "w": 347,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 1601,
+   "w": 313,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 1626,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 1601,
+   "w": 309,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 1626,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 759,
+   "y": 1361,
+   "w": 177,
+   "h": 34
+  },
+  {
+   "x": 759,
+   "y": 1395,
+   "w": 208,
+   "h": 34
+  },
+  {
+   "x": 759,
+   "y": 1429,
+   "w": 107,
+   "h": 34
+  },
+  {
+   "x": 759,
+   "y": 1480,
+   "w": 218,
+   "h": 19
+  },
+  {
+   "x": 759,
+   "y": 1504,
+   "w": 245,
+   "h": 19
+  },
+  {
+   "x": 759,
+   "y": 1528,
+   "w": 270,
+   "h": 19
+  },
+  {
+   "x": 759,
+   "y": 1552,
+   "w": 251,
+   "h": 19
+  },
+  {
+   "x": 816,
+   "y": 1609,
+   "w": 193,
+   "h": 20
+  },
+  {
+   "x": 1078,
+   "y": 1601,
+   "w": 219,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 1626,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 2224,
+   "w": 206,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 2250,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 124,
+   "y": 2281,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 136,
+   "y": 2281,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 2224,
+   "w": 303,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 2250,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 2224,
+   "w": 409,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 2224,
+   "w": 315,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 2250,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 2224,
+   "w": 219,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 2250,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 2848,
+   "w": 244,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 2874,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 2848,
+   "w": 316,
+   "h": 18
+  },
+  {
+   "x": 381,
+   "y": 2874,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 474,
+   "y": 2904,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 486,
+   "y": 2904,
+   "w": 5,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 2848,
+   "w": 237,
+   "h": 18
+  },
+  {
+   "x": 729,
+   "y": 2874,
+   "w": 56,
+   "h": 18
+  },
+  {
+   "x": 822,
+   "y": 2904,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 834,
+   "y": 2904,
+   "w": 5,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 2848,
+   "w": 186,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 2874,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 3472,
+   "w": 206,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 3497,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 124,
+   "y": 3528,
+   "w": 12,
+   "h": 18
+  },
+  {
+   "x": 136,
+   "y": 3528,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 577,
+   "y": 3612,
+   "w": 286,
+   "h": 20
+  },
+  {
+   "x": 96,
+   "y": 3832,
+   "w": 317,
+   "h": 39
+  },
+  {
+   "x": 96,
+   "y": 4369,
+   "w": 450,
+   "h": 18
+  },
+  {
+   "x": 96,
+   "y": 4369,
+   "w": 284,
+   "h": 18
+  },
+  {
+   "x": 96,
+   "y": 4395,
+   "w": 46,
+   "h": 18
+  },
+  {
+   "x": 136,
+   "y": 4418,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 412,
+   "y": 4369,
+   "w": 409,
+   "h": 18
+  },
+  {
+   "x": 412,
+   "y": 4369,
+   "w": 284,
+   "h": 18
+  },
+  {
+   "x": 412,
+   "y": 4395,
+   "w": 48,
+   "h": 18
+  },
+  {
+   "x": 452,
+   "y": 4418,
+   "w": 112,
+   "h": 18
+  },
+  {
+   "x": 728,
+   "y": 4369,
+   "w": 347,
+   "h": 18
+  },
+  {
+   "x": 728,
+   "y": 4369,
+   "w": 279,
+   "h": 18
+  },
+  {
+   "x": 728,
+   "y": 4395,
+   "w": 51,
+   "h": 18
+  },
+  {
+   "x": 1044,
+   "y": 4369,
+   "w": 378,
+   "h": 18
+  },
+  {
+   "x": 1044,
+   "y": 4369,
+   "w": 283,
+   "h": 18
+  },
+  {
+   "x": 1044,
+   "y": 4395,
+   "w": 48,
+   "h": 18
+  },
+  {
+   "x": 1084,
+   "y": 4418,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 1360,
+   "y": 4369,
+   "w": 380,
+   "h": 18
+  },
+  {
+   "x": 1360,
+   "y": 4369,
+   "w": 285,
+   "h": 18
+  },
+  {
+   "x": 1360,
+   "y": 4395,
+   "w": 46,
+   "h": 18
+  },
+  {
+   "x": 1400,
+   "y": 4418,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 96,
+   "y": 4474,
+   "w": 164,
+   "h": 25
+  },
+  {
+   "x": 96,
+   "y": 4521,
+   "w": 95,
+   "h": 15
+  },
+  {
+   "x": 96,
+   "y": 4549,
+   "w": 79,
+   "h": 15
+  },
+  {
+   "x": 96,
+   "y": 4577,
+   "w": 178,
+   "h": 15
+  },
+  {
+   "x": 96,
+   "y": 4605,
+   "w": 132,
+   "h": 15
+  },
+  {
+   "x": 533,
+   "y": 4521,
+   "w": 108,
+   "h": 15
+  },
+  {
+   "x": 533,
+   "y": 4549,
+   "w": 105,
+   "h": 15
+  },
+  {
+   "x": 533,
+   "y": 4577,
+   "w": 87,
+   "h": 15
+  },
+  {
+   "x": 533,
+   "y": 4605,
+   "w": 145,
+   "h": 15
+  },
+  {
+   "x": 970,
+   "y": 4521,
+   "w": 142,
+   "h": 15
+  },
+  {
+   "x": 970,
+   "y": 4549,
+   "w": 152,
+   "h": 15
+  },
+  {
+   "x": 75,
+   "y": 4770,
+   "w": 112,
+   "h": 19
+  },
+  {
+   "x": 75,
+   "y": 4794,
+   "w": 554,
+   "h": 19
+  },
+  {
+   "x": 75,
+   "y": 4818,
+   "w": 55,
+   "h": 19
+  },
+  {
+   "x": 103,
+   "y": 4866,
+   "w": 144,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5044,
+   "w": 110,
+   "h": 29
+  },
+  {
+   "x": 56,
+   "y": 5075,
+   "w": 142,
+   "h": 29
+  },
+  {
+   "x": 56,
+   "y": 5267,
+   "w": 177,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5291,
+   "w": 130,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5315,
+   "w": 194,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5339,
+   "w": 172,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5363,
+   "w": 174,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5387,
+   "w": 169,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5411,
+   "w": 193,
+   "h": 20
+  },
+  {
+   "x": 56,
+   "y": 5435,
+   "w": 102,
+   "h": 20
+  },
+  {
+   "x": 77,
+   "y": 5555,
+   "w": 127,
+   "h": 18
+  },
+  {
+   "x": 296,
+   "y": 5044,
+   "w": 186,
+   "h": 29
+  },
+  {
+   "x": 296,
+   "y": 5075,
+   "w": 47,
+   "h": 29
+  },
+  {
+   "x": 296,
+   "y": 5267,
+   "w": 189,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5291,
+   "w": 198,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5315,
+   "w": 171,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5339,
+   "w": 187,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5363,
+   "w": 173,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5387,
+   "w": 134,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5411,
+   "w": 184,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5435,
+   "w": 193,
+   "h": 20
+  },
+  {
+   "x": 296,
+   "y": 5459,
+   "w": 52,
+   "h": 20
+  },
+  {
+   "x": 317,
+   "y": 5555,
+   "w": 127,
+   "h": 18
+  },
+  {
+   "x": 632,
+   "y": 5044,
+   "w": 188,
+   "h": 29
+  },
+  {
+   "x": 632,
+   "y": 5123,
+   "w": 137,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5163,
+   "w": 84,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5221,
+   "w": 84,
+   "h": 20
+  },
+  {
+   "x": 632,
+   "y": 5279,
+   "w": 100,
+   "h": 20
+  },
+  {
+   "x": 653,
+   "y": 5555,
+   "w": 84,
+   "h": 18
+  },
+  {
+   "x": 899,
+   "y": 5044,
+   "w": 113,
+   "h": 29
+  },
+  {
+   "x": 899,
+   "y": 5123,
+   "w": 149,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5181,
+   "w": 66,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5239,
+   "w": 60,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5297,
+   "w": 115,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5355,
+   "w": 119,
+   "h": 20
+  },
+  {
+   "x": 899,
+   "y": 5413,
+   "w": 190,
+   "h": 20
+  },
+  {
+   "x": 920,
+   "y": 5555,
+   "w": 167,
+   "h": 18
+  },
+  {
+   "x": 1165,
+   "y": 5044,
+   "w": 47,
+   "h": 29
+  },
+  {
+   "x": 1165,
+   "y": 5075,
+   "w": 183,
+   "h": 29
+  },
+  {
+   "x": 1165,
+   "y": 5123,
+   "w": 58,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5181,
+   "w": 130,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5239,
+   "w": 108,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5297,
+   "w": 47,
+   "h": 20
+  },
+  {
+   "x": 1165,
+   "y": 5355,
+   "w": 138,
+   "h": 20
+  },
+  {
+   "x": 1186,
+   "y": 5555,
+   "w": 184,
+   "h": 18
+  },
+  {
+   "x": 56,
+   "y": 5672,
+   "w": 93,
+   "h": 20
+  },
+  {
+   "x": 1080,
+   "y": 5672,
+   "w": 152,
+   "h": 20
+  },
+  {
+   "x": 1241,
+   "y": 5672,
+   "w": 117,
+   "h": 20
+  },
+  {
+   "x": 265,
+   "y": 5772,
+   "w": 99,
+   "h": 15
+  },
+  {
+   "x": 404,
+   "y": 5772,
+   "w": 102,
+   "h": 15
+  },
+  {
+   "x": 554,
+   "y": 5772,
+   "w": 24,
+   "h": 15
+  },
+  {
+   "x": 626,
+   "y": 5772,
+   "w": 60,
+   "h": 15
+  },
+  {
+   "x": 726,
+   "y": 5772,
+   "w": 69,
+   "h": 15
+  },
+  {
+   "x": 834,
+   "y": 5772,
+   "w": 139,
+   "h": 15
+  },
+  {
+   "x": 1014,
+   "y": 5772,
+   "w": 161,
+   "h": 15
+  },
+  {
+   "x": 245,
+   "y": 5818,
+   "w": 204,
+   "h": 15
+  },
+  {
+   "x": 489,
+   "y": 5818,
+   "w": 228,
+   "h": 15
+  },
+  {
+   "x": 757,
+   "y": 5818,
+   "w": 117,
+   "h": 15
+  },
+  {
+   "x": 914,
+   "y": 5818,
+   "w": 125,
+   "h": 15
+  },
+  {
+   "x": 1078,
+   "y": 5818,
+   "w": 117,
+   "h": 15
+  },
+  {
+   "x": 709,
+   "y": 5864,
+   "w": 23,
+   "h": 15
+  },
+  {
+   "x": 610,
+   "y": 5932,
+   "w": 219,
+   "h": 15
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 7,
+   "clipper": "a.hb-tile__title-link",
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "zweiteiliger slim-fit anzug aus performance-stretch-twill",
+   "cutMin": 16,
+   "cutMax": 150
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-tile__media",
+   "path": "article.hb-tile > div.hb-tile__gallery-wrap > div.hb-tile__media > a.hb-tile__gallery",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail__viewport",
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.hb-tile__title-link",
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+   "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+   "cutMin": 300,
+   "cutMax": 300
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hb-rail__viewport",
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__price > div.hb-tile__amount",
+   "text": "99,95 €",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "span.hb-tile__flag",
+   "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__brand > span.hb-tile__flag",
+   "text": "| online special",
+   "cutMin": 61,
+   "cutMax": 61
+  }
+ ],
+ "tier": "chrome"
+}

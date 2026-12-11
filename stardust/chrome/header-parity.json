@@ -1,0 +1,593 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-09T02:46:22.233Z",
+ "source": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+ "build": "http://localhost:8791/de-herren-anzuege-grau-proposed.html",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "stage": "prototype",
+ "round": {
+  "label": "compare-1",
+  "kind": "first"
+ },
+ "counts": {
+  "error": 18,
+  "warn": 46,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "state-missing@360 Suchen [click]",
+   "width": 360,
+   "path": "Suchen",
+   "action": "click",
+   "id": "state-missing",
+   "severity": "error",
+   "detail": "opens on click on the source (10 links); nothing opens on the build"
+  },
+  {
+   "key": "keyboard@360 Suchen [key]",
+   "width": 360,
+   "path": "Suchen",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "opens on Enter on the source (10 links); nothing opens on the build"
+  },
+  {
+   "key": "control-missing@360 search",
+   "width": 360,
+   "path": "search",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source header has a search input; the build none"
+  },
+  {
+   "key": "scroll-state@360 (header) [down]",
+   "width": 360,
+   "path": "(header)",
+   "action": "down",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled down: the source header is pinned and out of view, the build's pinned and in view"
+  },
+  {
+   "key": "budget-truncated@360 (source)",
+   "width": 360,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "motion@1440 Member Sale [hover]",
+   "width": 1440,
+   "path": "Member Sale",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates container-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Member Sale [hover]",
+   "width": 1440,
+   "path": "Member Sale",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fill-unfill-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Member Sale [hover]",
+   "width": 1440,
+   "path": "Member Sale",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates left-spin; the build does not"
+  },
+  {
+   "key": "motion@1440 Member Sale [hover]",
+   "width": 1440,
+   "path": "Member Sale",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates right-spin; the build does not"
+  },
+  {
+   "key": "close-path@1440 Member Sale",
+   "width": 1440,
+   "path": "Member Sale",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build"
+  },
+  {
+   "key": "motion@1440 Herren [hover]",
+   "width": 1440,
+   "path": "Herren",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates container-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Herren [hover]",
+   "width": 1440,
+   "path": "Herren",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fill-unfill-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Herren [hover]",
+   "width": 1440,
+   "path": "Herren",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates left-spin; the build does not"
+  },
+  {
+   "key": "motion@1440 Herren [hover]",
+   "width": 1440,
+   "path": "Herren",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates right-spin; the build does not"
+  },
+  {
+   "key": "close-path@1440 Herren",
+   "width": 1440,
+   "path": "Herren",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "moving the pointer away closes it on the source, not on the build"
+  },
+  {
+   "key": "state-extra@1440 Herren > Neuheiten [hover]",
+   "width": 1440,
+   "path": "Herren > Neuheiten",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Herren > Kleidung [hover]",
+   "width": 1440,
+   "path": "Herren > Kleidung",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Herren > Schuhe [hover]",
+   "width": 1440,
+   "path": "Herren > Schuhe",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Herren > Accessoires [hover]",
+   "width": 1440,
+   "path": "Herren > Accessoires",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Herren > Sport [hover]",
+   "width": 1440,
+   "path": "Herren > Sport",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "motion@1440 Damen [hover]",
+   "width": 1440,
+   "path": "Damen",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates container-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Damen [hover]",
+   "width": 1440,
+   "path": "Damen",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fill-unfill-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Damen [hover]",
+   "width": 1440,
+   "path": "Damen",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates left-spin; the build does not"
+  },
+  {
+   "key": "motion@1440 Damen [hover]",
+   "width": 1440,
+   "path": "Damen",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates right-spin; the build does not"
+  },
+  {
+   "key": "close-path@1440 Damen",
+   "width": 1440,
+   "path": "Damen",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build"
+  },
+  {
+   "key": "state-extra@1440 Damen > Neuheiten [hover]",
+   "width": 1440,
+   "path": "Damen > Neuheiten",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Damen > Kleidung [hover]",
+   "width": 1440,
+   "path": "Damen > Kleidung",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Damen > Schuhe [hover]",
+   "width": 1440,
+   "path": "Damen > Schuhe",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Damen > Accessoires [hover]",
+   "width": 1440,
+   "path": "Damen > Accessoires",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Damen > Sport [hover]",
+   "width": 1440,
+   "path": "Damen > Sport",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "motion@1440 Kinder [hover]",
+   "width": 1440,
+   "path": "Kinder",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates opacity; the build does not"
+  },
+  {
+   "key": "motion@1440 Kinder [hover]",
+   "width": 1440,
+   "path": "Kinder",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates container-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Kinder [hover]",
+   "width": 1440,
+   "path": "Kinder",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fill-unfill-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Kinder [hover]",
+   "width": 1440,
+   "path": "Kinder",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates left-spin; the build does not"
+  },
+  {
+   "key": "motion@1440 Kinder [hover]",
+   "width": 1440,
+   "path": "Kinder",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates right-spin; the build does not"
+  },
+  {
+   "key": "close-path@1440 Kinder",
+   "width": 1440,
+   "path": "Kinder",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build"
+  },
+  {
+   "key": "state-extra@1440 Kinder > Mädchen [hover]",
+   "width": 1440,
+   "path": "Kinder > Mädchen",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Kinder > Accessoires [hover]",
+   "width": 1440,
+   "path": "Kinder > Accessoires",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "motion@1440 Geschenke [hover]",
+   "width": 1440,
+   "path": "Geschenke",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates container-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Geschenke [hover]",
+   "width": 1440,
+   "path": "Geschenke",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fill-unfill-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Geschenke [hover]",
+   "width": 1440,
+   "path": "Geschenke",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates left-spin; the build does not"
+  },
+  {
+   "key": "motion@1440 Geschenke [hover]",
+   "width": 1440,
+   "path": "Geschenke",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates right-spin; the build does not"
+  },
+  {
+   "key": "state-extra@1440 Geschenke > Geschenke für Damen [hover]",
+   "width": 1440,
+   "path": "Geschenke > Geschenke für Damen",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Geschenke > Geschenke für Kinder [hover]",
+   "width": 1440,
+   "path": "Geschenke > Geschenke für Kinder",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Geschenke > Home- und Lifestyle-Geschenke [hover]",
+   "width": 1440,
+   "path": "Geschenke > Home- und Lifestyle-Geschenke",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Geschenke > Geschenkkarten [hover]",
+   "width": 1440,
+   "path": "Geschenke > Geschenkkarten",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Geschenke > Geschenkinspiration [hover]",
+   "width": 1440,
+   "path": "Geschenke > Geschenkinspiration",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "motion@1440 Entdecken [hover]",
+   "width": 1440,
+   "path": "Entdecken",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates container-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Entdecken [hover]",
+   "width": 1440,
+   "path": "Entdecken",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fill-unfill-rotate; the build does not"
+  },
+  {
+   "key": "motion@1440 Entdecken [hover]",
+   "width": 1440,
+   "path": "Entdecken",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates left-spin; the build does not"
+  },
+  {
+   "key": "motion@1440 Entdecken [hover]",
+   "width": 1440,
+   "path": "Entdecken",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates right-spin; the build does not"
+  },
+  {
+   "key": "state-extra@1440 Entdecken > Highlights [hover]",
+   "width": 1440,
+   "path": "Entdecken > Highlights",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-extra@1440 Entdecken > HUGO BOSS XP [hover]",
+   "width": 1440,
+   "path": "Entdecken > HUGO BOSS XP",
+   "action": "hover",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on hover on the build only"
+  },
+  {
+   "key": "state-missing@1440 Suchen [click]",
+   "width": 1440,
+   "path": "Suchen",
+   "action": "click",
+   "id": "state-missing",
+   "severity": "error",
+   "detail": "opens on click on the source (13 links); nothing opens on the build"
+  },
+  {
+   "key": "keyboard@1440 Suchen [key]",
+   "width": 1440,
+   "path": "Suchen",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "opens on Enter on the source (13 links); nothing opens on the build"
+  },
+  {
+   "key": "control-missing@1440 search",
+   "width": 1440,
+   "path": "search",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source header has a search input; the build none"
+  },
+  {
+   "key": "scroll-state@1440 (header) [down]",
+   "width": 1440,
+   "path": "(header)",
+   "action": "down",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled down: the source header is pinned and out of view, the build's pinned and in view"
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "panel-visual@1440 Member Sale [hover]",
+   "width": 1440,
+   "path": "Member Sale",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 8.0% (bar 2%; source 1360×630, build 1360×630; texture 92% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Herren [hover]",
+   "width": 1440,
+   "path": "Herren",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 41.6% (bar 2%; source 1360×630, build 1360×630; texture 98% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Damen [hover]",
+   "width": 1440,
+   "path": "Damen",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 29.1% (bar 2%; source 1360×630, build 1360×630; texture 99% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Kinder [hover]",
+   "width": 1440,
+   "path": "Kinder",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 26.1% (bar 2%; source 1360×630, build 1360×630; texture 96% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Geschenke [hover]",
+   "width": 1440,
+   "path": "Geschenke",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 7.3% (bar 2%; source 1360×630, build 1360×630; texture 86% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Entdecken [hover]",
+   "width": 1440,
+   "path": "Entdecken",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 25.2% (bar 2%; source 1360×630, build 1360×630; texture 96% thick)"
+  }
+ ]
+}

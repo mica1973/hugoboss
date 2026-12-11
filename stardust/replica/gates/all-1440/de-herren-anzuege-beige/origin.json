@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-anzuege_beige/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-anzuege-beige",
+    "capturedAt": "2026-12-09T12:10:50.923Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-anzuege-beige/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:11:20.865Z"
+}

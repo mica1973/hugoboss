@@ -1,0 +1,48 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "anatomy": [
+    { "part": "banner", "selector": ".hb-topbanner", "description": "Rotating ribbons above the header (DE); scrolls away" },
+    { "part": "ribbon", "selector": ".hb-topbanner-ribbon", "repeats": true },
+    { "part": "bar", "selector": ".hb-header-bar", "description": "Floating rounded bar; sticks below the viewport top, hides while scrolling down" },
+    { "part": "logo", "selector": ".hb-header-logo" },
+    { "part": "menu", "selector": ".hb-header-menu", "description": "Inline nav at 1280px+, drawer below" },
+    { "part": "nav-item", "selector": ".hb-nav-item", "repeats": true },
+    { "part": "flyout", "selector": ".hb-flyout", "description": "Mega-menu panel (desktop) / sub-panel (drawer)" },
+    { "part": "flyout-group", "selector": ".hb-flyout-group", "repeats": true },
+    { "part": "flyout-links", "selector": ".hb-flyout-links" },
+    { "part": "card", "selector": ".hb-mcard", "repeats": true, "description": "Marketing card in the flyout slot" },
+    { "part": "small-nav", "selector": ".hb-smallnav", "description": "Drawer-only account links" },
+    { "part": "tools", "selector": ".hb-header-icons", "description": "Search, account, wishlist, cart icons" },
+    { "part": "burger", "selector": ".hb-header-burger" },
+    { "part": "search", "selector": ".hb-search", "description": "Search overlay with suggestions" }
+  ],
+  "properties": [
+    { "name": "banner", "type": "list", "part": "banner", "description": "Section style banner: one paragraph per ribbon, optional links paragraph after it", "of": [
+      { "name": "text", "type": "richtext" },
+      { "name": "links", "type": "list", "of": [{ "name": "link", "type": "link" }] }
+    ] },
+    { "name": "brand", "type": "link", "part": "logo", "required": true, "description": "Section style brand: the home link; its text is the logo's accessible name" },
+    { "name": "menu", "type": "list", "part": "nav-item", "required": true, "description": "Section style menu: top items", "of": [
+      { "name": "link", "type": "link" },
+      { "name": "groups", "type": "list", "part": "flyout-group", "of": [
+        { "name": "link", "type": "link" },
+        { "name": "links", "type": "list", "part": "flyout-links", "of": [{ "name": "link", "type": "link" }] },
+        { "name": "cards", "type": "list", "part": "card", "of": [
+          { "name": "image", "type": "image" },
+          { "name": "link", "type": "link", "description": "<em> = dark label, <strong> = underlined link label" }
+        ] }
+      ] }
+    ] },
+    { "name": "account", "type": "list", "part": "small-nav", "description": "Section style account: drawer links; a nested list holds the signed-in alternatives", "of": [{ "name": "link", "type": "link" }] },
+    { "name": "tools", "type": "list", "part": "tools", "description": "Section style tools: a text item (search label) and the account, wishlist, cart links", "of": [{ "name": "item", "type": "link" }] },
+    { "name": "search", "type": "list", "part": "search", "description": "Section style search: label, form-action link, headline, promo link, suggestion list", "of": [
+      { "name": "label", "type": "text" },
+      { "name": "action", "type": "link" },
+      { "name": "headline", "type": "text" },
+      { "name": "promo", "type": "link" },
+      { "name": "suggestions", "type": "list", "of": [{ "name": "term", "type": "text" }] }
+    ] }
+  ]
+}

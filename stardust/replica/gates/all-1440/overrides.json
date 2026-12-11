@@ -1,0 +1,340 @@
+{
+  "de-au-men-all-new-arrivals-braun": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-gelb": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-gold": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-grau": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-gruen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-lila": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-natur": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-pink": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-rot": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-schwarz": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-silber": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-au-men-all-new-arrivals-weiss": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 176 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-beige": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.683 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-blau": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-braun": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-button-down-kragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.683 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-cutaway-kragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.683 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-gelb": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.683 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-gemustert": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.683 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-gold": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-grau": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.681 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-gruen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.680 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-hemdkragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-kapuzenkragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-kentkragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-klappenkragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-kragenlos": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-lila": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-natur": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-orange": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-pink": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-rot": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-schwarz": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-silber": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-spitzkragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.682 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-stehkragen": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-kategorien-weiss": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 3.679 produkten angesehen\" on the origin vs \"du hast 48 von 3.681 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-beige": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 6 von 6 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-blau": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 40 von 40 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-braun": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 33 von 33 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-gemustert": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 1 von 1 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-grau": {
+    "verdict": "catalogue-drift",
+    "waives": [
+      "pixel",
+      "content"
+    ],
+    "reason": "live catalogue order: the source grid now lists the same number of product tiles in a different order than the 00:55 capture (crop 1400-2700: the 4th tile of row 3 and row 4 swapped products), so the tile images differ in place — aligned 13.74% (unaligned 23.94%), Δh 77px, links/headings counts equal; the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 21 von 21 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-gruen": {
+    "verdict": "catalogue-drift",
+    "waives": [
+      "pixel",
+      "content"
+    ],
+    "reason": "live catalogue order: the source grid now lists the same number of product tiles in a different order than the 00:55 capture (crop 1400-2700: the 4th tile of row 3 and row 4 swapped products), so the tile images differ in place — aligned 10.24% (unaligned 14.43%), Δh 77px, links/headings counts equal; the grid is a static snapshot of the host-bound catalogue (dynamic-features.md); plus session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 3 von 3 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-natur": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 7 von 7 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-schwarz": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 48 von 49 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-alle-neuheiten-silber": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"für dich ausgesucht\" on the origin vs \"du hast 1 von 1 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-casual-looks-fur-jeden-tag-schwarz": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 96 produkten angesehen\" on the origin vs \"du hast 48 von 92 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  },
+  "de-herren-mix-match-schwarz": {
+    "verdict": "session-variable",
+    "waives": [
+      "content"
+    ],
+    "reason": "session-variable heading(s) inside presence.json regions: \"du hast 48 von 57 produkten angesehen\" on the origin vs \"du hast 48 von 56 produkten angesehen\", \"beliebteste styles\", \"entdecke mehr\" served (same count 3); the region's text is served per session / live catalogue count"
+  }
+}

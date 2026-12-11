@@ -1,0 +1,392 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-mix-match-beige/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-mix-match-beige/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7664,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 106351,
+  "pct": 3.85,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-herren-mix-match-beige/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.93,
+  "textBoxes": 178,
+  "textPixels": 324118,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 9.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2.4
+    },
+    {
+      "y0": 7500,
+      "y1": 7664,
+      "pct": 2.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.68,
+    "differingPixels": 46436,
+    "compared": {
+      "width": 360,
+      "height": 7670,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 325,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4565,
+        "shift": 5,
+        "cumulative": 4
+      },
+      {
+        "y": 4879,
+        "shift": -4,
+        "cumulative": 0
+      },
+      {
+        "y": 5725,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 4,
+    "totalShift": 11,
+    "insertedRows": 5,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.8,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.8,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.3,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.1,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.9,
+        "unaligned": 3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.1,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.4,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.7,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 5.3,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 7500,
+        "y1": 7665,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-mix-match-beige/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 77,
+    "totalShift": 11,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-mix-match-beige",
+      "source": "https://www.hugoboss.com/de/herren-mix-match_beige/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "472cd4edb8433cfc",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "e0017b791fbb088b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c202f478a700feff",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "0fa64785ec101e77",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 2,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 27,
+          "offPage": 26,
+          "textNodes": 130,
+          "controls": 209,
+          "total": 3
+        },
+        "groups": [
+          {
+            "kind": "CONTROL CLIPPED",
+            "advisory": false,
+            "n": 2,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-links > p > a",
+            "text": "einloggen",
+            "cutMin": 3,
+            "cutMax": 3
+          },
+          {
+            "kind": "TEXT CLIPPED",
+            "advisory": false,
+            "n": 1,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-text > p > strong",
+            "text": "member early access: bis zu 30 % vorteil",
+            "cutMin": 4,
+            "cutMax": 4
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 24,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "boss one slim-fit sakko aus schurwolle",
+            "cutMin": 3,
+            "cutMax": 198
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-breadcrumbs",
+            "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+            "text": "baukasten-anzüge",
+            "cutMin": 70,
+            "cutMax": 70
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "hochzeitsanzüge",
+            "cutMin": 59,
+            "cutMax": 59
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-tabs-track",
+            "path": "div.plp-tabs-list > ul > li > a",
+            "text": "hochzeitsanzüge",
+            "cutMin": 59,
+            "cutMax": 59
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 28,
+          "offPage": 21,
+          "textNodes": 158,
+          "controls": 198,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T14:55:40.421Z"
+  }
+}

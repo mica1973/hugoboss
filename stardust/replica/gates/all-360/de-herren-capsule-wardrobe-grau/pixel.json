@@ -1,0 +1,346 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-grau/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-grau/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7077,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 183605,
+  "pct": 7.21,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-grau/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.68,
+  "textBoxes": 147,
+  "textPixels": 287936,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 44.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7077,
+      "pct": 1.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.89,
+    "differingPixels": 150068,
+    "compared": {
+      "width": 360,
+      "height": 7078,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 325,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.2,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.4,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.2,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.4,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 45.2,
+        "unaligned": 44.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.1,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 9.2,
+        "unaligned": 10.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 5.4,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7078,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-grau/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 71,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-grau",
+      "source": "https://www.hugoboss.com/de/herren-capsule-wardrobe_grau/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "88cb14d1e902bd34",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "528fd254c0f4777a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "5a7159107abc6153",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "07477789edd1ad25",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 15,
+          "offPage": 49,
+          "textNodes": 137,
+          "controls": 207,
+          "total": 3
+        },
+        "groups": [
+          {
+            "kind": "CONTROL CLIPPED",
+            "advisory": false,
+            "n": 2,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-links > p > a",
+            "text": "einloggen",
+            "cutMin": 3,
+            "cutMax": 3
+          },
+          {
+            "kind": "TEXT CLIPPED",
+            "advisory": false,
+            "n": 1,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-text > p > strong",
+            "text": "member early access: bis zu 30 % vorteil",
+            "cutMin": 4,
+            "cutMax": 4
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 14,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "pullover aus merinowolle mit logo-stickerei",
+            "cutMin": 3,
+            "cutMax": 243
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-breadcrumbs",
+            "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+            "text": "wardrobe essentials",
+            "cutMin": 8,
+            "cutMax": 8
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 16,
+          "offPage": 42,
+          "textNodes": 146,
+          "controls": 197,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T15:22:26.543Z"
+  }
+}

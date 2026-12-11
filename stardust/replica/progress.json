@@ -1,0 +1,326 @@
+{
+  "_provenance": {
+    "writtenBy": "replica Phase 3/4 (us-home landing archetype)",
+    "writtenAt": "2026-12-09T04:15:46.145Z"
+  },
+  "types": {
+    "de-herren-anzuege-grau": {
+      "pageType": "listing",
+      "archetype": "de-herren-anzuege-grau",
+      "liveUrl": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "prototype": "stardust/prototypes/de-herren-anzuege-grau-proposed.html",
+      "layers": {
+        "base": "stardust/prototypes/shared/base.css",
+        "chrome": [
+          "stardust/prototypes/shared/chrome.css",
+          "stardust/prototypes/shared/chrome.js"
+        ],
+        "motion": [
+          "stardust/prototypes/shared/motion.css",
+          "stardust/prototypes/shared/motion.js"
+        ],
+        "page": [
+          "stardust/prototypes/de-herren-anzuege-grau.css",
+          "stardust/prototypes/de-herren-anzuege-grau.js"
+        ]
+      },
+      "decision": {
+        "decision": "accept-residual",
+        "at": "cap (3 counted rounds per width)",
+        "reason": "all static probes passed in iter3; header-contract unrecorded at round time"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "sourceSpec": "exit 0 (0 sections Δh, total offset 1px)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 3.4,
+            "alignedPct": 2.29,
+            "offsets": "1 step, 1px",
+            "heightDelta": 1,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "quiet",
+            "chromeCrop": {
+              "header": 1.83,
+              "footer": 0.32
+            },
+            "headerContract": "NOT RECORDED at round time",
+            "pass": false
+          },
+          "verdict": "stardust/replica/gates/de-herren-anzuege-grau-360/verdict-iter3.json",
+          "residuals": [
+            {
+              "probe": "pixel",
+              "band": "product grid rows 2–6",
+              "cause": "nondeterministic live product order (BestsellerPush sort differs per session: items 6/7 and 8/9 swap around the promo tile between the spec capture and the frozen reference); prototype keeps the captured record order",
+              "permanent": true,
+              "flaggedFor": "user"
+            },
+            {
+              "probe": "header-contract",
+              "region": "header",
+              "cause": "iter3 header-contract probe NOT RECORDED (no contract existed); contract recorded afterwards with chrome-explore (budget-truncated at 3000 requests/width: 1440 = 6 nav flyouts + search, 360 = search only). Search overlay, flyout marketing cards (harvested from the live hover states) and close-on-leave were implemented after the round and are NOT yet verified by chrome-compare (build explore stopped at the wrap-up). Last chrome-compare (pre-fix build) reds: search state/control missing, close paths, scroll state, flyout panel-visual 7–42 %.",
+              "evidence": "stardust/chrome/header-contract.json",
+              "flaggedFor": "user"
+            },
+            {
+              "probe": "cap-probe",
+              "cause": "cap-probe --against FAIL at 2560: live \"cap\" 326 px is a hidden skip link (#skiplinkslidernavigation > a), build \"cap\" 300 px is a rail tile — both sides are fluid/full-bleed (sizing.json: content fluid, listing modules full-bleed); instrument false positive, not a sizing defect",
+              "evidence": "stardust/replica/gates/de-herren-anzuege-grau-2560/cap-iter.json",
+              "flaggedFor": "user"
+            }
+          ],
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠/🟡 EXTRA rail tiles 4–5 at 360",
+              "why": "live rail hydrates only the in-view tiles at 360; prototype renders the 5 captured tiles (advisory tier)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "sourceSpec": "exit 0 (0 sections Δh, 0 nodes off)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 1.7,
+            "alignedPct": 1.61,
+            "offsets": "2 steps, 2px",
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "quiet",
+            "chromeCrop": {
+              "header": 1.35,
+              "footer": 0.35
+            },
+            "headerContract": "NOT RECORDED at round time",
+            "pass": false
+          },
+          "verdict": "stardust/replica/gates/de-herren-anzuege-grau-1440/verdict-iter3.json",
+          "residuals": [
+            {
+              "probe": "pixel",
+              "band": "product grid rows 2–6",
+              "cause": "nondeterministic live product order (BestsellerPush sort differs per session: items 6/7 and 8/9 swap around the promo tile between the spec capture and the frozen reference); prototype keeps the captured record order",
+              "permanent": true,
+              "flaggedFor": "user"
+            },
+            {
+              "probe": "header-contract",
+              "region": "header",
+              "cause": "iter3 header-contract probe NOT RECORDED (no contract existed); contract recorded afterwards with chrome-explore (budget-truncated at 3000 requests/width: 1440 = 6 nav flyouts + search, 360 = search only). Search overlay, flyout marketing cards (harvested from the live hover states) and close-on-leave were implemented after the round and are NOT yet verified by chrome-compare (build explore stopped at the wrap-up). Last chrome-compare (pre-fix build) reds: search state/control missing, close paths, scroll state, flyout panel-visual 7–42 %.",
+              "evidence": "stardust/chrome/header-contract.json",
+              "flaggedFor": "user"
+            },
+            {
+              "probe": "cap-probe",
+              "cause": "cap-probe --against FAIL at 2560: live \"cap\" 326 px is a hidden skip link (#skiplinkslidernavigation > a), build \"cap\" 300 px is a rail tile — both sides are fluid/full-bleed (sizing.json: content fluid, listing modules full-bleed); instrument false positive, not a sizing defect",
+              "evidence": "stardust/replica/gates/de-herren-anzuege-grau-2560/cap-iter.json",
+              "flaggedFor": "user"
+            }
+          ]
+        }
+      },
+      "captureState": [
+        {
+          "what": "top banner held on ribbon 1 (timers held by the gate)",
+          "where": "top banner",
+          "restoreAtDelivery": "cube flip every 5 s (box transform 1 s, ribbon opacity .5 s), pause button"
+        },
+        {
+          "what": "recommendation rail: only 5 of 30 items hydrated in the capture",
+          "where": "BELIEBTESTE STYLES",
+          "restoreAtDelivery": "remaining items lazy-loaded by the recommendation service"
+        }
+      ],
+      "assets": {
+        "harvested": [
+          "assets/icons.svg (page's own all_svgs.svg sprite + in-page svg vault)",
+          "assets/payment-icons.svg",
+          "assets/google-play.svg",
+          "stardust/replica/harvest/de-header-flyouts.json (flyout marketing cards from live hover states)"
+        ],
+        "handDrawn": [
+          "search overlay promo-card hanger icon (third-party shadow-DOM widget, no vector reachable) — ledger entry"
+        ]
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/de-herren-anzuege-grau-live.json — header hide on scroll down (main-header__wrapper--down, translateY(-150%), transform .25s) / restore on scroll up; sticky filter bar (search-result-options__outer--sticky / --scrolling-down, top .25s); l_fadeInUp entrance ×3 on the footer teaser (desktop); top-banner cube flip (box transform 1s, ribbon opacity .5s); tile arrows show/hide (opacity .5s, icon fill .3s, slides__arrow--show/--hide/--inactive); nav-link + header icon hover background rgba(0,0,0,.024); mega-menu backdrop (background-color + backdrop-filter .25s)",
+        "implemented": "stardust/prototypes/shared/motion.{css,js} (header morph, sticky filter bar, l_fadeInUp), shared/chrome.{css,js} (banner cube flip, hovers, backdrop, flyouts, search overlay), page js (tile arrow states, rail, gallery). motion-compare: 14 parity, 6 missing (framework bookkeeping classes only), 1 out of tolerance (header restore threshold sampling)",
+        "dead": [
+          "tile gallery hover diff (no measured change)",
+          "secondary-nav / title-link / legal-link / similar-products hover (no measured change)",
+          "rail next / tile next / banner pause: no sampled transform (class-driven only)",
+          "widget-processing / widget-initialized / is-intersecting / js-is-in-viewport / dch-pointer-events (bookkeeping classes, no visual change)"
+        ],
+        "compare": "stardust/replica/motion/de-herren-anzuege-grau-compare.json",
+        "pixelAfterMotion": "not re-run (wrap-up); motion code is inert at t=0 by construction (classes added on scroll / timer / hover only)"
+      }
+    },
+    "us-home": {
+      "pageType": "landing",
+      "archetype": "us-home",
+      "liveUrl": "https://www.hugoboss.com/us/home",
+      "prototype": "stardust/prototypes/us-home-proposed.html",
+      "layers": {
+        "base": "stardust/prototypes/shared/base.css",
+        "chrome": [
+          "stardust/prototypes/shared/chrome.css",
+          "stardust/prototypes/shared/chrome.js"
+        ],
+        "motion": [
+          "stardust/prototypes/shared/motion.css",
+          "stardust/prototypes/shared/motion.js"
+        ],
+        "page": [
+          "stardust/prototypes/us-home.css",
+          "stardust/prototypes/us-home.js"
+        ]
+      },
+      "generator": "stardust/.work/proto/gen-home.cjs (content verbatim from stardust/current/pages/us-home.{json,html}; US header flyouts from stardust/replica/harvest/us-header-flyouts.json)",
+      "decision": {
+        "decision": "accept-residual",
+        "at": "cap (1440: 3 counted + 1 overflow re-run; 360: 3 counted)",
+        "reason": "every static probe passes; residual nothing-lost 🟡 are nondeterministic Scene7 viewer state; footer list entries 2px low in two columns"
+      },
+      "instrumentFix": {
+        "file": "stardust/scripts/stardust/live-session.mjs",
+        "defect": "--dismiss extra selectors were tried once before consent; the Wunderkind/bx campaign strip injected after consent (60px at 1440, 58px at 360) was never dismissed",
+        "fix": "extra selectors retried inside the late-arrival window",
+        "invalidates": [
+          "us-home iter1",
+          "us-home iter2"
+        ],
+        "dismissSelector": "button.bx-close-inside:visible",
+        "upstream": "flagged"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "sourceSpec": "exit 0 (0 sections Δh, total offset 0px)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 3,
+            "visualFlags": "advisory only",
+            "pixelPct": 4.98,
+            "alignedPct": 4.98,
+            "offsets": "none",
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "quiet",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.35
+            },
+            "units": "8 compared, 0 off — PASS",
+            "pass": false
+          },
+          "verdict": "stardust/replica/gates/us-home-360/verdict-iter3.json",
+          "residuals": [
+            {
+              "probe": "content-diff",
+              "band": "#main hidden Scene7 viewer UI",
+              "cause": "nondeterministic third-party player runtime state: the time readout (0:0x / 0:05) and the Play/Pause and audio-menu labels differ per live load; the build mirrors the captured viewer UI and syncs Play/Pause to its own video",
+              "permanent": true,
+              "flaggedFor": "none (justified, nondeterministic)"
+            },
+            {
+              "probe": "pixel",
+              "band": "y 1000–1500 (hero video)",
+              "cause": "looping video frame: live paints the playing stream, the build its own MP4 rendition of the same asset",
+              "permanent": true,
+              "flaggedFor": "none"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 4,
+          "sourceSpec": "exit 0 after the dismissal fix (0 sections Δh, total offset 1px)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 1,
+            "visualFlags": "advisory only (live-side lazy images not loaded; imagery-count gap from rail images outside the viewport)",
+            "pixelPct": 1.36,
+            "alignedPct": 0.58,
+            "offsets": "3 steps, 3px",
+            "heightDelta": 1,
+            "clipped": 0,
+            "overflow": "none (iter4; iter3 +12px fixed: grid gutter clipped by its section)",
+            "chromeParity": "5 deltas of 2px (footer Contact/Services entries)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.96
+            },
+            "units": "8 compared, 0 off — PASS",
+            "capProbe": "PASS at 2560 (0 of 3 rows)",
+            "pass": false
+          },
+          "verdict": "stardust/replica/gates/us-home-1440/verdict-iter4.json",
+          "residuals": [
+            {
+              "probe": "content-diff",
+              "band": "#main hidden Scene7 viewer UI",
+              "cause": "nondeterministic third-party player runtime state: the time readout (0:0x / 0:05) and the Play/Pause and audio-menu labels differ per live load; the build mirrors the captured viewer UI and syncs Play/Pause to its own video",
+              "permanent": true,
+              "flaggedFor": "none (justified, nondeterministic)"
+            },
+            {
+              "probe": "chrome-parity",
+              "band": "footer Contact + Services columns",
+              "cause": "entries after the first sit 2px low (live inline-block line box inside a 24px item-copy line; build 20px)",
+              "permanent": false,
+              "flaggedFor": "deploy (footer block)"
+            },
+            {
+              "probe": "pixel",
+              "band": "hero video + story video tile (masked authored-volatile by the frozen reference)",
+              "cause": "looping video frame differs per capture",
+              "permanent": true,
+              "flaggedFor": "none"
+            }
+          ]
+        }
+      },
+      "captureState": [
+        {
+          "what": "third-party campaign strip (bx-campaign-*-clone, Wunderkind) dismissed on the live side",
+          "where": "above the header",
+          "restoreAtDelivery": "not site content: the bounceexchange tag ships in the martech contract, disabled; the owner turns it on"
+        },
+        {
+          "what": "videos paused at t=0 by the capture freeze",
+          "where": "hero video, HIGHLIGHTS video tile",
+          "restoreAtDelivery": "hero: autoplay muted loop (Scene7 MP4 rendition, small rendition below 47rem), toggle glyph bars/triangle; tile: plays on its toggle"
+        }
+      ],
+      "assets": {
+        "harvested": [
+          "stardust/replica/harvest/us-header-flyouts.json",
+          "stardust/replica/harvest/us-videos.json"
+        ],
+        "handDrawn": []
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/us-home-live.json — header hide/restore (transform .25s); l_fadeInUp l_animated-500 entrances at 90% in view (head teaser, grid sections + tiles, HIGHLIGHTS row + tiles, text section, footer teaser); rail track transform .3s; nav-link hover background; mega-menu backdrop (background-color + backdrop-filter .25s); hero video autoplay, tile video paused",
+        "implemented": "shared/motion.{css,js} (+ l_animated-500, per-element data-hb-anim), us-home.js (rail, video toggles)",
+        "dead": [
+          "rail next click (no sampled change on live)",
+          "video toggle click (no sampled change on live)",
+          "story/grid tile hover (no diff)",
+          "loader spinners in the flyout (container-rotate, left/right-spin)"
+        ],
+        "compare": "stardust/replica/motion/us-home-compare.json — 10 parity; class-name misses are implementation names; l_fadeInUp 26 live / 18 build",
+        "pixelAfterMotion": "1440 aligned 0.56%, 360 4.98% (stitch-shot + pixel-compare vs the frozen reference after the motion pass)"
+      }
+    }
+  },
+  "siblings": {}
+}

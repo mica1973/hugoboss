@@ -1,0 +1,178 @@
+{
+  "containerMaxWidth": "1440px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1440,
+      "via": "max-width",
+      "selector": "div > div.dchfullbleedgridteaser.dchmaincontainer > section.dch-component.theme-boss > div",
+      "pages": [
+        "https://www.hugoboss.com/us/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1025,
+      "via": "fixed",
+      "selector": "div.bx-slab > div.bx-align > div.bx-creative > div.bx-wrap",
+      "pages": [
+        "https://www.hugoboss.com/us/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 949,
+      "via": "other",
+      "selector": "div.dch-textbox-item.dch-core-color--inherit > div.dch-textbox-item__copy.dch-core__font__copy > span.dch-textbox-item__copy-content > p",
+      "pages": [
+        "https://www.hugoboss.com/us/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 732,
+      "via": "fixed",
+      "selector": "section.dch-component.theme-boss > div > div.fullbleed-mode.gap-mode > div",
+      "pages": [
+        "https://www.hugoboss.com/us/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 708,
+      "via": "fixed",
+      "selector": "div > section.theme-boss.dch-fullbleed-grid-teaser-item > div > div.dch-core--invert",
+      "pages": [
+        "https://www.hugoboss.com/us/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 420,
+      "via": "max-width",
+      "selector": "#wrapper > div.js-notificationElement.notification",
+      "pages": [
+        "https://www.hugoboss.com/de/herren-anzuege_grau/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 350,
+      "via": "max-width",
+      "selector": "#swiper-wrapper-53f8bcce36cfcbf1 > div.swiper-slide.swiper-slide-active",
+      "pages": [
+        "https://www.hugoboss.com/us/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 326,
+      "via": "fixed",
+      "selector": "#skiplinkslidernavigation > a",
+      "pages": [
+        "https://www.hugoboss.com/de/herren-anzuege_grau/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 254,
+      "via": "fixed",
+      "selector": "div > div.welcomeNotification__wrapper > div > div.welcomeNotification__info-text.font--label2",
+      "pages": [
+        "https://www.hugoboss.com/de/herren-anzuege_grau/"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.hugoboss.com/us/home",
+      "section": 0,
+      "selector": "body.body.en_US > div.bxc.bx-base",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/us/home",
+      "section": 1,
+      "selector": "#usntA42Toggle",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/us/home",
+      "section": 2,
+      "selector": "#wrapper",
+      "px": 1440
+    },
+    {
+      "url": "https://www.hugoboss.com/us/home",
+      "section": 3,
+      "selector": "body.body.en_US > div.bxc.bx-base",
+      "px": 1025
+    },
+    {
+      "url": "https://www.hugoboss.com/us/home",
+      "section": 4,
+      "selector": "body.body.en_US > div.bxc.bx-base",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 0,
+      "selector": "#wrapper > div.header-content-wrapper",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 1,
+      "selector": "#wrapper > header.main-header__wrapper.js-main-header",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 2,
+      "selector": "#wrapper > div.main-header__backdrop.js-main-header__backdrop",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 3,
+      "selector": "#main",
+      "px": 326
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 4,
+      "selector": "#verbolia-linking",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 5,
+      "selector": "#footer",
+      "px": null
+    },
+    {
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "section": 6,
+      "selector": "#wrapper > div.js-notificationElement.notification",
+      "px": 420
+    }
+  ],
+  "capRegister": [
+    "contentMaxWidth differs between archetypes: 1440 (https://www.hugoboss.com/us/home), 420 (https://www.hugoboss.com/de/herren-anzuege_grau/) — decide per template in the inconsistency register",
+    "module cap 1440px on a single section (div > div.dchfullbleedgridteaser.dchmaincontainer > section.dch-component.theme-boss > div, https://www.hugoboss.com/us/home) — intent or mistake? register it",
+    "module cap 1025px on a single section (div.bx-slab > div.bx-align > div.bx-creative > div.bx-wrap, https://www.hugoboss.com/us/home) — intent or mistake? register it",
+    "module cap 420px on a single section (#wrapper > div.js-notificationElement.notification, https://www.hugoboss.com/de/herren-anzuege_grau/) — intent or mistake? register it",
+    "module cap 326px on a single section (#skiplinkslidernavigation > a, https://www.hugoboss.com/de/herren-anzuege_grau/) — intent or mistake? register it"
+  ],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T01:35:36.205Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.hugoboss.com/us/home",
+      "https://www.hugoboss.com/de/herren-anzuege_grau/"
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "live": "stardust/replica/motion/us-home-live.json",
+  "build": "stardust/replica/motion/us-home-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 26,
+  "counts": {
+    "behaviors": 44,
+    "parity": 10,
+    "missing": 25,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 4,
+    "advisory": 4
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 0px, restore on first upward sample, 250ms",
+      "line": "motion header scroll-morph: parity (Δheight 0px, restore on first upward sample, 250ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".dch-stories-teaser-row__slider-arrow.dch-slick-arrow--next → .hb-stories__arrow--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .dch-stories-teaser-row__slider-arrow.dch-slick-arrow--next → .hb-stories__arrow--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".dch-video-item__play → .hb-video-toggle",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .dch-video-item__play → .hb-video-toggle: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".dch-stories-teaser-row-item → .hb-stories__item",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .dch-stories-teaser-row-item → .hb-stories__item: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".dch-fullbleed-grid-teaser-item → .hb-gridteaser__cell",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .dch-fullbleed-grid-teaser-item → .hb-gridteaser__cell: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".main-header__nav-link → .hb-nav__link",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .main-header__nav-link → .hb-nav__link: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "container-rotate",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance container-rotate: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fill-unfill-rotate",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance fill-unfill-rotate: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "l_fadeInUp",
+      "state": "tolerance",
+      "deltas": [
+        "fired-element count live 26, build 18"
+      ],
+      "line": "motion entrance l_fadeInUp: fired-element count live 26, build 18"
+    },
+    {
+      "cls": "entrance",
+      "name": "left-spin",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance left-spin: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "right-spin",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance right-spin: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "backdrop-filter",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 250ms",
+      "line": "motion transition backdrop-filter: parity (1 event(s) on live, 1 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 250ms",
+      "line": "motion transition background-color: parity (1 event(s) on live, 1 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "7 event(s) on live, 7 on build, 300ms",
+      "line": "motion transition transform: parity (7 event(s) on live, 7 on build, 300ms)"
+    },
+    {
+      "cls": "class",
+      "name": "as-view-tracked",
+      "state": "missing",
+      "note": "trigger class added 12× on live, never on build",
+      "line": "motion class as-view-tracked: MISSING on build (trigger class added 12× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "dch-link-item-hover",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class dch-link-item-hover: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "dch-pointer-events",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class dch-pointer-events: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "flyout-nav__fourth-level--active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class flyout-nav__fourth-level--active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "flyout-nav__third-level-item--active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class flyout-nav__third-level-item--active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "js-dch-video-playing",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class js-dch-video-playing: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "js-dch-video-started",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class js-dch-video-started: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "l_animated-500",
+      "state": "parity",
+      "note": "added 26× on live, 15× on build",
+      "line": "motion class l_animated-500: parity (added 26× on live, 15× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "l_fadeInUp",
+      "state": "parity",
+      "note": "added 26× on live, 18× on build",
+      "line": "motion class l_fadeInUp: parity (added 26× on live, 18× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__backdrop--active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class main-header__backdrop--active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__nav-flyout--show",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class main-header__nav-flyout--show: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__nav-item--active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class main-header__nav-item--active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__nav-link--hovered",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class main-header__nav-link--hovered: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__wrapper--active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class main-header__wrapper--active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "main-header__wrapper--down",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class main-header__wrapper--down: parity (added 3× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-active",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class swiper-slide-active: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-next",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class swiper-slide-next: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-prev",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class swiper-slide-prev: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "vjs-has-started",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class vjs-has-started: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "vjs-paused",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class vjs-paused: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "vjs-playing",
+      "state": "missing",
+      "note": "trigger class added 12× on live, never on build",
+      "line": "motion class vjs-playing: MISSING on build (trigger class added 12× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "vjs-seeking",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class vjs-seeking: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "vjs-user-inactive",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class vjs-user-inactive: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "vjs-waiting",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class vjs-waiting: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-paused",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-paused: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "l_animated-1000",
+      "state": "advisory",
+      "note": "added 3× on build, never on live — check it drives no invented behavior",
+      "line": "motion class l_animated-1000: extra on build — advisory (added 3× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "media",
+      "name": "video#1 8555194f-5927-4ffd-8da4-e648231a76a9",
+      "state": "parity",
+      "note": "live playing, build playing",
+      "line": "motion media video#1 8555194f-5927-4ffd-8da4-e648231a76a9: parity (live playing, build playing)"
+    },
+    {
+      "cls": "media",
+      "name": "video#2 ca8a5853-1a35-425b-9efd-0d409f500d06",
+      "state": "parity",
+      "note": "paused on both",
+      "line": "motion media video#2 ca8a5853-1a35-425b-9efd-0d409f500d06: parity (paused on both)"
+    }
+  ]
+}

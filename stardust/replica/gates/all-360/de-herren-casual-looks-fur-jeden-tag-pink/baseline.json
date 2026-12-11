@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:49:32.114Z",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_pink/",
+  "width": 360,
+  "vh": 900,
+  "height": 3104,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 25,
+    "intervals": 14,
+    "chains": 11,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3104,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3104,
+    3104
+  ],
+  "noiseFloor": 0.17,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 76,
+      "pct": 11.2
+    }
+  ],
+  "variableShare": 2.45,
+  "maskArg": "812:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:49:59.145Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

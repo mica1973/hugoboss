@@ -1,0 +1,1498 @@
+{
+  "slug": "de-herren-anzuege-beige",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "de-herren-anzuege-grau",
+  "modules": [
+    "plp-header",
+    "category-teaser-slider",
+    "product-grid",
+    "popular-styles",
+    "discover-more",
+    "seo-text"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hb-plp__results",
+    "hb-reco",
+    "hb-reco"
+  ],
+  "canonShas": {
+    "header": "870d4d932907",
+    "footer": "538290d552cc",
+    "css": "101f458627c9"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "gate-residual",
+      "rounds": 2,
+      "cause": "capture gap: BELIEBTESTE STYLES rail had 0 items at capture; origin serves ~5 session items (Δh 538 @1440, 308 @360)",
+      "fix": "recapture with the rail hydrated, or a sized empty-rail state in popular-styles (frozen block)",
+      "flaggedFor": "main"
+    }
+  ],
+  "metadata": {
+    "title": "HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual",
+    "description": "Elegante Herrenanzüge für jeden Anlass. Entdecken Sie das exklusive Sortiment im HUGO BOSS Online Shop! Kostenlose Retoure.",
+    "canonical": "https://www.hugoboss.com/de/herren-anzuege_beige/",
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "HUGO BOSS | Elegante Herrenanzüge | Business &amp; Casual",
+    "description": "Elegante Herrenanzüge für jeden Anlass. Entdecken Sie das exklusive Sortiment im HUGO BOSS Online Shop! Kostenlose Retoure.",
+    "url": "https://www.hugoboss.com/de/herren-anzuege_beige/"
+  },
+  "migratedAt": "2026-12-09T05:42:45Z",
+  "designSha": "63258deb72ad",
+  "migrationJsonSha": "7e5ab9452201",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9bbc6dcf2405",
+  "sourceProposedSha": "2f094761cbac",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-herren-anzuege-grau",
+  "archetypeSha": "61104dc7c84c",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "listing-c content-check: capture h1/h2/h3 all present in content file except an empty unhydrated BELIEBTESTE STYLES rail head (encoder drops empty rail, deviation logged); product tiles+rail rows = migrated input count; .work/rollout/listing-c/content-check.mjs"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "BELIEBTESTE STYLES rail head (0 items hydrated at capture)",
+      "target": "omitted",
+      "reason": "empty recommendation rail: service-hydrated, capture holds no items; encoder authors captured items only"
+    },
+    {
+      "kind": "restore",
+      "source": "BELIEBTESTE STYLES rail head, 0 items hydrated at capture",
+      "target": "head + empty popular-styles block (labels row only)",
+      "reason": "supersedes the 'omitted' entry: the captured heading is authored; items stay service-hydrated (session-variable region)"
+    }
+  ],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.hugoboss.com/de/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/#extendedreturnpolicy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/member-early-access/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugo-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/beckham-x-boss-campaign/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herrenmode-neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-alle-neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-by-beckham/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-boss-x-steiff/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-abendgarderobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-winter-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-alle-kategorien/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-jacken-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-strickwaren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sakkos/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-hemden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-hosen-shorts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-poloshirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-t-shirts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/men-sweats/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-jogginganzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-unterwaesche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/kleidung/nachtwaesche-loungewear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-bademode/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-big-tall/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-capsule-wardrobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-business-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-casual-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-loafers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-stiefel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-slides/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-taschen-reisegepaeck/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-uhren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-guertel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-muetzen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/duefte-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-manschettenknoepfe-krawattennadeln/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-socken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-manschettenknoepfe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-brillen-sonnenbrillen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-krawatten-fliegen-einstecktuecher/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-geldboersen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-schals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-handschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-schreibinstrumente/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-home-lifestyle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-hunde-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-boss-australian-open/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-tennis-und-padel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-sportkleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-golfkleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/sport/outdoor-bekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/sport/reitbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/schwimmen-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-zone/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugo-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/neuheiten-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-alle-neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-boss-x-steiff/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/highlights/outfit-inspiration/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-damen-abendgarderobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-winter-outfits/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-kleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-pullover-strickjacken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-kleider/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-jacken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-maentel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-hosenanzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-blazer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-blusen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-hosen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-jeans/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-rocke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hb-damen-t-shirts-tops/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sweats-hoodies/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-jogginganzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-loungewear/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-unterwaesche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-bademode/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-zweiteiler/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-capsule-wardrobe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-casual-looks-fur-jeden-tag/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damenschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-boots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-pumps/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-flache-schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-taschen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-uhren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schmuck/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/duefte-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-guertel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-huete-muetzen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-socken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-brillen-sonnenbrillen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/accessoires/caps/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-geldboersen-schluesselanhaenger/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schreibinstrumente/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-home-lifestyle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-hunde-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sportbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-boss-australian-open/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-sportkleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/damen/sport/reitbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/damen-schwimmen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-baby/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-kleinkinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-grossen-102-174/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungen-oberteile/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hosen-fur-jungen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/babymode-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kleinkindermode-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/oberteile-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchen-hosen-roecke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchen-shuche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kinder-accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/accessoires-fuer-kinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/baby-accessories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermuetzen-schals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-strickwaren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-uhren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-accessoires/?prefn1=hbRpg&prefv1=M%C3%BCtzen%7CCaps%7CHandschuhe%7CSchals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-geschenksets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-herren-unter-150/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-damen-alle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenke-damen-unter-150/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/kindermode-jungen-maedchen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/jungenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/maedchenbekleidung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/accessoires-fuer-kinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/?prefn1=hbRpg&prefv1=Handt%C3%BCcher%20und%20Badematten&prefn2=hbRpg&prefv2=Badem%C3%A4ntel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/home--und-lifestyle-geschenke/?prefn1=hbRpg&prefv1=Lifestyle&prefn2=hbRpg&prefv2=Schreibinstrumente",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/geschenke/geschenke-fuer-hunde/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/entdecken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/entdecken/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-mix-match/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#occasion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-anzugformen-dresscodes/#business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/#performance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-guides/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-herren-made-to-measure/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-mix-match/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-specials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-porsche/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-kampagne/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-performance/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/boss-zone/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-duefte-inspirationen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-pflegeleitfaden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/inspirationen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/inspirationen/styleinspotlight/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/alle-marken/herren/highlights/member-only-styles/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hb-porsche-x-boss-signature-edition/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-brandlines-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/boss-brandlines-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Login-Logout",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/stores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/selectcountry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/cart",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account?requestSource=backlink",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wishlist",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/cart",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/search",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-alle-kategorien/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-mix-match/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-business-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-hochzeitsanzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-smokings/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-dreiteiler/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/alle-marken/herren/kleidung/anzuege/boss-one/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren-performance-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/herren-anzuege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_347.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_459.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_347.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_459.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_347.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-zweiteiler-aus-melierter-stretch-schurwolle/hbeu50567234_459.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_075.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_254.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_450.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_075.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_254.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_450.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_255.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-schurwolle/hbeu50569802_450.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zweiteiler-aus-schurwolle/hbeu50576813_264.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zweiteiler-aus-schurwolle/hbeu50576813_264.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zweiteiler-aus-schurwolle/hbeu50576813_264.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zweiteiler-aus-schurwolle/hbeu50576813_264.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zweiteiler-aus-schurwolle/hbeu50576813_264.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-anzug-aus-italienischem-kaschmir-mit-mikromuster/hbeu50570731_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-anzug-aus-italienischem-kaschmir-mit-mikromuster/hbeu50570731_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-anzug-aus-italienischem-kaschmir-mit-mikromuster/hbeu50570731_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-anzug-aus-italienischem-kaschmir-mit-mikromuster/hbeu50570731_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-anzug-aus-italienischem-kaschmir-mit-mikromuster/hbeu50570731_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-karierter-italienischer-wolle/hbeu50571677_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-karierter-italienischer-wolle/hbeu50571677_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-karierter-italienischer-wolle/hbeu50571677_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-karierter-italienischer-wolle/hbeu50571677_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-karierter-italienischer-wolle/hbeu50571677_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-woll-mix-mit-seide/hbeu50567315_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-woll-mix-mit-seide/hbeu50567315_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-woll-mix-mit-seide/hbeu50567315_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-woll-mix-mit-seide/hbeu50567315_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-woll-mix-mit-seide/hbeu50567315_275.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_928.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_928.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_223.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_388.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_603.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_903.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_928.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_223.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_388.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_603.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_903.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_928.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_928.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_223.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/slim-fit-zweiteiler-aus-stretch-woll-mix/hbeu50567894_388.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-anzug-aus-pflegeleichtem-gewebe/hbeu50571072_250.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-anzug-aus-pflegeleichtem-gewebe/hbeu50571072_250.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-anzug-aus-pflegeleichtem-gewebe/hbeu50571072_250.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-anzug-aus-pflegeleichtem-gewebe/hbeu50571072_250.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/regular-fit-anzug-aus-pflegeleichtem-gewebe/hbeu50571072_250.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/business-taschen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/casual-chinos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/herrenanzuge-in-grossen-grossen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/business-einstecktucher",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/business-etuikleider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/casual-fit-hemden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/boss-caps-zed",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/hosen-von-boss-fur-herren",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/boss-orange-steppjacken",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/v/business-pullover-fur-herren",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/hugoboss-xp/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/app/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/app/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/stores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/bestellstatus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/#Returnpolicy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/#Shipping",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/omnichannel-service/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/gift-card/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/black-friday-event/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/omnichannel-service/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/on/demandware.store/Sites-DE-Site/de_DE/Withdrawal-Start",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/consumer-rights/consumer-rights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/faq-help/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/imprint/about-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/privacy-statement/privacy-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/accessibility-statement/accessibility-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/privacy-statement-experience/privacy-statement-experience.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/privacy-statement-newsletter/privacy-statement-newsletter.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/terms-and-conditions/terms-conditions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/about-hugo-boss/terms-and-conditions-experience/terms-conditions-experience.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/header-and-footer/terms-of-use/terms-of-use.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hugoboss.com/de/app/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/herren-anzuege_beige/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/herren-anzuege_beige/_meta.json",
+  "driverVersion": "1"
+}

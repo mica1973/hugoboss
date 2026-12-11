@@ -1,0 +1,47 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-beige",
+ "at": "2026-12-09T15:20:26.927Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 9,
+  "offPage": 27,
+  "textNodes": 93,
+  "controls": 122,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 9,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit zweiteiler aus schurwolle",
+   "cutMin": 23,
+   "cutMax": 230
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 10,
+   "offPage": 20,
+   "textNodes": 95,
+   "controls": 111,
+   "total": 0
+  }
+ }
+}

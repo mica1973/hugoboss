@@ -1,0 +1,279 @@
+/* popular-styles — values lifted from stardust/prototypes/de-herren-anzuege-grau.css
+   (.hb-reco / .hb-rail). Mobile first; desktop at 1280px (source breakpoint). */
+
+/* the section is its own block formatting context: the rail head's top margin never collapses
+   with the pagination's bottom margin above it (the source's .hb-reco is display: flow-root) */
+.popular-styles-container {
+  display: flow-root;
+}
+
+/* rail head: default content before the block, styled in place */
+.popular-styles-container .default-content-wrapper h3 {
+  position: relative;
+  margin: 56px 0 24px;
+  padding: 0 132px 0 16px;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.popular-styles {
+  position: relative;
+  margin: 0 0 0 16px;
+}
+
+.popular-styles .hb-rail-viewport {
+  overflow: auto hidden;
+  scrollbar-width: none;
+}
+
+.popular-styles .hb-rail-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.popular-styles .hb-rail-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.popular-styles .hb-rail-item {
+  flex: 0 0 156px;
+  width: 156px;
+  margin: 0 16px 0 0;
+}
+
+.popular-styles .hb-rail-btn {
+  position: absolute;
+  top: -64px;
+  z-index: 501;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--hb-black);
+}
+
+.popular-styles .hb-rail-btn[disabled] {
+  opacity: 0.2;
+  cursor: default;
+}
+
+.popular-styles .hb-rail-btn-prev {
+  right: 72px;
+}
+
+.popular-styles .hb-rail-btn-next {
+  right: 16px;
+}
+
+.popular-styles .hb-rail-btn svg {
+  width: 12px;
+  height: 20px;
+  border-radius: 50%;
+  transform: translate(1px);
+  fill: var(--hb-white);
+}
+
+.popular-styles .hb-rail-btn-prev svg {
+  transform: scaleX(-1) translate(1px);
+}
+
+/* tile */
+.popular-styles .hb-tile {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+
+.popular-styles .hb-tile-media {
+  position: relative;
+  overflow: hidden;
+}
+
+.popular-styles .hb-tile-gallery {
+  display: block;
+}
+
+.popular-styles .hb-tile-slides {
+  display: flex;
+}
+
+.popular-styles .hb-tile-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  aspect-ratio: 0.66;
+}
+
+.popular-styles .hb-tile-slide img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 0.66;
+  object-fit: cover;
+  background: #ebebeb;
+}
+
+.popular-styles .hb-tile-wish {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 100;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #eee;
+  border-radius: 50%;
+  background: var(--hb-white);
+}
+
+.popular-styles .hb-tile-wish svg {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 14px;
+  height: 14px;
+  fill: var(--hb-black);
+  transition: opacity 0.2s ease;
+}
+
+.popular-styles .hb-tile-wish .is-on,
+.popular-styles .hb-tile-wish[aria-pressed="true"] .is-off {
+  opacity: 0;
+}
+
+.popular-styles .hb-tile-wish[aria-pressed="true"] .is-on {
+  opacity: 1;
+}
+
+.popular-styles .hb-tile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-styles .hb-tile-title a {
+  display: block;
+  max-width: 100%;
+  margin: 0 0 2px;
+  padding: 12px 0 0;
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.popular-styles .hb-tile-price {
+  display: flex;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 15px;
+}
+
+.popular-styles .hb-tile-vat {
+  display: none;
+}
+
+.popular-styles .hb-tile-brand {
+  display: flex;
+  align-items: center;
+  min-height: 15px;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 15px;
+}
+
+.popular-styles .hb-tile-brand p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.popular-styles .hb-tile-brand em {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.popular-styles .hb-tile-logo {
+  flex-shrink: 0;
+  width: 32px;
+  height: 9px;
+  margin-right: 6px;
+  transform: translateY(1px);
+  fill: var(--hb-black);
+}
+
+.popular-styles .hb-tile-logo.is-orange {
+  fill: #eb6608;
+}
+
+@media (width >= 1280px) {
+  .popular-styles-container {
+    padding: 0 96px;
+  }
+
+  .popular-styles-container .default-content-wrapper h3 {
+    margin: 96px 0 32px;
+    padding: 0 132px 0 0;
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  /* the track runs out to the viewport edge, as on live (the fifth tile shows its first 80px) */
+  .popular-styles {
+    margin: 0 -96px 0 0;
+  }
+
+  .popular-styles .hb-rail-item {
+    flex-basis: 300px;
+    width: 300px;
+  }
+
+  .popular-styles .hb-rail-btn {
+    top: -72px;
+  }
+
+  .popular-styles .hb-rail-btn-prev {
+    right: 152px;
+  }
+
+  .popular-styles .hb-rail-btn-next {
+    right: 96px;
+  }
+
+  .popular-styles .hb-tile-wish {
+    top: 13px;
+    right: 13px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .popular-styles .hb-tile-wish svg {
+    top: 7px;
+    left: 7px;
+    width: 16px;
+    height: 16px;
+  }
+
+  .popular-styles .hb-tile-title a {
+    padding-top: 16px;
+    font-size: 14px;
+    line-height: 17.5px;
+  }
+
+  .popular-styles .hb-tile-price,
+  .popular-styles .hb-tile-brand {
+    font-size: 14px;
+    line-height: 17.5px;
+  }
+
+  .popular-styles .hb-tile-logo {
+    width: 34px;
+    height: 10px;
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-09T03:49:21.594Z",
+          "verdict": "fail",
+          "kind": "first",
+          "overflow": true
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-09T03:55:24.334Z",
+          "verdict": "fail",
+          "kind": "fix",
+          "overflow": true
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-09T04:08:19.634Z",
+          "verdict": "fail",
+          "kind": "fix",
+          "overflow": true
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-09T04:10:07.236Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (1440 aligned 0.58%, 360 4.98%), Δh ≤1, clipped 0, overflow ok, units PASS, cap-probe PASS; residual nothing-lost 🟡 are the Scene7 viewer's runtime state (time readout, Play/Pause and audio-menu labels vary per live load) and 2px footer list offsets",
+          "at": "2026-12-09T04:13:23.872Z",
+          "counted": 4
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-09T05-23-31-745Z",
+          "at": "2026-12-09T05:25:06.764Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-09T05-28-53-574Z",
+          "at": "2026-12-09T05:30:29.415Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-09T08-04-09-123Z",
+          "at": "2026-12-09T08:11:15.984Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

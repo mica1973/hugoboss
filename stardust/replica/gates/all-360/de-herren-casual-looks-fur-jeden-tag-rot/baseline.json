@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T14:50:56.708Z",
+  "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_rot/",
+  "width": 360,
+  "vh": 900,
+  "height": 3860,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 11,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 29,
+    "intervals": 16,
+    "chains": 13,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3860,
+    "pct": 0.15,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3860,
+    3860
+  ],
+  "noiseFloor": 0.15,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 812,
+      "h": 76,
+      "pct": 12.5
+    }
+  ],
+  "variableShare": 1.97,
+  "maskArg": "812:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T14:51:26.933Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

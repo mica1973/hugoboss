@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T12:28:08.515Z",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_silber/",
+  "width": 1440,
+  "vh": 900,
+  "height": 3485,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 27,
+    "intervals": 15,
+    "chains": 12,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3485,
+    "pct": 0.07,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3485,
+    3485
+  ],
+  "noiseFloor": 0.07,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 2012,
+      "h": 116,
+      "pct": 4.1
+    }
+  ],
+  "variableShare": 3.33,
+  "maskArg": "2012:116",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T12:28:34.888Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

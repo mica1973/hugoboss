@@ -1,0 +1,249 @@
+/*
+ * top-categories — the inverted stories rail (black band, centred 30px head, black labels),
+ * lifted from stardust/prototypes/us-home.css (stories_teaser_row.css on hugoboss.com/us/home).
+ * The authored head runs at 30px at every width (an inline size on live).
+ */
+
+.top-categories {
+  --story-space: 18px;
+  --story-spv: 1.3;
+  --story-pad: 18px;
+
+  position: relative;
+  background: #000;
+  width: 100%;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.top-categories .rail-head {
+  position: relative;
+  top: 45px;
+  display: flow-root;
+  padding: 0 130px 3px var(--story-pad);
+  color: #fff;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 40px;
+  text-align: center;
+  text-transform: none;
+}
+
+.top-categories .rail-head :is(h1, h2, h3, h4, h5, h6, p) {
+  display: block;
+  margin: 0;
+  font: inherit;
+  font-size: 30px;
+  color: inherit;
+}
+
+.top-categories .rail-wrapper {
+  position: relative;
+  top: -10px;
+  padding: 80px 0 20px;
+}
+
+.top-categories .rail-buttons {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 2;
+  display: flex;
+  gap: 16px;
+}
+
+.top-categories .rail-arrow {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.top-categories .rail-arrow-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 10px 8px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #000;
+}
+
+.top-categories .rail-arrow:disabled {
+  cursor: default;
+}
+
+.top-categories .rail-arrow:disabled .rail-arrow-icon {
+  background: #c7c7c7;
+}
+
+.top-categories .rail-arrow:not(:disabled):hover .rail-arrow-icon {
+  background: #6f6f6f;
+}
+
+.top-categories .rail-arrow svg {
+  width: 6px;
+  height: 12px;
+  fill: #fff;
+}
+
+.top-categories .rail-arrow-prev svg {
+  transform: rotate(180deg);
+}
+
+.top-categories .rail-track {
+  display: flex;
+  gap: var(--story-space);
+  margin: 0;
+  padding: 0 0 0 var(--story-pad);
+  list-style: none;
+  transition: transform 0.3s ease;
+}
+
+.top-categories .rail-item {
+  position: relative;
+  flex: 0 0 min(350px, calc((100% + var(--story-pad) - (var(--story-spv) - 1) * var(--story-space)) / var(--story-spv)));
+  max-width: 350px;
+}
+
+.top-categories .rail-story {
+  position: relative;
+  display: block;
+  aspect-ratio: 350 / 585;
+  color: #000;
+}
+
+.top-categories .rail-media,
+.top-categories .rail-pic,
+.top-categories .rail-pic picture,
+.top-categories .rail-pic img,
+.top-categories .rail-video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.top-categories .rail-video {
+  z-index: 1;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.top-categories .rail-toggle {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 4;
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.top-categories .rail-play {
+  position: absolute;
+  inset: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.top-categories .rail-play svg {
+  width: 40px;
+  height: 40px;
+}
+
+.top-categories .rail-toggle .is-play,
+.top-categories .rail-toggle.is-paused .is-pause {
+  display: none;
+}
+
+.top-categories .rail-toggle.is-paused .is-play {
+  display: block;
+}
+
+.top-categories .rail-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  padding: 32px;
+  text-align: left;
+  pointer-events: none;
+}
+
+.top-categories .rail-hit {
+  z-index: 3;
+  pointer-events: auto;
+}
+
+.top-categories .rail-copy {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.top-categories .rail-copy :is(p, h3) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+@media (width >= 376px) {
+  .top-categories {
+    --story-spv: 1.7;
+  }
+}
+
+@media (width >= 600px) {
+  .top-categories {
+    --story-spv: 2.2;
+  }
+}
+
+@media (width >= 768px) {
+  .top-categories {
+    --story-spv: 2.6;
+  }
+}
+
+@media (width >= 1024px) {
+  .top-categories {
+    --story-spv: 2.8;
+  }
+}
+
+@media (width >= 1280px) {
+  .top-categories {
+    --story-spv: 3.5;
+    --story-pad: 96px;
+  }
+
+  .top-categories .rail-head {
+    font-size: 54px;
+    line-height: 71px;
+  }
+
+  .top-categories .rail-buttons {
+    top: 1px;
+  }
+}
+
+@media (width >= 1680px) {
+  .top-categories {
+    --story-spv: 4;
+  }
+}

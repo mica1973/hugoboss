@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-09T02:05:31.153Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-09T02:19:24.257Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-09T02:23:48.686Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "Round iter3 (--full): pixel PASS, content-diff 0 red/0 nothing-lost, visual-diff 0 flags, chrome-parity quiet, clip 0, no overflow; the only failing probe was header-contract NOT RECORDED (header-contract-iter3.txt). Contract recorded afterwards (budget-truncated); search overlay + flyout marketing cards added after the round but not re-verified with chrome-compare — logged as residual. Product order around the promo tile varies per live session (permanent residual).",
+          "at": "2026-12-09T03:08:08.616Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-09T05-26-06-637Z",
+          "at": "2026-12-09T05:27:03.923Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-09T05-29-40-913Z",
+          "at": "2026-12-09T05:30:39.417Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-09T05-32-33-959Z",
+          "at": "2026-12-09T05:33:31.496Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-09T05-37-21-756Z",
+          "at": "2026-12-09T05:38:18.853Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-09T08-04-09-123Z",
+          "at": "2026-12-09T08:10:28.472Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-09T11-05-21-917Z",
+          "at": "2026-12-09T12:13:42.052Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

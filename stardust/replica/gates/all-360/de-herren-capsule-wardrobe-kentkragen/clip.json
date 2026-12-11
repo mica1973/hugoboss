@@ -1,0 +1,57 @@
+{
+ "url": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-kentkragen",
+ "at": "2026-12-09T14:25:12.766Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 36,
+  "offPage": 49,
+  "textNodes": 192,
+  "controls": 349,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 35,
+   "clipper": "a",
+   "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+   "text": "slim-fit hemd aus stretch-baumwolle",
+   "cutMin": 2,
+   "cutMax": 230
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.plp-breadcrumbs",
+   "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+   "text": "wardrobe essentials",
+   "cutMin": 8,
+   "cutMax": 8
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 37,
+   "offPage": 42,
+   "textNodes": 194,
+   "controls": 339,
+   "total": 3
+  }
+ }
+}

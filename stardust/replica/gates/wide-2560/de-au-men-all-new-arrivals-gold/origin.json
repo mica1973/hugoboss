@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gold/",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/de-au-men-all-new-arrivals-gold",
+    "capturedAt": "2026-12-09T15:37:07.766Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/de-au-men-all-new-arrivals-gold/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T15:38:22.278Z"
+}

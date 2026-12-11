@@ -1,0 +1,84 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T04:14:27.326Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 12,
+   "offPage": 1,
+   "textNodes": 153,
+   "controls": 193,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 7,
+    "clipper": "a.hb-tile__title-link",
+    "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+    "text": "zweiteiliger slim-fit anzug aus performance-stretch-twill",
+    "cutMin": 16,
+    "cutMax": 150
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile__media",
+    "path": "article.hb-tile > div.hb-tile__gallery-wrap > div.hb-tile__media > a.hb-tile__gallery",
+    "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail__viewport",
+    "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+    "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.hb-tile__title-link",
+    "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__title > a.hb-tile__title-link",
+    "text": "maine regular-fit jeans aus dunkelblauem stretch-denim",
+    "cutMin": 300,
+    "cutMax": 300
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail__viewport",
+    "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__price > div.hb-tile__amount",
+    "text": "99,95 €",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "span.hb-tile__flag",
+    "path": "article.hb-tile > div.hb-tile__info > div.hb-tile__brand > span.hb-tile__flag",
+    "text": "| online special",
+    "cutMin": 61,
+    "cutMax": 61
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

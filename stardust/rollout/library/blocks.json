@@ -1,0 +1,40 @@
+{
+  "total": 8,
+  "limit": 8,
+  "offset": 0,
+  "data": [
+    {
+      "name": "category-teaser-slider",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/category-teaser-slider"
+    },
+    {
+      "name": "discover-more",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/discover-more"
+    },
+    {
+      "name": "highlights",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/highlights"
+    },
+    {
+      "name": "home-hero",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/home-hero"
+    },
+    {
+      "name": "plp-header",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/plp-header"
+    },
+    {
+      "name": "popular-styles",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/popular-styles"
+    },
+    {
+      "name": "product-grid",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/product-grid"
+    },
+    {
+      "name": "top-categories",
+      "path": "https://content.da.live/aemcoder/72329309/library/blocks/top-categories"
+    }
+  ],
+  ":type": "sheet"
+}

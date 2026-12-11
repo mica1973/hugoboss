@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T15:57:31.137Z",
+  "url": "https://www.hugoboss.com/us/home",
+  "width": 2560,
+  "vh": 900,
+  "height": 7547,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 30,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 13,
+    "chains": 13,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      9393.939393939394,
+      9696.969696969696,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7547,
+    "pct": 1.49,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7547,
+    7547
+  ],
+  "noiseFloor": 0.01,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 772,
+      "h": 56,
+      "pct": 1.4
+    }
+  ],
+  "variableShare": 0.74,
+  "maskArg": "772:56",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T15:58:31.875Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

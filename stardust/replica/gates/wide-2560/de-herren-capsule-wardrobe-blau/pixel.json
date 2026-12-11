@@ -1,0 +1,295 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-herren-capsule-wardrobe-blau/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-herren-capsule-wardrobe-blau/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 10926,
+    "mode": "overlap"
+  },
+  "heightDelta": 5663,
+  "differingPixels": 10949638,
+  "pct": 39.15,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-herren-capsule-wardrobe-blau/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 44.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 41.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 42.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 46.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 40.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 48.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 51.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 46.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 51.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 36.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 43.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 22.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 53.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 37.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 51.1
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 27.4
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 47.1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 38.2
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 34.9
+    },
+    {
+      "y0": 10500,
+      "y1": 10926,
+      "pct": 17.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 39.15,
+    "differingPixels": 10949638,
+    "compared": {
+      "width": 2560,
+      "height": 10926,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 44.4,
+        "unaligned": 44.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 41.5,
+        "unaligned": 41.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 42.8,
+        "unaligned": 42.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 46.2,
+        "unaligned": 46.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 40.7,
+        "unaligned": 40.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 48.3,
+        "unaligned": 48.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 51.9,
+        "unaligned": 51.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 46.7,
+        "unaligned": 46.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 31.6,
+        "unaligned": 31.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 51.9,
+        "unaligned": 51.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 36.1,
+        "unaligned": 36.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 43.8,
+        "unaligned": 43.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 22.2,
+        "unaligned": 22.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 53.2,
+        "unaligned": 53.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 37.9,
+        "unaligned": 37.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 51.1,
+        "unaligned": 51.1
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 27.4,
+        "unaligned": 27.4
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 47.1,
+        "unaligned": 47.1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 38.2,
+        "unaligned": 38.2
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 34.9,
+        "unaligned": 34.9
+      },
+      {
+        "y0": 10500,
+        "y1": 10926,
+        "pct": 17.2,
+        "unaligned": 17.2
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 59.92,
+      "steps": 1,
+      "totalShift": 5663
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 39.15% > 10%"
+}

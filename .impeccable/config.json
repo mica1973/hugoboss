@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "avertape-fallback",
+        "createdAt": "2026-12-09T04:30:09.013Z",
+        "reason": "deploy step 4 metric-matched fallback face for the AvertaPE brand font (stardust deploy skill convention)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-09T05:10:06.682Z",
+        "reason": "replica: source's own Arial for the country-selector control, measured on hugoboss.com and gated in the prototype"
+      }
+    ]
+  }
+}

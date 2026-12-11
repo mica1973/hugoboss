@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_silber/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-silber",
+    "capturedAt": "2026-12-09T11:25:31.883Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.12,
+    "variableRows": 96,
+    "maskArg": "132:96"
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-au-men-all-new-arrivals-silber/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T11:26:19.215Z"
+}

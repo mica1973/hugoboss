@@ -1,0 +1,88 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-09T08:07:47.589Z",
+  "url": "https://www.hugoboss.com/us/home",
+  "width": 1440,
+  "vh": 900,
+  "height": 6655,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 23,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 12,
+    "chains": 14,
+    "delays": [
+      2000,
+      3000,
+      3100,
+      5000,
+      8787.878787878788,
+      9090.90909090909,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6655,
+    "pct": 0.09,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6655,
+    6655
+  ],
+  "noiseFloor": 0.07,
+  "heightSpread": 0,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 4232,
+      "h": 36,
+      "pct": 0.9
+    },
+    {
+      "y": 4312,
+      "h": 136,
+      "pct": 1.5
+    },
+    {
+      "y": 4552,
+      "h": 236,
+      "pct": 1.4
+    }
+  ],
+  "variableShare": 6.13,
+  "maskArg": "4232:36,4312:136,4552:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-09T08:08:39.684Z",
+  "flags": {
+    "consent": "[data-testid=uc-accept-all-button]",
+    "dismiss": "button.bx-close-inside:visible",
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

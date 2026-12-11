@@ -1,0 +1,17 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.hugoboss.com/de/herren-anzuege_grau/ (live side from cache stardust/replica/gates/de-herren-anzuege-grau-360/chrome-live.json, probed 2026-12-09T02:02:35.431Z — delete the file to re-probe)
+  build: http://localhost:8791/de-herren-anzuege-grau-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 3/3 icons
+  region live:  header.main-header__wrapper.js-main-header — outermost <header>, box 0,62 360×56; selector #wrapper > header
+  region build: header.hb-header — outermost <header>, box 0,62 360×56; selector body > header
+  advisory     REST STATE: 13 live / 13 build text(s) inside panels not shown at rest left out (live: opacity:0 13; build: opacity:0 13) — --strict-names counts them
+
+■ footer: 2 delta(s) — 25 paired of 25/25 texts, 13/13 icons
+  region live:  footer#footer.footer__homepage[role=contentinfo] — [role=contentinfo] landmark, box 0,4727 360×1458; selector #footer
+  region build: footer#footer.hb-footer — outermost <footer>, box 0,4726 360×1458; selector #footer
+  PAIR         "Jetzt registrieren"  textDecorationLine underline → none; Δy +3px (263→266); Δh -6px (24→18)
+  PAIR         "Widerruf erklären"  Δy +5px (1016→1021)
+
+✗ 2 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

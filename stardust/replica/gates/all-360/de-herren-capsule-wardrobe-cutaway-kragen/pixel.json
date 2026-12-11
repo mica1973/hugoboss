@@ -1,0 +1,298 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-cutaway-kragen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-cutaway-kragen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4752,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 51021,
+  "pct": 3.16,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-cutaway-kragen/diff.png",
+  "masks": [
+    {
+      "yA": 172,
+      "h": 36,
+      "yB": 172
+    },
+    {
+      "yA": 2952,
+      "h": 96,
+      "yB": 2952
+    },
+    {
+      "yA": 3092,
+      "h": 136,
+      "yB": 3092
+    }
+  ],
+  "maskedRows": 268,
+  "textPct": 11.96,
+  "textBoxes": 104,
+  "textPixels": 202569,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.2
+    },
+    {
+      "y0": 4500,
+      "y1": 4752,
+      "pct": 2.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.3,
+    "differingPixels": 21063,
+    "compared": {
+      "width": 360,
+      "height": 4484,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 325,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1975,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2813,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 3,
+    "insertedRows": 1,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.9,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.4,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.1,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 7.2,
+        "unaligned": 8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 4500,
+        "y1": 4753,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-capsule-wardrobe-cutaway-kragen/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.19%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-capsule-wardrobe-cutaway-kragen",
+      "source": "https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/",
+      "masks": "74234e98afe7498f",
+      "presence": "ff2172011ef15d2f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "1558060b887971af",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "7fc5aa907da108cc",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "904dd8c113f5de62",
+      "shared code": "2bcd3c947f666156",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 2,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 10,
+          "offPage": 49,
+          "textNodes": 106,
+          "controls": 132,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 9,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "slim-fit popeline-hemd aus bügelleichtem baumwoll-mix",
+            "cutMin": 94,
+            "cutMax": 300
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.plp-breadcrumbs",
+            "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+            "text": "wardrobe essentials",
+            "cutMin": 8,
+            "cutMax": 8
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 11,
+          "offPage": 42,
+          "textNodes": 107,
+          "controls": 121,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T14:28:12.104Z"
+  }
+}

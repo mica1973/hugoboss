@@ -1,0 +1,20 @@
+{
+  "/us/home": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:26:32.601Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/us/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:22:48.895Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

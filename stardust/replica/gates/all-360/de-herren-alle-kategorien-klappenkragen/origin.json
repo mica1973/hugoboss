@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-alle-kategorien_klappenkragen/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-alle-kategorien-klappenkragen",
+    "capturedAt": "2026-12-09T13:49:56.016Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.02,
+    "variableRows": 56,
+    "maskArg": "10052:56"
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-alle-kategorien-klappenkragen/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T13:50:44.614Z"
+}

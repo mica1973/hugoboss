@@ -1,0 +1,83 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T14:25:12.836Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 2,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 2,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [
+   "#verbolia-linking=.discover-more-container",
+   ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+   ".simplepagination=.hb-pagination"
+  ],
+  "reason": "sibling of de-herren-anzuege-grau — same session-variable regions: session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 36,
+   "offPage": 49,
+   "textNodes": 192,
+   "controls": 349,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 35,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "slim-fit hemd aus stretch-baumwolle",
+    "cutMin": 2,
+    "cutMax": 230
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.plp-breadcrumbs",
+    "path": "div.plp-results > div.plp-breadcrumbs > ul > li",
+    "text": "wardrobe essentials",
+    "cutMin": 8,
+    "cutMax": 8
+   }
+  ],
+  "origin": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 37,
+   "offPage": 42,
+   "textNodes": 194,
+   "controls": 339,
+   "total": 3
+  },
+  "source": "content-presence"
+ }
+}

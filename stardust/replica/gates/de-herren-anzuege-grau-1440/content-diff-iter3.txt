@@ -1,0 +1,71 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+
+Content diff @ 1440px (profile "generic", roots: #main, header, footer)
+root "#main"
+  source: 451 text nodes — 4 headings, 11 eyebrows, 42 CTAs, 394 body; 317 img
+  build: 451 text nodes — 4 headings, 11 eyebrows, 42 CTAs, 394 body; 317 img
+  editable texts (outermost h*/p/ul/ol): source 79 / build 65
+  attributes (placeholder/aria-label/title): source 508 / build 508; icons: source 238 / build 287
+root "header"
+  source: 217 text nodes — 0 headings, 0 eyebrows, 210 CTAs, 7 body; 0 img
+  build: 217 text nodes — 0 headings, 0 eyebrows, 210 CTAs, 7 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 13 / build 13; icons: source 47 / build 47
+root "footer"
+  source: 47 text nodes — 0 headings, 2 eyebrows, 36 CTAs, 9 body; 6 img
+  build: 47 text nodes — 0 headings, 2 eyebrows, 36 CTAs, 9 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 6
+  attributes (placeholder/aria-label/title): source 36 / build 36; icons: source 25 / build 25
+
+Findings: 50 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 50
+  🟡 EDITABLE COUNT [#main]: build has 65 outermost editable element(s) vs 79 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ICON [#main]: build empty icon box (0×0) at "filter zurücksetzen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_021_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_028_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_306_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_405_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_405_SW (16×16) at "dunkelblau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576632_034_SW (26×26) at "/de/extra-slim-fit-anzug-aus-elastischem" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576632_034_SW (16×16) at "grau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50579592_024_SW (26×26) at "/de/fein-gemusterter-slim-fit-zweiteiler" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50579592_024_SW (16×16) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50584890_039_SW (26×26) at "/de/slim-fit-zweiteiler-aus-schurwolle/h" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50584890_494_SW (26×26) at "/de/slim-fit-zweiteiler-aus-schurwolle/h" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50584890_039_SW (16×16) at "grau gestreift" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50584890_494_SW (16×16) at "blau gestreift" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50540141_001_SW (26×26) at "/de/extra-slim-fit-zweiteiler-aus-woll-m" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50540141_028_SW (26×26) at "/de/extra-slim-fit-zweiteiler-aus-woll-m" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50540141_405_SW (26×26) at "/de/extra-slim-fit-zweiteiler-aus-woll-m" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50540141_028_SW (16×16) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50540141_405_SW (16×16) at "dunkelblau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50540141_001_SW (16×16) at "schwarz" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50552082_021_SW (26×26) at "/de/zweiteiliger-regular-fit-anzug-aus-s" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50552082_419_SW (26×26) at "/de/zweiteiliger-regular-fit-anzug-aus-s" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50552082_480_SW (26×26) at "/de/zweiteiliger-regular-fit-anzug-aus-s" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50552082_021_SW (16×16) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50552082_419_SW (16×16) at "blau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50552082_480_SW (16×16) at "dunkelblau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50493667_021_SW (26×26) at "/de/slim-fit-zweiteiler-aus-stretch-woll" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50493667_419_SW (26×26) at "/de/slim-fit-zweiteiler-aus-stretch-woll" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50493667_480_SW (26×26) at "/de/slim-fit-zweiteiler-aus-stretch-woll" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50493667_021_SW (16×16) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50493667_419_SW (16×16) at "blau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50493667_480_SW (16×16) at "dunkelblau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576192_001_SW (26×26) at "/de/zweiteiler-aus-schurwoll-mix/hbeu505" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576192_028_SW (26×26) at "/de/zweiteiler-aus-schurwoll-mix/hbeu505" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576192_404_SW (26×26) at "/de/zweiteiler-aus-schurwoll-mix/hbeu505" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576192_028_SW (16×16) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576192_404_SW (16×16) at "dunkelblau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50576192_001_SW (16×16) at "schwarz" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_021_SW (26×26) at "hellgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_028_SW (26×26) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_306_SW (26×26) at "dunkelgrün" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_405_SW (26×26) at "dunkelblau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_021_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_028_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_306_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_405_SW (26×26) at "/de/slim-fit-zweiteiler-aus-woll-mix/hbe" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_021_SW (16×16) at "hellgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_028_SW (16×16) at "dunkelgrau" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image hbeu50572150_306_SW (16×16) at "dunkelgrün" has no source source. Build-only icon — confirm it is intended.

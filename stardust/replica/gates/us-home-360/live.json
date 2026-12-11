@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.hugoboss.com/us/home",
+  "width": 360,
+  "at": "2026-12-09T04:00:40.029Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-09T04:00:40.029Z",
+    "height": 6279
+  }
+}

@@ -1,0 +1,3768 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-09T05:43:01Z",
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "originUrl": "https://www.hugoboss.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-09T01:02:58Z",
+    "pageCap": null,
+    "totalDiscovered": 100,
+    "crawled": 100,
+    "captureGaps": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-09T01:02:58Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "us-home",
+      "url": "https://www.hugoboss.com/us/home",
+      "title": "HUGO BOSS Official Online Shop | Menswear & Womenswear",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:05.197Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T04:15:50Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T04:19:49Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-home.json",
+      "prototypePath": "stardust/prototypes/us-home-proposed.html",
+      "migratedPath": "stardust/migrated/us/home/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-schwarz",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_schwarz/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:07.506Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_schwarz/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-blau",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_blau/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:14.582Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_blau/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-braun",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_braun/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:15.883Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_braun/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-grau",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_grau/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:23.909Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-grau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_grau/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-weiss",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_weiss/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:24.909Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_weiss/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-natur",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_natur/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:31.925Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-natur.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_natur/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-beige",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_beige/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:32.673Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_beige/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gruen",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_gruen/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:39.551Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:40:44Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:40:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_gruen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-rot",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_rot/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:40.522Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-rot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_rot/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-gemustert",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_gemustert/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:46.689Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-gemustert.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_gemustert/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-orange",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_orange/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:48.115Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-orange.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_orange/index.html"
+    },
+    {
+      "slug": "de-herren-alle-neuheiten-silber",
+      "url": "https://www.hugoboss.com/de/herren-alle-neuheiten_silber/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:53.916Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-neuheiten-silber.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-neuheiten_silber/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-schwarz",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_schwarz/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:55:56.189Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_schwarz/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-blau",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_blau/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:02.992Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_blau/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-weiss",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_weiss/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:04.336Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_weiss/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-braun",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_braun/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:11.936Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:08Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_braun/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-beige",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_beige/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:13.405Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_beige/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-natur",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_natur/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:21.508Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-natur.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_natur/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-grau",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_grau/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:22.910Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-grau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_grau/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gruen",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gruen/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:31.026Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_gruen/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-pink",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_pink/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:32.687Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-pink.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_pink/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-rot",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_rot/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:40.879Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-rot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_rot/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-silber",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_silber/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:41.854Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-silber.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_silber/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gelb",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gelb/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:50.694Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-gelb.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_gelb/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-gold",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_gold/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:56:51.733Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-gold.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_gold/index.html"
+    },
+    {
+      "slug": "de-au-men-all-new-arrivals-lila",
+      "url": "https://www.hugoboss.com/de/au-men-all-new-arrivals_lila/",
+      "title": "HUGO BOSS | Alle Neuheiten für Herren | Klassisch & Elegant",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:01.437Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-au-men-all-new-arrivals-lila.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/au-men-all-new-arrivals_lila/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-blau",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_blau/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:01.435Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_blau/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-schwarz",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_schwarz/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:10.698Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_schwarz/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-weiss",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_weiss/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:11.964Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_weiss/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-braun",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_braun/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:20.151Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_braun/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-grau",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_grau/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:21.497Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-grau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_grau/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-beige",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_beige/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:29.495Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_beige/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gruen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_gruen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:30.921Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_gruen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-natur",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_natur/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:38.479Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-natur.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_natur/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-rot",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_rot/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:39.675Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-rot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_rot/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-pink",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_pink/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:47.601Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-pink.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_pink/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-orange",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_orange/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:48.829Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-orange.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_orange/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-silber",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_silber/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:56.538Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-silber.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_silber/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gelb",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_gelb/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:57:57.844Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gelb.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_gelb/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gold",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_gold/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:05.772Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gold.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_gold/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-lila",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_lila/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:07.000Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-lila.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_lila/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-gemustert",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_gemustert/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:14.769Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-gemustert.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_gemustert/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kentkragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_kentkragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:16.158Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-kentkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_kentkragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-cutaway-kragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_cutaway-kragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:24.070Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-cutaway-kragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_cutaway-kragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-stehkragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_stehkragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:25.415Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-stehkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_stehkragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-button-down-kragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_button-down-kragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:33.768Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-button-down-kragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_button-down-kragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-spitzkragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_spitzkragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:35.166Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:41:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-spitzkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_spitzkragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kapuzenkragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_kapuzenkragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:42.901Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:41:58Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-kapuzenkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_kapuzenkragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-hemdkragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_hemdkragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:44.082Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-hemdkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_hemdkragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-klappenkragen",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_klappenkragen/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:52.337Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-klappenkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_klappenkragen/index.html"
+    },
+    {
+      "slug": "de-herren-alle-kategorien-kragenlos",
+      "url": "https://www.hugoboss.com/de/herren-alle-kategorien_kragenlos/",
+      "title": "Herrenbekleidung | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:58:53.615Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-alle-kategorien-kragenlos.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-alle-kategorien_kragenlos/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-schwarz",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_schwarz/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:01.783Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_schwarz/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-blau",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_blau/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:02.760Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_blau/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-weiss",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_weiss/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:10.569Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_weiss/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-grau",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_grau/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:11.624Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-grau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_grau/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-beige",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_beige/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:18.686Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_beige/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-braun",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_braun/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:19.300Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_braun/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-gruen",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_gruen/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:26.228Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_gruen/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-natur",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_natur/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:27.651Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-natur.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_natur/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-rot",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_rot/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:33.615Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-rot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_rot/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-silber",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_silber/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:35.023Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-silber.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_silber/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kentkragen",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_kentkragen/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:41.887Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-kentkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_kentkragen/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_cutaway-kragen/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:42.628Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-cutaway-kragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_cutaway-kragen/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-stehkragen",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_stehkragen/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:49.598Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:18Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-stehkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_stehkragen/index.html"
+    },
+    {
+      "slug": "de-herren-capsule-wardrobe-kragenlos",
+      "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_kragenlos/",
+      "title": "Wardrobe Essentials | Kleiderschrank-Essentials für Herren von HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:50.231Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-capsule-wardrobe-kragenlos.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-capsule-wardrobe_kragenlos/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_blau/",
+      "title": "Online Specials | Blau | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T00:59:58.113Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_blau/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_schwarz/",
+      "title": "Online Specials | Schwarz | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:00.208Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_schwarz/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_grau/",
+      "title": "Online Specials | Grau | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:07.508Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-grau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_grau/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gruen/",
+      "title": "Online Specials | Grün | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:09.992Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_gruen/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_beige/",
+      "title": "Online Specials | Beige | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:17.164Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_beige/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_weiss/",
+      "title": "Online Specials | Weiß | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:19.803Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_weiss/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_braun/",
+      "title": "Online Specials | Braun | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:26.184Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:28Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_braun/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_silber/",
+      "title": "Online Specials | Silber | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:27.531Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-silber.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_silber/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_natur/",
+      "title": "Online Specials | Natur | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:35.279Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-natur.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_natur/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_rot/",
+      "title": "Online Specials | Rot | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:35.918Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-rot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_rot/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_gold/",
+      "title": "Online Specials | Gold | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:42.552Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-gold.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_gold/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_orange/",
+      "title": "Online Specials | Orange | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:43.640Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-orange.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_orange/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_pink/",
+      "title": "Online Specials | Pink | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:50.256Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-pink.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_pink/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/",
+      "title": "Online Specials | Button-Down-Kragen | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:51.435Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-button-down-kragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_kentkragen/",
+      "title": "Online Specials | Kentkragen | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:00:58.591Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-kentkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_kentkragen/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/",
+      "title": "Online Specials | Cutaway-Kragen | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:00.161Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-cutaway-kragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/index.html"
+    },
+    {
+      "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+      "url": "https://www.hugoboss.com/de/herren-casual-looks-fur-jeden-tag_spitzkragen/",
+      "title": "Online Specials | Spitzkragen | HUGO BOSS",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:06.429Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-casual-looks-fur-jeden-tag-spitzkragen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_spitzkragen/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-blau",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_blau/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:08.422Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_blau/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-grau",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:15.551Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T03:09:12Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T03:09:17Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T04:19:49Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-grau.json",
+      "prototypePath": "stardust/prototypes/de-herren-anzuege-grau-proposed.html",
+      "migratedPath": "stardust/migrated/de/herren-anzuege_grau/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-braun",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_braun/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:16.743Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_braun/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-gruen",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_gruen/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:23.882Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_gruen/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-beige",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_beige/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:24.531Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_beige/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-schwarz",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_schwarz/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:31.435Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_schwarz/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-rot",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_rot/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:32.490Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-rot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_rot/index.html"
+    },
+    {
+      "slug": "de-herren-anzuege-weiss",
+      "url": "https://www.hugoboss.com/de/herren-anzuege_weiss/",
+      "title": "HUGO BOSS | Elegante Herrenanzüge | Business & Casual",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:38.966Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-anzuege-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-anzuege_weiss/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-blau",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_blau/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:40.528Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-blau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_blau/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-schwarz",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_schwarz/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:47.844Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-schwarz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_schwarz/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-braun",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_braun/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:49.028Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-braun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_braun/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-beige",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_beige/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:57.171Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-beige.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_beige/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-grau",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_grau/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:01:57.787Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-grau.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_grau/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-gruen",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_gruen/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:02:06.071Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-gruen.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_gruen/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-weiss",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_weiss/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:02:06.070Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:42:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-weiss.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_weiss/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-natur",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_natur/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:02:13.342Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:43:01Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:43:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-natur.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_natur/index.html"
+    },
+    {
+      "slug": "de-herren-mix-match-pink",
+      "url": "https://www.hugoboss.com/de/herren-mix-match_pink/",
+      "title": "HUGO BOSS | Anzug zusammenstellen | Baukasten Anzug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T01:02:14.800Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T05:43:01Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T05:43:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-herren-mix-match-pink.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/herren-mix-match_pink/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-09T05:43:01Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/us/home",
+        "outputPath": "us/home/index.html",
+        "slug": "us-home",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_schwarz/",
+        "outputPath": "de/herren-alle-neuheiten_schwarz/index.html",
+        "slug": "de-herren-alle-neuheiten-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_blau/",
+        "outputPath": "de/herren-alle-neuheiten_blau/index.html",
+        "slug": "de-herren-alle-neuheiten-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_braun/",
+        "outputPath": "de/herren-alle-neuheiten_braun/index.html",
+        "slug": "de-herren-alle-neuheiten-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_grau/",
+        "outputPath": "de/herren-alle-neuheiten_grau/index.html",
+        "slug": "de-herren-alle-neuheiten-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_weiss/",
+        "outputPath": "de/herren-alle-neuheiten_weiss/index.html",
+        "slug": "de-herren-alle-neuheiten-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_natur/",
+        "outputPath": "de/herren-alle-neuheiten_natur/index.html",
+        "slug": "de-herren-alle-neuheiten-natur",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_beige/",
+        "outputPath": "de/herren-alle-neuheiten_beige/index.html",
+        "slug": "de-herren-alle-neuheiten-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_gruen/",
+        "outputPath": "de/herren-alle-neuheiten_gruen/index.html",
+        "slug": "de-herren-alle-neuheiten-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_rot/",
+        "outputPath": "de/herren-alle-neuheiten_rot/index.html",
+        "slug": "de-herren-alle-neuheiten-rot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_gemustert/",
+        "outputPath": "de/herren-alle-neuheiten_gemustert/index.html",
+        "slug": "de-herren-alle-neuheiten-gemustert",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_orange/",
+        "outputPath": "de/herren-alle-neuheiten_orange/index.html",
+        "slug": "de-herren-alle-neuheiten-orange",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-neuheiten_silber/",
+        "outputPath": "de/herren-alle-neuheiten_silber/index.html",
+        "slug": "de-herren-alle-neuheiten-silber",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_schwarz/",
+        "outputPath": "de/au-men-all-new-arrivals_schwarz/index.html",
+        "slug": "de-au-men-all-new-arrivals-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_blau/",
+        "outputPath": "de/au-men-all-new-arrivals_blau/index.html",
+        "slug": "de-au-men-all-new-arrivals-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_weiss/",
+        "outputPath": "de/au-men-all-new-arrivals_weiss/index.html",
+        "slug": "de-au-men-all-new-arrivals-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_braun/",
+        "outputPath": "de/au-men-all-new-arrivals_braun/index.html",
+        "slug": "de-au-men-all-new-arrivals-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_beige/",
+        "outputPath": "de/au-men-all-new-arrivals_beige/index.html",
+        "slug": "de-au-men-all-new-arrivals-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_natur/",
+        "outputPath": "de/au-men-all-new-arrivals_natur/index.html",
+        "slug": "de-au-men-all-new-arrivals-natur",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_grau/",
+        "outputPath": "de/au-men-all-new-arrivals_grau/index.html",
+        "slug": "de-au-men-all-new-arrivals-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_gruen/",
+        "outputPath": "de/au-men-all-new-arrivals_gruen/index.html",
+        "slug": "de-au-men-all-new-arrivals-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_pink/",
+        "outputPath": "de/au-men-all-new-arrivals_pink/index.html",
+        "slug": "de-au-men-all-new-arrivals-pink",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_rot/",
+        "outputPath": "de/au-men-all-new-arrivals_rot/index.html",
+        "slug": "de-au-men-all-new-arrivals-rot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_silber/",
+        "outputPath": "de/au-men-all-new-arrivals_silber/index.html",
+        "slug": "de-au-men-all-new-arrivals-silber",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_gelb/",
+        "outputPath": "de/au-men-all-new-arrivals_gelb/index.html",
+        "slug": "de-au-men-all-new-arrivals-gelb",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_gold/",
+        "outputPath": "de/au-men-all-new-arrivals_gold/index.html",
+        "slug": "de-au-men-all-new-arrivals-gold",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/au-men-all-new-arrivals_lila/",
+        "outputPath": "de/au-men-all-new-arrivals_lila/index.html",
+        "slug": "de-au-men-all-new-arrivals-lila",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_blau/",
+        "outputPath": "de/herren-alle-kategorien_blau/index.html",
+        "slug": "de-herren-alle-kategorien-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_schwarz/",
+        "outputPath": "de/herren-alle-kategorien_schwarz/index.html",
+        "slug": "de-herren-alle-kategorien-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_weiss/",
+        "outputPath": "de/herren-alle-kategorien_weiss/index.html",
+        "slug": "de-herren-alle-kategorien-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_braun/",
+        "outputPath": "de/herren-alle-kategorien_braun/index.html",
+        "slug": "de-herren-alle-kategorien-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_grau/",
+        "outputPath": "de/herren-alle-kategorien_grau/index.html",
+        "slug": "de-herren-alle-kategorien-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_beige/",
+        "outputPath": "de/herren-alle-kategorien_beige/index.html",
+        "slug": "de-herren-alle-kategorien-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_gruen/",
+        "outputPath": "de/herren-alle-kategorien_gruen/index.html",
+        "slug": "de-herren-alle-kategorien-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_natur/",
+        "outputPath": "de/herren-alle-kategorien_natur/index.html",
+        "slug": "de-herren-alle-kategorien-natur",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_rot/",
+        "outputPath": "de/herren-alle-kategorien_rot/index.html",
+        "slug": "de-herren-alle-kategorien-rot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_pink/",
+        "outputPath": "de/herren-alle-kategorien_pink/index.html",
+        "slug": "de-herren-alle-kategorien-pink",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_orange/",
+        "outputPath": "de/herren-alle-kategorien_orange/index.html",
+        "slug": "de-herren-alle-kategorien-orange",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_silber/",
+        "outputPath": "de/herren-alle-kategorien_silber/index.html",
+        "slug": "de-herren-alle-kategorien-silber",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_gelb/",
+        "outputPath": "de/herren-alle-kategorien_gelb/index.html",
+        "slug": "de-herren-alle-kategorien-gelb",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_gold/",
+        "outputPath": "de/herren-alle-kategorien_gold/index.html",
+        "slug": "de-herren-alle-kategorien-gold",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_lila/",
+        "outputPath": "de/herren-alle-kategorien_lila/index.html",
+        "slug": "de-herren-alle-kategorien-lila",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_gemustert/",
+        "outputPath": "de/herren-alle-kategorien_gemustert/index.html",
+        "slug": "de-herren-alle-kategorien-gemustert",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_kentkragen/",
+        "outputPath": "de/herren-alle-kategorien_kentkragen/index.html",
+        "slug": "de-herren-alle-kategorien-kentkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_cutaway-kragen/",
+        "outputPath": "de/herren-alle-kategorien_cutaway-kragen/index.html",
+        "slug": "de-herren-alle-kategorien-cutaway-kragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_stehkragen/",
+        "outputPath": "de/herren-alle-kategorien_stehkragen/index.html",
+        "slug": "de-herren-alle-kategorien-stehkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_button-down-kragen/",
+        "outputPath": "de/herren-alle-kategorien_button-down-kragen/index.html",
+        "slug": "de-herren-alle-kategorien-button-down-kragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_spitzkragen/",
+        "outputPath": "de/herren-alle-kategorien_spitzkragen/index.html",
+        "slug": "de-herren-alle-kategorien-spitzkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_kapuzenkragen/",
+        "outputPath": "de/herren-alle-kategorien_kapuzenkragen/index.html",
+        "slug": "de-herren-alle-kategorien-kapuzenkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_hemdkragen/",
+        "outputPath": "de/herren-alle-kategorien_hemdkragen/index.html",
+        "slug": "de-herren-alle-kategorien-hemdkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_klappenkragen/",
+        "outputPath": "de/herren-alle-kategorien_klappenkragen/index.html",
+        "slug": "de-herren-alle-kategorien-klappenkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-alle-kategorien_kragenlos/",
+        "outputPath": "de/herren-alle-kategorien_kragenlos/index.html",
+        "slug": "de-herren-alle-kategorien-kragenlos",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_schwarz/",
+        "outputPath": "de/herren-capsule-wardrobe_schwarz/index.html",
+        "slug": "de-herren-capsule-wardrobe-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_blau/",
+        "outputPath": "de/herren-capsule-wardrobe_blau/index.html",
+        "slug": "de-herren-capsule-wardrobe-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_weiss/",
+        "outputPath": "de/herren-capsule-wardrobe_weiss/index.html",
+        "slug": "de-herren-capsule-wardrobe-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_grau/",
+        "outputPath": "de/herren-capsule-wardrobe_grau/index.html",
+        "slug": "de-herren-capsule-wardrobe-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_beige/",
+        "outputPath": "de/herren-capsule-wardrobe_beige/index.html",
+        "slug": "de-herren-capsule-wardrobe-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_braun/",
+        "outputPath": "de/herren-capsule-wardrobe_braun/index.html",
+        "slug": "de-herren-capsule-wardrobe-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_gruen/",
+        "outputPath": "de/herren-capsule-wardrobe_gruen/index.html",
+        "slug": "de-herren-capsule-wardrobe-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_natur/",
+        "outputPath": "de/herren-capsule-wardrobe_natur/index.html",
+        "slug": "de-herren-capsule-wardrobe-natur",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_rot/",
+        "outputPath": "de/herren-capsule-wardrobe_rot/index.html",
+        "slug": "de-herren-capsule-wardrobe-rot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_silber/",
+        "outputPath": "de/herren-capsule-wardrobe_silber/index.html",
+        "slug": "de-herren-capsule-wardrobe-silber",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_kentkragen/",
+        "outputPath": "de/herren-capsule-wardrobe_kentkragen/index.html",
+        "slug": "de-herren-capsule-wardrobe-kentkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_cutaway-kragen/",
+        "outputPath": "de/herren-capsule-wardrobe_cutaway-kragen/index.html",
+        "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_stehkragen/",
+        "outputPath": "de/herren-capsule-wardrobe_stehkragen/index.html",
+        "slug": "de-herren-capsule-wardrobe-stehkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-capsule-wardrobe_kragenlos/",
+        "outputPath": "de/herren-capsule-wardrobe_kragenlos/index.html",
+        "slug": "de-herren-capsule-wardrobe-kragenlos",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_blau/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_blau/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_schwarz/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_schwarz/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_grau/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_grau/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_gruen/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_gruen/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_beige/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_beige/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_weiss/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_weiss/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_braun/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_braun/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_silber/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_silber/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_natur/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_natur/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_rot/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_rot/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_gold/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_gold/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_orange/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_orange/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_pink/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_pink/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_button-down-kragen/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_kentkragen/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_kentkragen/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-casual-looks-fur-jeden-tag_spitzkragen/",
+        "outputPath": "de/herren-casual-looks-fur-jeden-tag_spitzkragen/index.html",
+        "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_blau/",
+        "outputPath": "de/herren-anzuege_blau/index.html",
+        "slug": "de-herren-anzuege-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_grau/",
+        "outputPath": "de/herren-anzuege_grau/index.html",
+        "slug": "de-herren-anzuege-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_braun/",
+        "outputPath": "de/herren-anzuege_braun/index.html",
+        "slug": "de-herren-anzuege-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_gruen/",
+        "outputPath": "de/herren-anzuege_gruen/index.html",
+        "slug": "de-herren-anzuege-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_beige/",
+        "outputPath": "de/herren-anzuege_beige/index.html",
+        "slug": "de-herren-anzuege-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_schwarz/",
+        "outputPath": "de/herren-anzuege_schwarz/index.html",
+        "slug": "de-herren-anzuege-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_rot/",
+        "outputPath": "de/herren-anzuege_rot/index.html",
+        "slug": "de-herren-anzuege-rot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-anzuege_weiss/",
+        "outputPath": "de/herren-anzuege_weiss/index.html",
+        "slug": "de-herren-anzuege-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_blau/",
+        "outputPath": "de/herren-mix-match_blau/index.html",
+        "slug": "de-herren-mix-match-blau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_schwarz/",
+        "outputPath": "de/herren-mix-match_schwarz/index.html",
+        "slug": "de-herren-mix-match-schwarz",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_braun/",
+        "outputPath": "de/herren-mix-match_braun/index.html",
+        "slug": "de-herren-mix-match-braun",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_beige/",
+        "outputPath": "de/herren-mix-match_beige/index.html",
+        "slug": "de-herren-mix-match-beige",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_grau/",
+        "outputPath": "de/herren-mix-match_grau/index.html",
+        "slug": "de-herren-mix-match-grau",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_gruen/",
+        "outputPath": "de/herren-mix-match_gruen/index.html",
+        "slug": "de-herren-mix-match-gruen",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_weiss/",
+        "outputPath": "de/herren-mix-match_weiss/index.html",
+        "slug": "de-herren-mix-match-weiss",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_natur/",
+        "outputPath": "de/herren-mix-match_natur/index.html",
+        "slug": "de-herren-mix-match-natur",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/herren-mix-match_pink/",
+        "outputPath": "de/herren-mix-match_pink/index.html",
+        "slug": "de-herren-mix-match-pink",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 15,
+    "bundledAssets": [
+      "de-herren-anzuege-grau.css",
+      "de-herren-anzuege-grau.js",
+      "fonts/AvertaPE-Bold.woff2",
+      "fonts/AvertaPE-Extrabold.woff2",
+      "fonts/AvertaPE-Light.woff2",
+      "fonts/AvertaPE-Regular.woff2",
+      "icons.svg",
+      "payment-icons.svg",
+      "shared/base.css",
+      "shared/chrome.css",
+      "shared/chrome.js",
+      "shared/motion.css",
+      "shared/motion.js",
+      "us-home.css",
+      "us-home.js"
+    ],
+    "pages": [
+      {
+        "slug": "us-home",
+        "file": "stardust/migrated/us/home/index.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "de-herren-anzuege-grau",
+        "file": "stardust/migrated/de/herren-anzuege_grau/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-schwarz",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_schwarz/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-blau",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-braun",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_braun/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-grau",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_grau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-weiss",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_weiss/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-natur",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_natur/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-beige",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_beige/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-gruen",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_gruen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-rot",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_rot/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-gemustert",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_gemustert/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-orange",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_orange/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-neuheiten-silber",
+        "file": "stardust/migrated/de/herren-alle-neuheiten_silber/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-schwarz",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_schwarz/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-blau",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-weiss",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_weiss/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-braun",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_braun/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-beige",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_beige/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-natur",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_natur/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-grau",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_grau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-gruen",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_gruen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-pink",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_pink/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-rot",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_rot/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-silber",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_silber/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-gelb",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_gelb/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-gold",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_gold/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-au-men-all-new-arrivals-lila",
+        "file": "stardust/migrated/de/au-men-all-new-arrivals_lila/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-blau",
+        "file": "stardust/migrated/de/herren-alle-kategorien_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-schwarz",
+        "file": "stardust/migrated/de/herren-alle-kategorien_schwarz/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-weiss",
+        "file": "stardust/migrated/de/herren-alle-kategorien_weiss/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-braun",
+        "file": "stardust/migrated/de/herren-alle-kategorien_braun/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-grau",
+        "file": "stardust/migrated/de/herren-alle-kategorien_grau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-beige",
+        "file": "stardust/migrated/de/herren-alle-kategorien_beige/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-gruen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_gruen/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-alle-kategorien-natur",
+        "file": "stardust/migrated/de/herren-alle-kategorien_natur/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-rot",
+        "file": "stardust/migrated/de/herren-alle-kategorien_rot/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-pink",
+        "file": "stardust/migrated/de/herren-alle-kategorien_pink/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-orange",
+        "file": "stardust/migrated/de/herren-alle-kategorien_orange/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-silber",
+        "file": "stardust/migrated/de/herren-alle-kategorien_silber/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-gelb",
+        "file": "stardust/migrated/de/herren-alle-kategorien_gelb/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-gold",
+        "file": "stardust/migrated/de/herren-alle-kategorien_gold/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-lila",
+        "file": "stardust/migrated/de/herren-alle-kategorien_lila/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-alle-kategorien-gemustert",
+        "file": "stardust/migrated/de/herren-alle-kategorien_gemustert/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-kentkragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_kentkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-cutaway-kragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_cutaway-kragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-stehkragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_stehkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-button-down-kragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_button-down-kragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-spitzkragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_spitzkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-kapuzenkragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_kapuzenkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-hemdkragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_hemdkragen/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-alle-kategorien-klappenkragen",
+        "file": "stardust/migrated/de/herren-alle-kategorien_klappenkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-alle-kategorien-kragenlos",
+        "file": "stardust/migrated/de/herren-alle-kategorien_kragenlos/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-schwarz",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_schwarz/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-blau",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-weiss",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_weiss/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-grau",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_grau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-beige",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_beige/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-braun",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_braun/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-gruen",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_gruen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-natur",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_natur/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-rot",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_rot/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-silber",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_silber/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-kentkragen",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_kentkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-cutaway-kragen",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_cutaway-kragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-stehkragen",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_stehkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-capsule-wardrobe-kragenlos",
+        "file": "stardust/migrated/de/herren-capsule-wardrobe_kragenlos/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-blau",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-schwarz",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_schwarz/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-grau",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_grau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-gruen",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_gruen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-beige",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_beige/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-weiss",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_weiss/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-braun",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_braun/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-silber",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_silber/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-natur",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_natur/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-rot",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_rot/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-gold",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_gold/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-orange",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_orange/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-pink",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_pink/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-button-down-kragen",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_button-down-kragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-kentkragen",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_kentkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_cutaway-kragen/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-casual-looks-fur-jeden-tag-spitzkragen",
+        "file": "stardust/migrated/de/herren-casual-looks-fur-jeden-tag_spitzkragen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-blau",
+        "file": "stardust/migrated/de/herren-anzuege_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-braun",
+        "file": "stardust/migrated/de/herren-anzuege_braun/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-gruen",
+        "file": "stardust/migrated/de/herren-anzuege_gruen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-beige",
+        "file": "stardust/migrated/de/herren-anzuege_beige/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-schwarz",
+        "file": "stardust/migrated/de/herren-anzuege_schwarz/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-rot",
+        "file": "stardust/migrated/de/herren-anzuege_rot/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-anzuege-weiss",
+        "file": "stardust/migrated/de/herren-anzuege_weiss/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-mix-match-blau",
+        "file": "stardust/migrated/de/herren-mix-match_blau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-schwarz",
+        "file": "stardust/migrated/de/herren-mix-match_schwarz/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-braun",
+        "file": "stardust/migrated/de/herren-mix-match_braun/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-beige",
+        "file": "stardust/migrated/de/herren-mix-match_beige/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-grau",
+        "file": "stardust/migrated/de/herren-mix-match_grau/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-gruen",
+        "file": "stardust/migrated/de/herren-mix-match_gruen/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-weiss",
+        "file": "stardust/migrated/de/herren-mix-match_weiss/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-herren-mix-match-natur",
+        "file": "stardust/migrated/de/herren-mix-match_natur/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-herren-mix-match-pink",
+        "file": "stardust/migrated/de/herren-mix-match_pink/index.html",
+        "assetsBundled": 8
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-09T05:43:01Z",
+      "rendered": [
+        "de-herren-mix-match-natur",
+        "de-herren-mix-match-pink"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

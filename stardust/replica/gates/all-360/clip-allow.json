@@ -1,0 +1,262 @@
+{
+ "de-herren-anzuege-grau": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-capsule-wardrobe-kragenlos": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-blau": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-schwarz": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-grau": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-gruen": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-beige": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-weiss": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-braun": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-silber": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-natur": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-rot": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-gold": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-orange": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-pink": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-button-down-kragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-kentkragen": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-cutaway-kragen": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-casual-looks-fur-jeden-tag-spitzkragen": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-blau": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-braun": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-gruen": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-beige": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-schwarz": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-rot": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-anzuege-weiss": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-blau": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-schwarz": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-braun": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-beige": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-grau": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-gruen": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-weiss": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-natur": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-mix-match-pink": {
+  "max": 3,
+  "reason": "sibling of de-herren-anzuege-grau — same foundation top banner: top banner (foundation header block): the second ribbon line (Einloggen | Registrieren) is cut by the banner box at 360 exactly as on the source — origin clip-probe counts the same 3 (textClipped 1, controlClipped 2); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-beige": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-blau": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-braun": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-button-down-kragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-cutaway-kragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-gelb": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-gemustert": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-gold": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-grau": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-gruen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-hemdkragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-kapuzenkragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-kentkragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-klappenkragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-kragenlos": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-lila": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-natur": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-orange": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-pink": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-rot": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-schwarz": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-silber": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-spitzkragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-stehkragen": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-kategorien-weiss": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-neuheiten-grau": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-neuheiten-schwarz": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-alle-neuheiten-weiss": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-herren-capsule-wardrobe-grau": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ },
+ "de-au-men-all-new-arrivals-gold": {
+  "max": 4,
+  "reason": "top banner (foundation header block): the second ribbon line (Einloggen | Registrieren, member early access) is cut by the banner box at 360 as on the source — the origin clip-probe counts the same 3 on the archetype and 17 siblings in this run; the source banner rotates its ribbons per load (origin 0 when another ribbon was active), and the \"|\" separator counts as a 4th cut text on captures taken mid-rotation (de-herren-anzuege-grau, casual-looks button-down); mirrors live, not a defect of this page"
+ }
+}

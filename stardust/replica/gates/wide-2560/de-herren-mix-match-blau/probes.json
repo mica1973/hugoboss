@@ -1,0 +1,64 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T15:48:48.948Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 14,
+   "offPage": 0,
+   "textNodes": 210,
+   "controls": 351,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 11,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "regular-fit sakko aus einem gemusterten woll-mix",
+    "cutMin": 3,
+    "cutMax": 93
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "text": "",
+    "cutMin": 28,
+    "cutMax": 28
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "text": "zur wunschliste hinzufügen: zweiteiler aus schurwoll-mix",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail-viewport",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "zweiteiler aus schurwoll-mix",
+    "cutMin": 28,
+    "cutMax": 28
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

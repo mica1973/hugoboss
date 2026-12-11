@@ -1,0 +1,147 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-silber/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-silber/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3496,
+    "mode": "overlap"
+  },
+  "heightDelta": 95,
+  "differingPixels": 273426,
+  "pct": 21.73,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-silber/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 24.7,
+  "textBoxes": 71,
+  "textPixels": 143742,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 44.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 15.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 19.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 8.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 45.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3496,
+      "pct": 3.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.33,
+    "differingPixels": 81907,
+    "compared": {
+      "width": 360,
+      "height": 3592,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 118,
+        "shift": -64,
+        "cumulative": -64
+      },
+      {
+        "y": 734,
+        "shift": -32,
+        "cumulative": -96
+      },
+      {
+        "y": 1638,
+        "shift": 1,
+        "cumulative": -95
+      }
+    ],
+    "maxOffset": 96,
+    "totalShift": 97,
+    "insertedRows": 1,
+    "deletedRows": 96,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17.8,
+        "unaligned": 44.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.6,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.8,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.8,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.1,
+        "unaligned": 45.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": null
+      },
+      {
+        "y0": 3500,
+        "y1": 3591,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-alle-neuheiten-silber/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 36,
+    "totalShift": 97,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 97px total — −64px at y=118, −32px at y=734, +1px at y=1638 (bound 36px)"
+}

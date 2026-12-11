@@ -1,0 +1,315 @@
+{
+  "a": "stardust/replica/gates/all-360/de-herren-anzuege-grau/origin.png",
+  "b": "stardust/replica/gates/all-360/de-herren-anzuege-grau/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6184,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 94000,
+  "pct": 4.22,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-herren-anzuege-grau/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.65,
+  "textBoxes": 136,
+  "textPixels": 266235,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6184,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.32,
+    "differingPixels": 73848,
+    "compared": {
+      "width": 360,
+      "height": 6185,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4245,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6.1,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4,
+        "unaligned": 4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6.9,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10,
+        "unaligned": 10
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 5.6,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6185,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-herren-anzuege-grau/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 62,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau",
+    "key": {
+      "v": 3,
+      "build": "https://main--72329309--aemcoder.aem.page/de/herren-anzuege-grau",
+      "source": "https://www.hugoboss.com/de/herren-anzuege_grau/",
+      "masks": "74234e98afe7498f",
+      "presence": "e2535f2aa65c7e18",
+      "clipAllow": "88cb14d1e902bd34",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "0f2a1dafcafd792f",
+      "reference": "469597ea4115886f",
+      "archetype": "21a00d92f0b1f5c8",
+      "captures": "5cfc94a1b3fa11f7",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "354a390a5608bbce",
+      "shared code": "2bcd3c947f666156",
+      "block category-teaser-slider": "0adb2249ce5a6adf",
+      "block discover-more": "9a834b3d6661d120",
+      "block plp-header": "e26d04126a6b6fb7",
+      "block popular-styles": "20d1d7964c72efc1",
+      "block product-grid": "77c0e6d7d55cdd9f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 2,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#verbolia-linking=.discover-more-container",
+          ".recommendationwrapper.more-products-content--visible=.popular-styles-container",
+          ".simplepagination=.hb-pagination"
+        ],
+        "reason": "session-variable regions: the verbolia SEO link list rotates on the source (2 of 10 links changed since capture: Black Friday BOSS / Black Friday BOSS Slips replaced Hosen von Boss für Herren / Business Pullover für Herren); the recommendation rail order and items are served per session by the host-bound recommendation service (5 of 30 hydrated at capture). Counts compare, content stays the captured record. The pagination headline \"Du hast N von M Produkten angesehen\" carries the live catalogue count, which moves between capture and gate (de-herren-alle-kategorien-gelb: captured 3.683, live 3.682 on 2026-12-09); compared as counts.",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 17,
+          "offPage": 27,
+          "textNodes": 122,
+          "controls": 182,
+          "total": 3
+        },
+        "groups": [
+          {
+            "kind": "CONTROL CLIPPED",
+            "advisory": false,
+            "n": 2,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-links > p > a",
+            "text": "einloggen",
+            "cutMin": 3,
+            "cutMax": 3
+          },
+          {
+            "kind": "TEXT CLIPPED",
+            "advisory": false,
+            "n": 1,
+            "clipper": "div.hb-topbanner-box",
+            "path": "div.hb-topbanner-ribbon.is-active > div.hb-topbanner-text > p > strong",
+            "text": "member early access: bis zu 30 % vorteil",
+            "cutMin": 4,
+            "cutMax": 4
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 17,
+            "clipper": "a",
+            "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+            "text": "slim-fit zweiteiler aus schurwolle",
+            "cutMin": 12,
+            "cutMax": 230
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 2,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 18,
+          "offPage": 20,
+          "textNodes": 123,
+          "controls": 171,
+          "total": 3
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-09T15:21:36.099Z"
+  }
+}

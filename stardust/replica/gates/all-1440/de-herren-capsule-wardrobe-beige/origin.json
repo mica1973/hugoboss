@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-capsule-wardrobe_beige/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-beige",
+    "capturedAt": "2026-12-09T12:19:43.927Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 36,
+    "maskArg": "192:36"
+  },
+  "note": "froze stardust/replica/gates/all-1440/de-herren-capsule-wardrobe-beige/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T12:20:18.157Z"
+}

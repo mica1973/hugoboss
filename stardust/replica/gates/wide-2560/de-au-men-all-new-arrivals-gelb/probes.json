@@ -1,0 +1,64 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-09T15:29:09.058Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 22,
+   "offPage": 0,
+   "textNodes": 231,
+   "controls": 377,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 19,
+    "clipper": "a",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "lange wasserabweisende steppjacke mit verdecktem verschluss",
+    "cutMin": 10,
+    "cutMax": 162
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > a.hb-tile-gallery",
+    "text": "",
+    "cutMin": 28,
+    "cutMax": 28
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-tile-media",
+    "path": "li.hb-rail-item > article.hb-tile > div.hb-tile-media > button.hb-tile-wish",
+    "text": "zur wunschliste hinzufügen: slim-fit hemd aus stretch-baumwo",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hb-rail-viewport",
+    "path": "div.hb-tile-info > div.hb-tile-title > p > a",
+    "text": "slim-fit hemd aus stretch-baumwolle",
+    "cutMin": 28,
+    "cutMax": 28
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

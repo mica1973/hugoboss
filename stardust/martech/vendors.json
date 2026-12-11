@@ -1,0 +1,51 @@
+{
+ "pages": 2,
+ "vendors": [
+  {
+   "host": "www.hugoboss.com",
+   "pages": 2,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "app.usercentrics.eu",
+   "pages": 2,
+   "firstParty": false,
+   "role": "consent: Usercentrics",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "cdn.cquotient.com",
+   "pages": 2,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "cdn.dynamicyield.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "experimentation: A/B / personalisation",
+   "class": "A",
+   "inCsp": false
+  },
+  {
+   "host": "cdn-eu.dynamicyield.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "experimentation: A/B / personalisation",
+   "class": "A",
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "dataLayer": 2
+ },
+ "cspHosts": [
+  "*.optimizely.com"
+ ]
+}

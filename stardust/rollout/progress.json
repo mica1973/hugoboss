@@ -1,0 +1,346 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "us-home",
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "chromeParity": {
+            "us": "1 delta (header region bg)",
+            "de": "1 delta (header region bg)"
+          }
+        },
+        "1440": {
+          "chromeParity": {
+            "us": "7 deltas (2px footer list offsets carried from the gated prototype + header region bg)",
+            "de": "1 delta (header region bg)"
+          }
+        },
+        "chrome": "footer parity ✓ all four; header region background colour queued as a foundation request",
+        "shells": "/drafts/shell-us, /drafts/shell-de (preview only)"
+      },
+      "startedAt": "2026-12-09T04:22:00Z",
+      "endedAt": "2026-12-09T05:09:01Z",
+      "verdict": "foundation: chrome docs 4/4 live, shells 2 preview, blocks header+footer (EW pass), tokens check 0, lint clean, pushed 42c739b"
+    },
+    "archetype-us-home": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-09T05:09:56Z",
+      "endedAt": "2026-12-09T05:34:41Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "archetype": {
+            "pct": 5.87,
+            "dh": 0,
+            "clipped": 0,
+            "missing": 0,
+            "hidden": 0
+          }
+        },
+        "1440": {
+          "archetype": {
+            "pct": 0.75,
+            "unaligned": 2.26,
+            "dh": 1,
+            "clipped": 0,
+            "missing": 0,
+            "hidden": 0
+          }
+        }
+      },
+      "verdict": "us-home: pages 1/1 live, blocks 3, gate 1440 0.75% / 360 5.87%, requests 2"
+    },
+    "archetype-de-herren-anzuege-grau": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-09T05:09:56Z",
+      "endedAt": "2026-12-09T05:40:15Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "archetype": {
+            "pct": 2.96,
+            "dh": 1,
+            "clipped": 3,
+            "clippedAllowed": 3,
+            "missing": 0,
+            "hidden": 0
+          }
+        },
+        "1440": {
+          "archetype": {
+            "pct": 1.89,
+            "dh": 0,
+            "clipped": 0,
+            "missing": 0,
+            "hidden": 0
+          }
+        },
+        "contentDiff": "prototype vs preview 🔴172/🟡128 (media-bus renamed swatch files, static filter drawer deviation, .hb-similar root unpaired) — re-check in cluster"
+      },
+      "encoder": "stardust/deploy/encoders/listing.mjs",
+      "generator": "stardust/migrate/generators/listing-sibling.cjs",
+      "verdict": "de-herren-anzuege-grau: pages 1/1 live, blocks 5, gate 1440 1.89% / 360 2.96%, requests 1"
+    },
+    "cluster-listing-a": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 32,
+      "startedAt": "2026-12-09T05:43:19Z",
+      "endedAt": "2026-12-09T08:20:00Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "worstAll": 42.54,
+          "dhWorst": 1764
+        },
+        "1440": {
+          "worstAll": 30.69,
+          "dhWorst": 1829
+        },
+        "sample": 6,
+        "failed": [
+          "6/6 sampled (all au-men-all-new-arrivals-*, one shared 177-product origin) at both widths: unhydrated-at-capture tiles collapsed rows (~1200px) — product-grid block fix committed, reaches the gate host at push; re-gate at C-final",
+          "source drift: live rail populated (empty at capture), changed products, Ask Hugo"
+        ],
+        "pendingAllPages": 26
+      },
+      "verdict": "listing-a: pages 32/32 live, blocks 5, gate 1440 30.69% / 360 42.54%, requests 3"
+    },
+    "cluster-listing-b": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 32,
+      "startedAt": "2026-12-09T05:43:19Z",
+      "endedAt": "2026-12-09T08:05:00Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "worstAll": 15.32,
+          "dhWorst": 598
+        },
+        "1440": {
+          "worstPass": null,
+          "worstAll": 4.07,
+          "dhWorst": 869
+        },
+        "sample": 6,
+        "failed": [
+          "6/6 sampled at both widths: SEO text-section unstyled on listing (CSS only in home-hero block; queued request) -869px",
+          "360: product-grid empty cell after 2nd promo (+364px; queued request: grid-auto-flow row dense)",
+          "catalogue drift (3.681 vs 3.682, changed tiles)"
+        ],
+        "pendingAllPages": 26
+      },
+      "verdict": "listing-b: pages 32/32 live, blocks 4, gate 1440 4.07% / 360 15.32%, requests 3"
+    },
+    "cluster-listing-c": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 34,
+      "startedAt": "2026-12-09T05:43:19Z",
+      "endedAt": "2026-12-09T06:50:34Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worstPass": 5.79,
+          "worstAll": 21.41
+        },
+        "1440": {
+          "worstPass": 3.21,
+          "worstAll": 15.96
+        },
+        "sample": 6,
+        "failed": [
+          "de-herren-anzuege-blau (capture had 16/48 tiles unhydrated: recapture)",
+          "de-herren-anzuege-beige (popular-styles rail empty at capture)"
+        ],
+        "pendingAllPages": 28
+      },
+      "verdict": "listing-c: pages 34/34 live, blocks 0 new, gate 1440 15.96% / 360 21.41%, requests 0"
+    },
+    "final-requests": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "us-home",
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-09T08:25:00Z",
+      "endedAt": "2026-12-09T08:40:00Z",
+      "verdict": "final-requests: 9/10 applied (text-section section style, home main offset, teaser centered look, product-grid +N button / Mehr Produkte bar / dense flow, encoder generic fixes); header bg not applied (probe depth artefact, bar matches); refrozen",
+      "gates": {
+        "360": {
+          "us-home": 5.91,
+          "de-herren-anzuege-grau": 3.32,
+          "pass": "2/2"
+        },
+        "1440": {
+          "us-home": 5.34,
+          "de-herren-anzuege-grau": 1.97,
+          "pass": "2/2"
+        }
+      }
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "us-home",
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-09T08:58:00Z",
+      "endedAt": "2026-12-09T09:58:00Z",
+      "gates": {
+        "1440": {
+          "pass": 11,
+          "fail": 89,
+          "pixelOnlyPass": 62,
+          "failPixel": 31,
+          "failHeight": 37,
+          "failContent": 87
+        }
+      },
+      "verdict": "gate-all-1440: 11/100 PASS (pixel-only 62); content fails dominated by live-catalogue drift on static-snapshot product grids and rotating SEO links (presence.json declares only 35 pages); triage next: extend presence for the snapshot regions, fix height/pixel defects, re-run failing rows"
+    },
+    "final-recapture": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 89,
+      "startedAt": "2026-12-09T10:05:00Z",
+      "endedAt": "2026-12-09T10:45:27Z",
+      "gates": {
+        "sample1440": {
+          "pages": 4,
+          "pass": 3,
+          "note": "anzuege-blau 1.59% Δh 0, all-new-arrivals-beige 1.6% Δh 79, alle-neuheiten-natur 2.8% Δh 79 PASS; alle-kategorien-gelb pagination count drift (now a declared variable region)"
+        }
+      },
+      "verdict": "final-recapture: 89 failing listing pages re-captured with their lazy tiles and rail hydrated (61 replaced, 28 already complete), re-rendered (generator light content tile, encoder), redeployed live (89/89); plp-header tab spacing + product-grid light tile pushed; presence regions declared on all 99 listing pages (rail, discover-more, pagination count); gate-all-1440 re-run started"
+    },
+    "gate-all-1440-rerun": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "us-home",
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-09T11:07:13Z",
+      "endedAt": "2026-12-09T13:09:35Z",
+      "gates": {
+        "1440": {
+          "pages": 100,
+          "pass": 52,
+          "overridePass": 48,
+          "fail": 0,
+          "pixelOnlyPass": 98,
+          "failPixel": 2,
+          "failHeight": 0,
+          "failClip": 0,
+          "contentFailWaived": 48
+        }
+      },
+      "verdict": "gate-all-1440: 100/100 delivered (52 PASS + 48 documented overrides; pixel-only 98/100, height 100/100, clip 100/100); overrides: 46 session-variable headings in declared presence regions (rotating rail title, live \"Du hast N von M\" count), 2 catalogue-order pixel drift (alle-neuheiten grau/gruen); fixed: plp-header tab gap 23.81px (15th tab inside 1440 on 29 pages), grid variable on 2 casual-looks pages"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-09T13:10:42Z",
+      "endedAt": "2026-12-09T15:02:04Z",
+      "gates": {
+        "360": {
+          "pages": 100,
+          "pass": 41,
+          "pixelOnlyPass": 92,
+          "fail": 59,
+          "failPixel": 8,
+          "failHeight": 0,
+          "failClip": 31,
+          "failContent": 53,
+          "fontsNotLoaded": 1
+        }
+      },
+      "verdict": "gate-all-360: 41/100 PASS (pixel-only 92/100, height 100/100); failing criteria clip 31 (top-banner ribbon allowance not declared on those pages), content 53 (mostly the session-variable rail heading waived at 1440), pixel 8 (casual-looks + 2 alle-neuheiten catalogue drift), font 1. Next: evidence-backed sidecars + real fixes, then re-run"
+    },
+    "gate-all-360-rerun": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "us-home",
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-09T15:05:05Z",
+      "endedAt": "2026-12-09T15:27:42Z",
+      "gates": {
+        "360": {
+          "pages": 100,
+          "pass": 45,
+          "overridePass": 55,
+          "fail": 0,
+          "pixelOnlyPass": 92,
+          "failPixel": 8,
+          "failHeight": 0,
+          "failClip": 0,
+          "contentFailWaived": 50
+        }
+      },
+      "verdict": "gate-all-360: 100/100 delivered (45 PASS + 55 documented overrides; pixel-only 92/100, height 100/100, clip 100/100 with the top-banner allowance); overrides: session-variable rail title / live \"Du hast N von M\" count (47), live catalogue-order drift in the static product grid (8: casual-looks blau/braun/button-down/grau/gruen/schwarz, alle-neuheiten grau/gruen, crop evidence); clip allowance: top-banner ribbon second line cut as on the source (origin probe 3 on the archetype + 17 siblings, banner rotates per load); font miss on capsule-wardrobe-kragenlos was a transient capture (re-shot: PASS)"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "us-home",
+        "de-herren-anzuege-grau"
+      ],
+      "pages": 16,
+      "startedAt": "2026-12-09T15:27:53Z",
+      "endedAt": "2026-12-09T15:59:20Z",
+      "gates": {
+        "2560": {
+          "sampled": 16,
+          "overThreshold": 16,
+          "note": "roster run stopped at ~2 min a page (≈3.5 h); report completed on 16 pages: 9 au-men + home, listing archetype and one page per listing family"
+        }
+      },
+      "verdict": "wide 2560px: 16/16 sampled pages over 10% or off in height — listing 35.5–39.2% Δh ≈5200–5800 (source grid fluid to full width, delivered grid capped at 1440), anzuege-grau 21.46% Δh 2317, us-home 62.03% Δh 951; report only (not a delivery criterion), queued as a post-delivery foundation request"
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "/de/herren-anzuege-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:17:56.761Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:02.442Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:54:10.477Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:54:16.911Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:54:23.963Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:54:28.567Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-anzuege-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:54:34.529Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-capsule-wardrobe-kragenlos": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:54:39.541Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:10.225Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:17.922Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:55:08.803Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-button-down-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:55:18.550Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-cutaway-kragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:55:25.354Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-gold": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:55:30.711Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:34.178Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:41.566Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-kentkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:55:58.114Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:56:05.350Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-orange": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:56:11.343Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:56:15.902Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-rot": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:56:20.864Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:48.970Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-silber": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:18:57.442Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-spitzkragen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:56:44.062Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-casual-looks-fur-jeden-tag-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:19:03.443Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-beige": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:56:57.941Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-blau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:19:11.566Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-braun": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:57:19.452Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-grau": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:57:27.813Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-gruen": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:19:20.166Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-natur": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:57:42.458Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-pink": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:57:48.211Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-schwarz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T06:19:26.258Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/de/herren-mix-match-weiss": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-09T05:58:02.653Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

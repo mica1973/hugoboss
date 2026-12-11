@@ -1,0 +1,18 @@
+{
+  "/drafts/shell-de": {
+    "status": "previewed",
+    "attempts": 1,
+    "ts": "2026-12-09T04:52:22.822Z",
+    "put": 200,
+    "preview": 200,
+    "verify": "ok"
+  },
+  "/drafts/shell-us": {
+    "status": "previewed",
+    "attempts": 1,
+    "ts": "2026-12-09T04:52:22.823Z",
+    "put": 200,
+    "preview": 200,
+    "verify": "ok"
+  }
+}

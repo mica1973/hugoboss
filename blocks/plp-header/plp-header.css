@@ -1,0 +1,342 @@
+/* plp-header — values lifted from stardust/prototypes/de-herren-anzuege-grau.css (live computed
+   styles at 1440 / 360). Mobile first; desktop at 1280px (source breakpoint). */
+
+.plp-header {
+  display: block;
+}
+
+.plp-header .plp-skiplink,
+.plp-header .plp-skip {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* breadcrumbs */
+.plp-header .plp-breadcrumbs {
+  position: relative;
+  margin: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.plp-header .plp-breadcrumbs ul {
+  display: flex;
+  white-space: nowrap;
+}
+
+.plp-header .plp-breadcrumbs li {
+  display: flex;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 17.5px;
+}
+
+.plp-header .plp-breadcrumbs a {
+  display: block;
+  padding: 0 0 3px;
+}
+
+.plp-header .plp-breadcrumbs li:has(a)::after {
+  content: "|";
+  height: 18px;
+  margin: 0 10px;
+  line-height: 17.5px;
+}
+
+/* title: the <em> is the filter line */
+.plp-header .plp-title h1 {
+  padding: 0 16px;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.plp-header .plp-title em {
+  display: block;
+  padding: 10px 0 0;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 17.5px;
+  text-transform: none;
+}
+
+/* category tabs */
+.plp-header .plp-tabs {
+  position: relative;
+  margin: 32px 16px 0;
+}
+
+.plp-header .plp-tabs-edge {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  width: 24px;
+  height: 26px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.plp-header .plp-tabs-edge-prev {
+  left: 0;
+}
+
+.plp-header .plp-tabs-edge-next {
+  right: 0;
+}
+
+.plp-header .plp-tabs-edge svg {
+  width: 10px;
+  height: 10px;
+  margin: auto;
+}
+
+.plp-header .plp-tabs-track {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.plp-header .plp-tabs-track::-webkit-scrollbar {
+  display: none;
+}
+
+.plp-header .plp-tabs-list ul {
+  display: flex;
+
+  /* source: 20px margin + the inter-item space of its 14px inline flow (measured 23.81-23.82px
+     between tabs) — 24px drifts 3px over 14 tabs and pushes the 15th past the 1440 edge */
+  gap: 23.81px;
+  white-space: nowrap;
+}
+
+.plp-header .plp-tabs-list a {
+  position: relative;
+  display: block;
+  padding-bottom: 8px;
+  color: var(--hb-grey-text);
+  font-size: 14px;
+  line-height: 17.5px;
+  transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.plp-header .plp-tabs-list strong {
+  font-weight: 700;
+}
+
+.plp-header .plp-tabs-list :where(strong) a {
+  color: var(--hb-black);
+}
+
+.plp-header .plp-tabs-list :where(strong) a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background: var(--hb-black);
+}
+
+.plp-header .plp-tabs-line {
+  height: 1px;
+  margin-top: -0.5px;
+  background: var(--hb-grey-line);
+}
+
+/* filter bar */
+.plp-header .plp-filterbar,
+.plp-header .plp-filterbar-holder {
+  position: relative;
+  height: 58px;
+  margin: 0 0 16px;
+}
+
+.plp-header .plp-filterbar {
+  padding: 20px 16px 0;
+  transition: top 0.25s;
+}
+
+.plp-header .plp-filterbar.is-sticky {
+  position: fixed;
+  top: var(--nav-height);
+  right: 0;
+  left: 0;
+  z-index: 500;
+  margin: 0;
+  background: var(--hb-page-bg);
+  box-shadow: 0 2px 2px #0000000d;
+}
+
+.plp-header .plp-filterbar.is-sticky.is-scrolling-down {
+  top: 0;
+}
+
+.plp-header .plp-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  cursor: pointer;
+}
+
+.plp-header .plp-filter-btn {
+  display: flex;
+}
+
+.plp-header .plp-filter-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--hb-black);
+}
+
+.plp-header .plp-filter-label p {
+  font-size: 14px;
+  line-height: 17.5px;
+  text-transform: uppercase;
+}
+
+/* active refinements (desktop only, as on live) */
+.plp-header .plp-refinements {
+  display: none;
+}
+
+.plp-header .plp-refinement-tags ul {
+  display: flex;
+  gap: 8px;
+}
+
+.plp-header .plp-refinement-tags a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 0 16px;
+  border: 0.5px solid var(--hb-black);
+  border-radius: 100px;
+  background: var(--hb-page-bg);
+  font-size: 14px;
+  line-height: 17.5px;
+  white-space: nowrap;
+}
+
+.plp-header .plp-refinement-tags svg {
+  width: 10px;
+  height: 10px;
+}
+
+.plp-header .plp-refinement-clear a {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  font-size: 14px;
+  line-height: 17.5px;
+  text-transform: uppercase;
+}
+
+/* filter drawer (closed at rest) */
+.plp-header .plp-drawer[hidden] {
+  display: none;
+}
+
+.plp-header .plp-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 700;
+  width: min(420px, 100%);
+  padding: 24px;
+  overflow-y: auto;
+  background: var(--hb-white);
+  box-shadow: 0 0 24px rgb(0 0 0 / 20%);
+  font-size: 14px;
+  line-height: 17.5px;
+}
+
+.plp-header .plp-drawer-groups li {
+  padding: 6px 0;
+}
+
+.plp-header .plp-drawer-groups ul {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.plp-header .plp-drawer-groups ul ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  padding: 8px 0 16px;
+  border-bottom: 1px solid var(--hb-grey-border);
+  font-weight: 400;
+  text-transform: none;
+}
+
+.plp-header .plp-drawer-groups li li {
+  padding: 4px 0;
+}
+
+.plp-header .plp-drawer-actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+  cursor: pointer;
+}
+
+.plp-header .plp-drawer-actions p {
+  padding: 12px 0;
+  text-transform: uppercase;
+}
+
+@media (width >= 1280px) {
+  .plp-header .plp-breadcrumbs {
+    margin: 32px 32px 24px;
+  }
+
+  .plp-header .plp-title h1 {
+    padding: 0 32px;
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  .plp-header .plp-title em {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+  }
+
+  .plp-header .plp-tabs {
+    margin: 32px 32px 0;
+  }
+
+  .plp-header .plp-filterbar,
+  .plp-header .plp-filterbar-holder {
+    height: 60px;
+  }
+
+  .plp-header .plp-filterbar {
+    padding: 20px 32px 0;
+  }
+
+  .plp-header .plp-filter-label p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .plp-header .plp-filter-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .plp-header .plp-refinements {
+    display: flex;
+    gap: 8px;
+    margin: -16px 0 16px;
+    padding: 8px 32px;
+    background: var(--hb-page-bg);
+  }
+}

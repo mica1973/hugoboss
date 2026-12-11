@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.hugoboss.com/de/herren-anzuege_grau/
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 420px #wrapper > div.js-notificationElement.notification
+  modules  2 sections: capped 326 ×1 · full-bleed ×1
+  contentMaxWidth 326px (module) · shellMaxWidth fluid · root #main
+build  http://localhost:8791/de-herren-anzuege-grau-proposed.html
+  modules  2 sections: capped 300 ×1 · full-bleed ×1
+  contentMaxWidth 300px (module) · shellMaxWidth fluid · root #main
+rows
+  ✗ content cap: live 326px → build 300px, Δ-26px (shared module cap) — fix the sizing rule, not pixels — deploy Step 3 scaffold: main > .section > div { max-width: 326px; margin: 0 auto }
+  ✗ module 1/2: live 326px (#skiplinkslidernavigation > a) → build full-bleed (#main > div.hb-plp__results)
+  ✗ module 2/2: live full-bleed (#primary > div.recommendations__outer) → build 300px (div.hb-rail > div.hb-rail__viewport > ul.hb-rail__track > li.hb-rail__item)
+cap-probe: FAIL at 2560 — 3 of 3 rows failed (evidence stardust/replica/gates/de-herren-anzuege-grau-2560/cap-iter.json)

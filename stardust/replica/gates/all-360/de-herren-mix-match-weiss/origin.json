@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hugoboss.com/de/herren-mix-match_weiss/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/de-herren-mix-match-weiss",
+    "capturedAt": "2026-12-09T15:00:58.853Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/all-360/de-herren-mix-match-weiss/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-09T15:01:26.794Z"
+}
